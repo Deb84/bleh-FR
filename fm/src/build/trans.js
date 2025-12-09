@@ -5678,7 +5678,8 @@ export const trans = {
         it: 'Copertine e griglie',
         pt: 'Capas e grades',
         sv: 'Albumkonst och rutnät',
-        ru: 'Обложки и сетки'
+        ru: 'Обложки и сетки',
+        fr: 'Pochette et grilles'
     },
     gloss: {
         name: {
@@ -5688,7 +5689,8 @@ export const trans = {
             it: 'Applica lucentezza alle copertine degli album',
             pt: 'Aplique relevo nas capas dos álbuns',
             sv: 'Lägg till ett sken på albumkonst',
-            ru: 'Применить глянец к обложкам альбомов'
+            ru: 'Применить глянец к обложкам альбомов',
+            fr: 'Appliquer un effet de vernis aux pochettes d\'albums'
         },
         body: {
             en: 'Add a layer of shine to album covers globally',
@@ -6087,7 +6089,8 @@ export const trans = {
         it: 'Gestisci applicazioni',
         pt: 'Gerenciar aplicações',
         sv: 'Hantera applikationer',
-        ru: 'Управление приложениями'
+        ru: 'Управление приложениями',
+        fr: 'Gérer les applications'
     },
     markdown_profiles: {
         name: {
@@ -6447,7 +6450,8 @@ export const trans = {
             it: 'Nascondi la tua cronologia di ascolto recente',
             pt: 'Ocultar seu histórico de scrobbles recente',
             sv: 'Göm senaste lyssnarinformationen',
-            ru: 'Скрыть вашу недавнюю историю прослушиваний'
+            ru: 'Скрыть вашу недавнюю историю прослушиваний',
+            fr: 'Cacher votre historique d\'écoutes récent'
         },
         body: {
             en: 'Keeps your activity more private',
@@ -6456,7 +6460,8 @@ export const trans = {
             it: 'Mantiene la tua attività più privata',
             pt: 'Mantém sua atividade mais privada',
             sv: 'Håller din aktivitet mer privat',
-            ru: 'Делает вашу активность более приватной'
+            ru: 'Делает вашу активность более приватной',
+            fr: 'Gardez votre activité plus privée'
         }
     },
     allow_messages_from: {
@@ -6466,7 +6471,8 @@ export const trans = {
         it: 'Consenti messaggi da',
         pt: 'Permitir mensagens de',
         sv: 'Tillåt meddelanden ifrån',
-        ru: 'Разрешить сообщения от'
+        ru: 'Разрешить сообщения от',
+        fr: 'Autoriser les messages de'
     },
     everyone: {
         en: 'Everyone',

@@ -64355,7 +64355,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Copertine e griglie",
       pt: "Capas e grades",
       sv: "Albumkonst och rutn\xE4t",
-      ru: "\u041E\u0431\u043B\u043E\u0436\u043A\u0438 \u0438 \u0441\u0435\u0442\u043A\u0438"
+      ru: "\u041E\u0431\u043B\u043E\u0436\u043A\u0438 \u0438 \u0441\u0435\u0442\u043A\u0438",
+      fr: "Pochette et grilles"
     },
     gloss: {
       name: {
@@ -64365,7 +64366,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Applica lucentezza alle copertine degli album",
         pt: "Aplique relevo nas capas dos \xE1lbuns",
         sv: "L\xE4gg till ett sken p\xE5 albumkonst",
-        ru: "\u041F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C \u0433\u043B\u044F\u043D\u0435\u0446 \u043A \u043E\u0431\u043B\u043E\u0436\u043A\u0430\u043C \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432"
+        ru: "\u041F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C \u0433\u043B\u044F\u043D\u0435\u0446 \u043A \u043E\u0431\u043B\u043E\u0436\u043A\u0430\u043C \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432",
+        fr: "Appliquer un effet de vernis aux pochettes d'albums"
       },
       body: {
         en: "Add a layer of shine to album covers globally",
@@ -64764,7 +64766,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Gestisci applicazioni",
       pt: "Gerenciar aplica\xE7\xF5es",
       sv: "Hantera applikationer",
-      ru: "\u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F\u043C\u0438"
+      ru: "\u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F\u043C\u0438",
+      fr: "G\xE9rer les applications"
     },
     markdown_profiles: {
       name: {
@@ -65124,7 +65127,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Nascondi la tua cronologia di ascolto recente",
         pt: "Ocultar seu hist\xF3rico de scrobbles recente",
         sv: "G\xF6m senaste lyssnarinformationen",
-        ru: "\u0421\u043A\u0440\u044B\u0442\u044C \u0432\u0430\u0448\u0443 \u043D\u0435\u0434\u0430\u0432\u043D\u044E\u044E \u0438\u0441\u0442\u043E\u0440\u0438\u044E \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u0439"
+        ru: "\u0421\u043A\u0440\u044B\u0442\u044C \u0432\u0430\u0448\u0443 \u043D\u0435\u0434\u0430\u0432\u043D\u044E\u044E \u0438\u0441\u0442\u043E\u0440\u0438\u044E \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u0439",
+        fr: "Cacher votre historique d'\xE9coutes r\xE9cent"
       },
       body: {
         en: "Keeps your activity more private",
@@ -65133,7 +65137,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Mantiene la tua attivit\xE0 pi\xF9 privata",
         pt: "Mant\xE9m sua atividade mais privada",
         sv: "H\xE5ller din aktivitet mer privat",
-        ru: "\u0414\u0435\u043B\u0430\u0435\u0442 \u0432\u0430\u0448\u0443 \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C \u0431\u043E\u043B\u0435\u0435 \u043F\u0440\u0438\u0432\u0430\u0442\u043D\u043E\u0439"
+        ru: "\u0414\u0435\u043B\u0430\u0435\u0442 \u0432\u0430\u0448\u0443 \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C \u0431\u043E\u043B\u0435\u0435 \u043F\u0440\u0438\u0432\u0430\u0442\u043D\u043E\u0439",
+        fr: "Gardez votre activit\xE9 plus priv\xE9e"
       }
     },
     allow_messages_from: {
@@ -65143,7 +65148,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Consenti messaggi da",
       pt: "Permitir mensagens de",
       sv: "Till\xE5t meddelanden ifr\xE5n",
-      ru: "\u0420\u0430\u0437\u0440\u0435\u0448\u0438\u0442\u044C \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F \u043E\u0442"
+      ru: "\u0420\u0430\u0437\u0440\u0435\u0448\u0438\u0442\u044C \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F \u043E\u0442",
+      fr: "Autoriser les messages de"
     },
     everyone: {
       en: "Everyone",
