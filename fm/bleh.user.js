@@ -58760,7 +58760,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "{name} di {sister} - {page} su {brand} {build}.{sku}",
         pt: "{name} por {sister} - {page} no {brand} {build}.{sku}",
         sv: "{name} av {sister} - {page} p\xE5 {brand} {build}.{sku}",
-        ru: "{name} \u043E\u0442 {sister} - {page} \u0432 {brand} {build}.{sku}"
+        ru: "{name} \u043E\u0442 {sister} - {page} \u0432 {brand} {build}.{sku}",
+        fr: "{name} par {sister} - {page} sur {brand} {build}.{sku}"
       }
     },
     badges: {
@@ -58772,7 +58773,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Nessun distintivo",
           pt: "Sem emblemas",
           sv: "Inga emblem",
-          ru: "\u041D\u0435\u0442\u0443 \u0437\u043D\u0430\u0447\u043A\u0430"
+          ru: "\u041D\u0435\u0442\u0443 \u0437\u043D\u0430\u0447\u043A\u0430",
+          fr: "Pas de badges"
         },
         reason: {
           en: "Become a sponsor to get a badge!",
@@ -58781,7 +58783,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Diventa uno sponsor per ottenere un distintivo!",
           pt: "Se torne um apoiador para ganhar um emblema!",
           sv: "Bli en sponsor f\xF6r att f\xE5 ett emblem!",
-          ru: "\u0421\u0442\u0430\u043D\u044C \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u043E\u043C \u0434\u043B\u044F \u043F\u043E\u043B\u0443\u0447\u0435\u043D\u0438\u044F \u0437\u043D\u0430\u0447\u043A\u0430!"
+          ru: "\u0421\u0442\u0430\u043D\u044C \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u043E\u043C \u0434\u043B\u044F \u043F\u043E\u043B\u0443\u0447\u0435\u043D\u0438\u044F \u0437\u043D\u0430\u0447\u043A\u0430!",
+          fr: "Devenez sponsor pour obtenir un badge!"
         }
       },
       "user-status-subscriber": {
@@ -58792,7 +58795,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Last.fm Pro",
           pt: "Last.fm Pro",
           sv: "Last.fm Pro",
-          ru: "Last.fm \u041F\u0440\u043E"
+          ru: "Last.fm \u041F\u0440\u043E",
+          fr: "Last.fm Pro"
         },
         reason: {
           en: "Active Pro subscription",
@@ -58801,7 +58805,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Abbonamento Pro attivo",
           pt: "Plano Pro ativo",
           sv: "Aktiv Pro prenumeration",
-          ru: "\u0410\u043A\u0442\u0438\u0432\u043D\u0430 \u041F\u0440\u043E \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0430"
+          ru: "\u0410\u043A\u0442\u0438\u0432\u043D\u0430 \u041F\u0440\u043E \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0430",
+          fr: "Abonnement pro actif"
         }
       },
       "user-status-staff": {
@@ -58812,7 +58817,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Personale",
           pt: "Equipe",
           sv: "Personal",
-          ru: "\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u044B"
+          ru: "\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u044B",
+          fr: "Staff"
         },
         reason: {
           en: "Official member of Last.fm",
@@ -58821,7 +58827,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Membro ufficiale di Last.fm",
           pt: "Membro oficial da Last.fm",
           sv: "Officiell medlem p\xE5 Last.fm",
-          ru: "\u041E\u0444\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0443\u0447\u0430\u0441\u0442\u043D\u0438\u043A Last.fm"
+          ru: "\u041E\u0444\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0443\u0447\u0430\u0441\u0442\u043D\u0438\u043A Last.fm",
+          fr: "Membre officiel de Last.fm"
         }
       },
       "user-status-mod": {
@@ -58832,7 +58839,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Moderatore",
           pt: "Moderador(a)",
           sv: "Moderator",
-          ru: "\u041C\u043E\u0434\u0435\u0440\u0430\u0442\u043E\u0440"
+          ru: "\u041C\u043E\u0434\u0435\u0440\u0430\u0442\u043E\u0440",
+          fr: "Mod\xE9rateur"
         },
         reason: {
           en: "Official member of Last.fm",
@@ -58841,7 +58849,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Membro ufficiale di Last.fm",
           pt: "Membro oficial do Last.fm",
           sv: "Officiell medlem p\xE5 Last.fm",
-          ru: "\u041E\u0444\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0443\u0447\u0430\u0441\u0442\u043D\u0438\u043A Last.fm"
+          ru: "\u041E\u0444\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0443\u0447\u0430\u0441\u0442\u043D\u0438\u043A Last.fm",
+          fr: "Membre officiel de Last.fm"
         }
       },
       "user-status-alum": {
@@ -58870,7 +58879,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Ti segue!",
           pt: "Ele(a) te segue!",
           sv: "Denna medlem f\xF6ljer dig!",
-          ru: "\u041E\u043D\u0438 \u043D\u0430 \u0432\u0430\u0441 \u043F\u043E\u0434\u043F\u0438\u0441\u0430\u043D\u044B!"
+          ru: "\u041E\u043D\u0438 \u043D\u0430 \u0432\u0430\u0441 \u043F\u043E\u0434\u043F\u0438\u0441\u0430\u043D\u044B!",
+          fr: "Cette personne vous suit !"
         }
       },
       contributor: {
@@ -58881,7 +58891,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Contributore",
           pt: "Contribuidor(a)",
           sv: "Bidragsgivare",
-          ru: "\u0423\u0447\u0430\u0441\u0442\u043D\u0438\u043A"
+          ru: "\u0423\u0447\u0430\u0441\u0442\u043D\u0438\u043A",
+          fr: "Contributeur"
         },
         reason: {
           en: "Has worked on bleh or bwaa",
@@ -58890,7 +58901,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Ha contribuito a bleh o bwaa",
           pt: "Contribuiu para o bleh ou bwaa",
           sv: "Har arbetat p\xE5 bleh eller bwaa",
-          ru: "\u041F\u043E\u043C\u043E\u0433\u0430\u043B \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0435 bleh \u0438\u043B\u0438 bwaa"
+          ru: "\u041F\u043E\u043C\u043E\u0433\u0430\u043B \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0435 bleh \u0438\u043B\u0438 bwaa",
+          fr: "A travaill\xE9 sur bleh ou sur bwaa"
         }
       },
       translation: {
@@ -58901,7 +58913,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Traduzioni",
           pt: "Tradu\xE7\xF5es",
           sv: "\xD6vers\xE4ttningar",
-          ru: "\u041F\u0435\u0440\u0435\u0432\u043E\u0434\u044B"
+          ru: "\u041F\u0435\u0440\u0435\u0432\u043E\u0434\u044B",
+          fr: "Traductions"
         }
       },
       cat: {
@@ -58912,7 +58925,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "\xE8 un gattino!!!",
           pt: "\xE9 um(a) gatinho(a)!!",
           sv: "en kissekatt!!",
-          ru: "\u044D\u0442\u043E \u043A\u043E\u0442\u0438\u043A\u043A!!!"
+          ru: "\u044D\u0442\u043E \u043A\u043E\u0442\u0438\u043A\u043A!!!",
+          fr: "C'est un chaton !!"
         }
       },
       sponsor: {
@@ -58923,7 +58937,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Sponsor",
           pt: "Apoiador(a)",
           sv: "Sponsor",
-          ru: "\u0421\u043F\u043E\u043D\u0441\u043E\u0440"
+          ru: "\u0421\u043F\u043E\u043D\u0441\u043E\u0440",
+          fr: "Sponsor"
         },
         reason: {
           en: "thank you from kate <3",
@@ -58932,7 +58947,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "grazie da parte di kate <3",
           pt: "obrigad\xE3o da kate <3",
           sv: "tack ifr\xE5n kate <3",
-          ru: "\u0441\u043F\u0430\u0441\u0438\u0431\u043E \u043E\u0442 \u043A\u0435\u0439\u0442 <3"
+          ru: "\u0441\u043F\u0430\u0441\u0438\u0431\u043E \u043E\u0442 \u043A\u0435\u0439\u0442 <3",
+          fr: "Merci de la part de kate <3"
         }
       },
       cute: {
@@ -58943,7 +58959,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Riservato",
           pt: "Reservado",
           sv: "Exklusiv",
-          ru: "\u0417\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439"
+          ru: "\u0417\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439",
+          fr: "R\xE9serv\xE9"
         }
       },
       reserved: {
@@ -58954,7 +58971,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Riservato",
           pt: "Reservado",
           sv: "Exklusiv",
-          ru: "\u0417\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439"
+          ru: "\u0417\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439",
+          fr: "R\xE9serv\xE9"
         }
       },
       plaster: {
@@ -59006,7 +59024,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Requer a vers\xE3o mais recente do bleh",
       sv: "Beh\xF6ver en nyare version av bleh",
       ru: "\u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u0430\u044F \u0432\u0435\u0440\u0441\u0438\u044F bleh",
-      fr: "Requiert une version plus r\xE9cente de bleh"
+      fr: "N\xE9cessite une version plus r\xE9cente de bleh"
     },
     home: {
       en: "Home",
@@ -59174,7 +59192,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Atualizado",
       sv: "Laddats om",
       ru: "\u041F\u0435\u0440\u0435\u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043D\u043E",
-      fr: "Rafra\xEEchis"
+      fr: "Rafra\xEEchi"
     },
     refresh_tracks: {
       en: "Refresh tracks",
@@ -59279,7 +59297,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       sv: "{c} sidor",
       ru: "{c} \u0441\u0442\u0440\u0430\u043D\u0438\u0446",
       // can't have the exact here due to russian have "3 страницы" and "5 страниц"
-      fr: "pages"
+      fr: "{c} pages"
     },
     gathering_plays_for_user_pages: {
       en: "Gathering plays for {u} ({current_page}/{pages})",
@@ -59297,7 +59315,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Niente in comune (\u0E51-\uFE4F-\u0E51)",
       pt: "Nada em comum (\u0E51-\uFE4F-\u0E51)",
       sv: "Inget gemensamt (\u0E51-\uFE4F-\u0E51)",
-      ru: "\u041D\u0438\u0447\u0435\u0433\u043E \u043E\u0431\u0449\u0435\u0433\u043E (\u0E51-\uFE4F-\u0E51)"
+      ru: "\u041D\u0438\u0447\u0435\u0433\u043E \u043E\u0431\u0449\u0435\u0433\u043E (\u0E51-\uFE4F-\u0E51)",
+      fr: "Rien en commun (\u0E51-\uFE4F-\u0E51)"
     },
     others_featured: {
       // guest features on a song or album
@@ -59307,7 +59326,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Altri partecipanti",
       pt: "Outros em destaque",
       sv: "G\xE4startister",
-      ru: "\u0414\u0440\u0443\u0433\u0438\u0435 \u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u0438"
+      ru: "\u0414\u0440\u0443\u0433\u0438\u0435 \u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u0438",
+      fr: "Autres artistes invit\xE9s"
     },
     your_scrobbles: {
       en: "Your scrobbles",
@@ -59316,7 +59336,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "I tuoi scrobbling",
       pt: "Seus scrobbles",
       sv: "Dina skrobblingar",
-      ru: "\u0412\u0430\u0448\u0438 \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u044B"
+      ru: "\u0412\u0430\u0448\u0438 \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u044B",
+      fr: "Vos scrobbles"
     },
     play: {
       // play a song
@@ -59326,7 +59347,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Riproduci",
       sv: "Spela upp",
       ru: "\u0412\u043E\u0441\u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0441\u0442\u0438",
-      pt: "Reproduzir"
+      pt: "Reproduzir",
+      fr: "Jouer"
     },
     plays: {
       // your play count on a song or album or whatever
@@ -59336,7 +59358,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Riproduzioni",
       pt: "Reprodu\xE7\xF5es",
       sv: "Spelningar",
-      ru: "\u041F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u044F"
+      ru: "\u041F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u044F",
+      fr: "Lectures"
     },
     try_again: {
       en: "Try again",
@@ -59345,7 +59368,9 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Riprova",
       pt: "Tentar novamente",
       sv: "F\xF6rs\xF6k igen",
-      ru: "\u041F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u044C"
+      ru: "\u041F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u044C",
+      fr: "Essayer \xE0 nouveau"
+      // I hesitate with "Reessayer", both works
     },
     back: {
       en: "Back",
@@ -59354,7 +59379,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Indietro",
       pt: "Voltar",
       sv: "Tillbaks",
-      ru: "\u041D\u0430\u0437\u0430\u0434"
+      ru: "\u041D\u0430\u0437\u0430\u0434",
+      fr: "Retour"
     },
     settings: {
       en: "Settings",
@@ -59394,7 +59420,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Resta aggiornato su quello che i tuoi amici stanno ascoltando",
       pt: "Fique por dentro do que seus amigos est\xE3o ouvindo",
       sv: "H\xE5ll koll p\xE5 vad dina v\xE4nner lyssnar p\xE5",
-      ru: "\u0421\u043B\u0435\u0434\u0438\u0442\u0435 \u0437\u0430 \u0442\u0435\u043C, \u0447\u0442\u043E \u0441\u043B\u0443\u0448\u0430\u044E\u0442 \u0432\u0430\u0448\u0438 \u0434\u0440\u0443\u0437\u044C\u044F"
+      ru: "\u0421\u043B\u0435\u0434\u0438\u0442\u0435 \u0437\u0430 \u0442\u0435\u043C, \u0447\u0442\u043E \u0441\u043B\u0443\u0448\u0430\u044E\u0442 \u0432\u0430\u0448\u0438 \u0434\u0440\u0443\u0437\u044C\u044F",
+      fr: "Restez au courant des \xE9coutes de vos amis "
     },
     add_friends: {
       en: "Add friends",
@@ -59434,7 +59461,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Non vedi le opzioni che cerchi? Imposta la tua lista amici nelle impostazioni.",
         pt: "N\xE3o est\xE1 encontrando as op\xE7\xF5es que voc\xEA quer? Preencha sua lista de amigos nas configura\xE7\xF5es.",
         sv: "Ser du inte inst\xE4llningar du letar efter? Fyll upp din v\xE4nlista i inst\xE4llningarna.",
-        ru: "\u041D\u0435 \u0432\u0438\u0434\u0438\u0442\u0435 \u043D\u0443\u0436\u043D\u044B\u0445 \u043E\u043F\u0446\u0438\u0439? \u0417\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0441\u0432\u043E\u0439 \u0441\u043F\u0438\u0441\u043E\u043A \u0434\u0440\u0443\u0437\u0435\u0439 \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445."
+        ru: "\u041D\u0435 \u0432\u0438\u0434\u0438\u0442\u0435 \u043D\u0443\u0436\u043D\u044B\u0445 \u043E\u043F\u0446\u0438\u0439? \u0417\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0441\u0432\u043E\u0439 \u0441\u043F\u0438\u0441\u043E\u043A \u0434\u0440\u0443\u0437\u0435\u0439 \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445.",
+        fr: "Vous ne trouvez pas les options que vous cherchez ? Compl\xE9tez votre liste d'amis dans les param\xE8tres"
       }
     },
     friend_difference: {
@@ -59444,7 +59472,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "\u2018Amici\u2019 \xE8 una funzione esclusiva di bleh che ti permette di restare aggiornato con la cronologia di ascolto dei tuoi amici, \xE8 locale e non influenza la tua lista dei seguiti.",
       pt: "\u2018Amigos\u2019 \xE9 um recurso exclusivo do bleh que permite voc\xEA acompanhar o hist\xF3rico de m\xFAsicas dos seus amigos. \xC9 um recurso local que n\xE3o influencia a sua lista de seguidores.",
       sv: "\u2019V\xE4nner\u2019 \xE4r en exklusiv del av bleh som till\xE5ter dig att h\xE5lla koll p\xE5 dina v\xE4nners lyssnarhistoria, det hanteras lokalt och r\xF6r inte din f\xF6ljarlista.",
-      ru: "\xAB\u0414\u0440\u0443\u0437\u044C\u044F\xBB \u2014 \u044D\u0442\u043E \u044D\u043A\u0441\u043A\u043B\u044E\u0437\u0438\u0432\u043D\u0430\u044F \u0444\u0443\u043D\u043A\u0446\u0438\u044F bleh, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u043F\u043E\u0437\u0432\u043E\u043B\u044F\u0435\u0442 \u0432\u0430\u043C \u0441\u043B\u0435\u0434\u0438\u0442\u044C \u0437\u0430 \u0438\u0441\u0442\u043E\u0440\u0438\u0435\u0439 \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u0439 \u0432\u0430\u0448\u0438\u0445 \u0434\u0440\u0443\u0437\u0435\u0439. \u0421\u043F\u0438\u0441\u043E\u043A \u0443\u043F\u0440\u0430\u0432\u043B\u044F\u0435\u0442\u0441\u044F \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E \u0438 \u043D\u0435 \u0432\u043B\u0438\u044F\u0435\u0442 \u043D\u0430 \u0432\u0430\u0448 \u0441\u043F\u0438\u0441\u043E\u043A \u043F\u043E\u0434\u043F\u0438\u0441\u043E\u043A."
+      ru: "\xAB\u0414\u0440\u0443\u0437\u044C\u044F\xBB \u2014 \u044D\u0442\u043E \u044D\u043A\u0441\u043A\u043B\u044E\u0437\u0438\u0432\u043D\u0430\u044F \u0444\u0443\u043D\u043A\u0446\u0438\u044F bleh, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u043F\u043E\u0437\u0432\u043E\u043B\u044F\u0435\u0442 \u0432\u0430\u043C \u0441\u043B\u0435\u0434\u0438\u0442\u044C \u0437\u0430 \u0438\u0441\u0442\u043E\u0440\u0438\u0435\u0439 \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u0439 \u0432\u0430\u0448\u0438\u0445 \u0434\u0440\u0443\u0437\u0435\u0439. \u0421\u043F\u0438\u0441\u043E\u043A \u0443\u043F\u0440\u0430\u0432\u043B\u044F\u0435\u0442\u0441\u044F \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E \u0438 \u043D\u0435 \u0432\u043B\u0438\u044F\u0435\u0442 \u043D\u0430 \u0432\u0430\u0448 \u0441\u043F\u0438\u0441\u043E\u043A \u043F\u043E\u0434\u043F\u0438\u0441\u043E\u043A.",
+      fr: "\u2018Amis\u2019 est une fonctionnalit\xE9 exclusive \xE0 bleh qui vous permet de garder \xE0 jour l'historique d'\xE9coute de vos amis, cela reste local et n'influence pas votre liste d'abonnement"
     },
     add_as_friend: {
       en: "Add as friend",
@@ -59453,7 +59482,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Aggiungi come amico",
       pt: "Adicionar como amigo",
       sv: "L\xE4gg till som v\xE4n",
-      ru: "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u043A\u0430\u043A \u0434\u0440\u0443\u0433\u0430"
+      ru: "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u043A\u0430\u043A \u0434\u0440\u0443\u0433\u0430",
+      fr: "Ajouter en tant qu'ami"
     },
     remove_friend: {
       name: {
@@ -59463,7 +59493,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Rimuovi amico",
         pt: "Desfazer amizade",
         sv: "Ta bort v\xE4n",
-        ru: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0440\u0443\u0433\u0430"
+        ru: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0440\u0443\u0433\u0430",
+        fr: "Retirer des amis"
       },
       body: {
         en: "Are you sure you want to remove {u} as a friend, you will stay following them - it\u2018s only local.",
@@ -59472,7 +59503,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Sei sicuro di voler rimuovere {u} come amico? Continuerai a seguirlo - \xE8 solamente locale.",
         pt: "Tem certeza de que quer remover {u} da sua lista de amigos? Voc\xEA continuar\xE1 o/a seguindo - \xE9 s\xF3 algo local.",
         sv: "\xC4r du s\xE4ker p\xE5 att du vill ta bort {u} som v\xE4n? Du f\xF6ljer dem fortfarande - v\xE4nlistan hanteras lokalt.",
-        ru: "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u0443\u0434\u0430\u043B\u0438\u0442\u044C {u} \u0438\u0437 \u0434\u0440\u0443\u0437\u0435\u0439? \u0412\u044B \u043E\u0441\u0442\u0430\u043D\u0435\u0442\u0435\u0441\u044C \u043F\u043E\u0434\u043F\u0438\u0441\u0430\u043D\u044B \u043D\u0430 \u043D\u0435\u0433\u043E/\u043D\u0435\u0435 \u2014 \u044D\u0442\u043E \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u044B\u0439 \u0441\u043F\u0438\u0441\u043E\u043A."
+        ru: "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u0443\u0434\u0430\u043B\u0438\u0442\u044C {u} \u0438\u0437 \u0434\u0440\u0443\u0437\u0435\u0439? \u0412\u044B \u043E\u0441\u0442\u0430\u043D\u0435\u0442\u0435\u0441\u044C \u043F\u043E\u0434\u043F\u0438\u0441\u0430\u043D\u044B \u043D\u0430 \u043D\u0435\u0433\u043E/\u043D\u0435\u0435 \u2014 \u044D\u0442\u043E \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u044B\u0439 \u0441\u043F\u0438\u0441\u043E\u043A.",
+        fr: "\xCAtes vous s\xFBr de retirer {u} de vos amis, vous le suiverez toujours - cela est uniquement local"
       }
     },
     added_as_friend: {
@@ -59482,7 +59514,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Amico aggiunto",
       pt: "Amigo(a) adicionado(a)",
       sv: "Lagt till som v\xE4n",
-      ru: "\u0414\u0440\u0443\u0433 \u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D"
+      ru: "\u0414\u0440\u0443\u0433 \u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D",
+      fr: "Ami ajout\xE9"
     },
     removed_friend: {
       en: "Removed friend",
@@ -59491,7 +59524,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Amico rimosso",
       pt: "Amigo(a) removido(a)",
       sv: "Tagit bort v\xE4n",
-      ru: "\u0414\u0440\u0443\u0433 \u0443\u0434\u0430\u043B\u0435\u043D"
+      ru: "\u0414\u0440\u0443\u0433 \u0443\u0434\u0430\u043B\u0435\u043D",
+      fr: "Ami retir\xE9"
     },
     added_star: {
       en: "Added star status",
@@ -59623,7 +59657,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "M\xE9dia",
       sv: "Genomsnitt",
       ru: "\u0421\u0440\u0435\u0434\u043D\u0435\u0435",
-      fr: "Moyen"
+      fr: "Moyenne"
     },
     scrobbles: {
       en: "Scrobbles",
@@ -59905,7 +59939,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Quando il tuo sistema indica il tema chiaro",
         pt: "Quando o seu sistema indica tema claro",
         sv: "N\xE4r ditt system rapporterar ett ljust tema",
-        ru: "\u041A\u043E\u0433\u0434\u0430 \u0432 \u0441\u0438\u0441\u0442\u0435\u043C\u0435 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0441\u0432\u0435\u0442\u043B\u0430\u044F \u0442\u0435\u043C\u0430"
+        ru: "\u041A\u043E\u0433\u0434\u0430 \u0432 \u0441\u0438\u0441\u0442\u0435\u043C\u0435 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0441\u0432\u0435\u0442\u043B\u0430\u044F \u0442\u0435\u043C\u0430",
+        fr: "Quand votre syst\xE8me utilise un mode clair"
       }
     },
     theme_night: {
@@ -59926,7 +59961,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Quando il tuo sistema indica il tema scuro",
         pt: "Quando o seu sistema indica tema escuro",
         sv: "N\xE4r ditt system rapporterar ett m\xF6rk tema",
-        ru: "\u041A\u043E\u0433\u0434\u0430 \u0432 \u0441\u0438\u0441\u0442\u0435\u043C\u0435 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0442\u0435\u043C\u043D\u0430\u044F \u0442\u0435\u043C\u0430"
+        ru: "\u041A\u043E\u0433\u0434\u0430 \u0432 \u0441\u0438\u0441\u0442\u0435\u043C\u0435 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0442\u0435\u043C\u043D\u0430\u044F \u0442\u0435\u043C\u0430",
+        fr: "Quand votre syst\xE8me utilise un mode sombre"
       }
     },
     theme_schedule: {
@@ -59936,7 +59972,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Seleziona quali impostazioni del tema applicare in base al tuo tema di sistema.",
       pt: "Escolha qual prefer\xEAncia de tema aplicar com base no tema do seu sistema.",
       sv: "V\xE4lj f\xF6redraget tema att till\xE4mpa utg\xE5ende fr\xE5n ditt systemtema.",
-      ru: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0442\u0435\u043C\u0443, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u0431\u0443\u0434\u0435\u0442 \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0442\u044C\u0441\u044F \u0432 \u0437\u0430\u0432\u0438\u0441\u0438\u043C\u043E\u0441\u0442\u0438 \u043E\u0442 \u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0439 \u0442\u0435\u043C\u044B."
+      ru: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0442\u0435\u043C\u0443, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u0431\u0443\u0434\u0435\u0442 \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0442\u044C\u0441\u044F \u0432 \u0437\u0430\u0432\u0438\u0441\u0438\u043C\u043E\u0441\u0442\u0438 \u043E\u0442 \u0441\u0438\u0441\u0442\u0435\u043C\u043D\u043E\u0439 \u0442\u0435\u043C\u044B.",
+      fr: "Choisissez quel th\xE8me sera appliqu\xE9 selon le th\xE8me de votre syst\xE8me"
     },
     themes: {
       name: {
@@ -59947,7 +59984,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         pt: "Temas",
         sv: "Teman",
         ru: "\u0422\u0435\u043C\u044B",
-        fr: "Themes"
+        fr: "Th\xE8mes"
       },
       light: {
         en: "Light",
@@ -60008,7 +60045,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Colori",
       pt: "Cores",
       sv: "F\xE4rger",
-      ru: "\u0426\u0432\u0435\u0442\u0430"
+      ru: "\u0426\u0432\u0435\u0442\u0430",
+      fr: "Couleurs"
     },
     adaptive: {
       en: "Adaptive",
@@ -60017,7 +60055,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Adattivo",
       pt: "Adaptativo",
       sv: "Adaptiv",
-      ru: "\u0410\u0434\u0430\u043F\u0442\u0438\u0432\u043D\u044B\u0439"
+      ru: "\u0410\u0434\u0430\u043F\u0442\u0438\u0432\u043D\u044B\u0439",
+      fr: "Adaptatif"
     },
     adaptive_tip: {
       // the space on the end is intentional
@@ -60027,7 +60066,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Il tuo tema selezionato sar\xE0 {day} o {night}, in base al tuo tema di sistema. ",
       pt: "Sua prefer\xEAncia de tema ser\xE1 {day} ou {night}, com base no seu sistema. ",
       sv: "Ditt f\xF6redragna tema blir antigen {day} eller {night}, beroende p\xE5 ditt system. ",
-      ru: "\u041F\u0440\u0435\u0434\u043F\u043E\u0447\u0442\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0442\u0435\u043C\u0430 \u0431\u0443\u0434\u0435\u0442 {day} \u0438\u043B\u0438 {night} \u0432 \u0437\u0430\u0432\u0438\u0441\u0438\u043C\u043E\u0441\u0442\u0438 \u043E\u0442 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A \u0432\u0430\u0448\u0435\u0439 \u0441\u0438\u0441\u0442\u0435\u043C\u044B. "
+      ru: "\u041F\u0440\u0435\u0434\u043F\u043E\u0447\u0442\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0442\u0435\u043C\u0430 \u0431\u0443\u0434\u0435\u0442 {day} \u0438\u043B\u0438 {night} \u0432 \u0437\u0430\u0432\u0438\u0441\u0438\u043C\u043E\u0441\u0442\u0438 \u043E\u0442 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A \u0432\u0430\u0448\u0435\u0439 \u0441\u0438\u0441\u0442\u0435\u043C\u044B. ",
+      fr: "Vos pr\xE9f\xE9rences de th\xE8mes seront {day} ou {night}, selon votre syst\xE8me. "
     },
     change_schedule: {
       en: "Change schedule",
@@ -60036,7 +60076,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Cambia orari",
       pt: "Alterar cronograma",
       sv: "\xC4ndra schema",
-      ru: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0440\u0430\u0441\u043F\u0438\u0441\u0430\u043D\u0438\u0435"
+      ru: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0440\u0430\u0441\u043F\u0438\u0441\u0430\u043D\u0438\u0435",
+      fr: "Modifier les pr\xE9f\xE9rences"
     },
     change_my_colour_when: {
       name: {
@@ -60046,7 +60087,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Usa un colore di accento basato sul contesto quando",
         pt: "Usar uma cor de destaque baseada no contexto quando",
         sv: "Anv\xE4nd kontextbaserad accentf\xE4rg n\xE4r",
-        ru: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u043A\u043E\u043D\u0442\u0435\u043A\u0441\u0442\u043D\u044B\u0439 \u0430\u043A\u0446\u0435\u043D\u0442\u043D\u044B\u0439 \u0446\u0432\u0435\u0442, \u043A\u043E\u0433\u0434\u0430"
+        ru: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u043A\u043E\u043D\u0442\u0435\u043A\u0441\u0442\u043D\u044B\u0439 \u0430\u043A\u0446\u0435\u043D\u0442\u043D\u044B\u0439 \u0446\u0432\u0435\u0442, \u043A\u043E\u0433\u0434\u0430",
+        fr: "Utiliser une couleur d'accentuation contextuelle lorsque"
       },
       body: {
         en: "Temporarily override your selected accent to match album art",
@@ -60055,7 +60097,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Sovrascrivi temporaneamente il tuo colore di accento selezionato per abbinarsi con la copertina dell'album",
         pt: "Substituir temporariamente sua cor de destaque selecionada para combinar com a arte do \xE1lbum",
         sv: "\xC4ndra tillf\xE4lligt din valda accentf\xE4rg f\xF6r att matcha albumkonsten",
-        ru: "\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E \u0437\u0430\u043C\u0435\u043D\u044F\u0442\u044C \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u044B\u0439 \u0430\u043A\u0446\u0435\u043D\u0442\u043D\u044B\u0439 \u0446\u0432\u0435\u0442 \u043D\u0430 \u0446\u0432\u0435\u0442 \u043E\u0431\u043B\u043E\u0436\u043A\u0438 \u0430\u043B\u044C\u0431\u043E\u043C\u0430"
+        ru: "\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E \u0437\u0430\u043C\u0435\u043D\u044F\u0442\u044C \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u044B\u0439 \u0430\u043A\u0446\u0435\u043D\u0442\u043D\u044B\u0439 \u0446\u0432\u0435\u0442 \u043D\u0430 \u0446\u0432\u0435\u0442 \u043E\u0431\u043B\u043E\u0436\u043A\u0438 \u0430\u043B\u044C\u0431\u043E\u043C\u0430",
+        fr: "Remplacer temporairement votre couleur d'accentuation s\xE9lectionn\xE9e pour correspondre \xE0 la pochette d'album"
       }
     },
     hue_from_album: {
@@ -60066,7 +60109,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Navigo tra le pagine degli album",
       pt: "Navegando pelas p\xE1ginas de \xE1lbuns",
       sv: "Du \xE4r p\xE5 albumsidor",
-      ru: "\u041F\u0440\u043E\u0441\u043C\u0430\u0442\u0440\u0438\u0432\u0430\u044E\u0442\u0441\u044F \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432"
+      ru: "\u041F\u0440\u043E\u0441\u043C\u0430\u0442\u0440\u0438\u0432\u0430\u044E\u0442\u0441\u044F \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432",
+      fr: "Parcourir les pages d'album"
     },
     colourful_active: {
       // a sub-option for change_my_colour_when
@@ -60076,7 +60120,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Sto facendo lo scrobbling di un brano",
       pt: "Scrobblando uma faixa ativamente",
       sv: "Aktivt skrobblar en l\xE5t",
-      ru: "\u041F\u0440\u043E\u0438\u0441\u0445\u043E\u0434\u0438\u0442 \u0430\u043A\u0442\u0438\u0432\u043D\u044B\u0439 \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u0438\u043D\u0433 \u0442\u0440\u0435\u043A\u0430"
+      ru: "\u041F\u0440\u043E\u0438\u0441\u0445\u043E\u0434\u0438\u0442 \u0430\u043A\u0442\u0438\u0432\u043D\u044B\u0439 \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u0438\u043D\u0433 \u0442\u0440\u0435\u043A\u0430",
+      fr: "Scrobble activement une piste"
     },
     colourful_all: {
       // a sub-option for change_my_colour_when
@@ -60086,7 +60131,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Sto visualizzando un brano",
       pt: "Visualizando qualquer faixa",
       sv: "Visar en l\xE5t",
-      ru: "\u041F\u0440\u043E\u0441\u043C\u0430\u0442\u0440\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043B\u044E\u0431\u043E\u0439 \u0442\u0440\u0435\u043A"
+      ru: "\u041F\u0440\u043E\u0441\u043C\u0430\u0442\u0440\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043B\u044E\u0431\u043E\u0439 \u0442\u0440\u0435\u043A",
+      fr: "Visualise n'importe quelle piste"
     },
     configure: {
       en: "Configure",
@@ -60136,7 +60182,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Programmazione",
       pt: "Programa\xE7\xE3o",
       sv: "Spelschema",
-      ru: "\u0423\u0447\u0430\u0441\u0442\u043D\u0438\u043A\u0438"
+      ru: "\u0423\u0447\u0430\u0441\u0442\u043D\u0438\u043A\u0438",
+      fr: "Line-up"
     },
     attendance: {
       en: "Attendance",
@@ -60145,7 +60192,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Partecipazione",
       pt: "Comparecimento",
       sv: "N\xE4rvarande",
-      ru: "\u041F\u043E\u0441\u0435\u0449\u0430\u0435\u043C\u043E\u0441\u0442\u044C"
+      ru: "\u041F\u043E\u0441\u0435\u0449\u0430\u0435\u043C\u043E\u0441\u0442\u044C",
+      fr: "Pr\xE9sence"
     },
     top_badge: {
       en: "Top Badge",
@@ -60154,7 +60202,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Distintivo superiore",
       pt: "Emblema superior",
       sv: "Toppemblem",
-      ru: "\u0422\u043E\u043F \u0437\u043D\u0430\u0447\u043E\u043A"
+      ru: "\u0422\u043E\u043F \u0437\u043D\u0430\u0447\u043E\u043A",
+      fr: "Top Badge"
     },
     general: {
       en: "General",
@@ -60203,7 +60252,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Riproduzione",
       pt: "Reprodu\xE7\xE3o",
       sv: "Uppspelning",
-      ru: "\u0412\u043E\u0441\u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0434\u0435\u043D\u0438\u0435"
+      ru: "\u0412\u043E\u0441\u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0434\u0435\u043D\u0438\u0435",
+      fr: "Playback"
     },
     profile: {
       en: "Profile",
@@ -60223,7 +60273,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       es: "Ver perfil",
       pt: "Ver perfil",
       sv: "Visa profil",
-      ru: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u043F\u0440\u043E\u0444\u0438\u043B\u044C"
+      ru: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u043F\u0440\u043E\u0444\u0438\u043B\u044C",
+      fr: "Voir le profil"
     },
     edit_profile: {
       en: "Edit profile",
@@ -60364,7 +60415,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Un Natale senza senso",
           pt: "Um Natal Sem Sentido",
           sv: "A Nonsense Christmas",
-          ru: "\u0411\u0435\u0441\u0441\u043C\u044B\u0441\u043B\u0435\u043D\u043D\u043E\u0435 \u0420\u043E\u0436\u0434\u0435\u0441\u0442\u0432\u043E"
+          ru: "\u0411\u0435\u0441\u0441\u043C\u044B\u0441\u043B\u0435\u043D\u043D\u043E\u0435 \u0420\u043E\u0436\u0434\u0435\u0441\u0442\u0432\u043E",
+          fr: "A Nonsense Christmas"
         },
         fruitcake: {
           // reference to https://open.spotify.com/album/7EisdwWcodpmHxgpGVE5Pg
@@ -60373,7 +60425,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "torta di frutta",
           sv: "fruitcake",
           pt: "bolo de frutas",
-          ru: "\u0444\u0440\u0443\u043A\u0442\u043E\u0432\u044B\u0439 \u043A\u0435\u043A\u0441"
+          ru: "\u0444\u0440\u0443\u043A\u0442\u043E\u0432\u044B\u0439 \u043A\u0435\u043A\u0441",
+          fr: "fruitcake"
         },
         mistletoe: {
           en: "Mistletoe",
@@ -60381,7 +60434,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Vischio",
           sv: "Mistel",
           pt: "Visco",
-          ru: "\u041E\u043C\u0435\u043B\u0430"
+          ru: "\u041E\u043C\u0435\u043B\u0430",
+          fr: "Mistletoe"
         },
         festival: {
           en: "Christmas Eve",
@@ -60389,13 +60443,15 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Vigilia di Natale",
           sv: "Julafton",
           pt: "V\xE9spera de Natal",
-          ru: "\u0421\u043E\u0447\u0435\u043B\u044C\u043D\u0438\u043A"
+          ru: "\u0421\u043E\u0447\u0435\u043B\u044C\u043D\u0438\u043A",
+          fr: "Christmas Eve"
         }
       },
       exclusive: {
         en: "Limited time",
         es: "Tiempo limitado",
-        pt: "Tempo limitado"
+        pt: "Tempo limitado",
+        fr: "Dur\xE9e limit\xE9e"
       }
     },
     new_season: {
@@ -60499,7 +60555,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Gli eventi stagionali sono attivati in base al tuo fuso orario, che abbiamo calcolato come {offset}",
       pt: "Eventos sazonais s\xE3o realizados em seu fuso hor\xE1rio, que calculamos como {offset}",
       sv: "\xC5rstidsevenemang h\xE5lls i din tidszon, som vi r\xE4knade ut vara {offset}",
-      ru: "\u0421\u0435\u0437\u043E\u043D\u043D\u044B\u0435 \u0441\u043E\u0431\u044B\u0442\u0438\u044F \u043F\u0440\u043E\u0432\u043E\u0434\u044F\u0442\u0441\u044F \u043F\u043E \u0432\u0430\u0448\u0435\u043C\u0443 \u0447\u0430\u0441\u043E\u0432\u043E\u043C\u0443 \u043F\u043E\u044F\u0441\u0443, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u043C\u044B \u043E\u043F\u0440\u0435\u0434\u0435\u043B\u0438\u043B\u0438 \u043A\u0430\u043A {offset}"
+      ru: "\u0421\u0435\u0437\u043E\u043D\u043D\u044B\u0435 \u0441\u043E\u0431\u044B\u0442\u0438\u044F \u043F\u0440\u043E\u0432\u043E\u0434\u044F\u0442\u0441\u044F \u043F\u043E \u0432\u0430\u0448\u0435\u043C\u0443 \u0447\u0430\u0441\u043E\u0432\u043E\u043C\u0443 \u043F\u043E\u044F\u0441\u0443, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u043C\u044B \u043E\u043F\u0440\u0435\u0434\u0435\u043B\u0438\u043B\u0438 \u043A\u0430\u043A {offset}",
+      fr: "Les \xE9v\xE9nements saisonniers seront d\xE9clench\xE9s dans votre fuseau horaire, que nous avons calcul\xE9 comme {offset}"
     },
     calculated_offset: {
       // timezone offset
@@ -60593,7 +60650,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Lan\xE7amentos",
       sv: "Skivsl\xE4pp",
       ru: "\u0420\u0435\u043B\u0438\u0437\u044B",
-      fr: "Publication"
+      fr: "Sorties"
     },
     no_releases_found: {
       en: "No releases found here",
@@ -60601,7 +60658,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Nessuna pubblicazione trovata",
       ru: "\u0417\u0434\u0435\u0441\u044C \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u043E \u043D\u0438 \u043E\u0434\u043D\u043E\u0433\u043E \u0440\u0435\u043B\u0438\u0437\u0430",
       pt: "Nenhum lan\xE7amento encontrado aqui",
-      fr: "Pas de publication trouv\xE9e"
+      fr: "Pas de sortie trouv\xE9e"
     },
     tracklist_source: {
       name: {
@@ -60640,14 +60697,16 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Paradas",
       ja: "\u30C1\u30E3\u30FC\u30C8",
       sv: "Topplistor",
-      ru: "\u0427\u0430\u0440\u0442\u044B"
+      ru: "\u0427\u0430\u0440\u0442\u044B",
+      fr: "Charts"
     },
     view_the_charts: {
       en: "View the charts",
       es: "Ver las listas",
       it: "Visualizza le classifiche",
       pt: "Ver as paradas",
-      ru: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0447\u0430\u0440\u0442\u044B"
+      ru: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0447\u0430\u0440\u0442\u044B",
+      fr: "Voir les charts"
     },
     welcome_back_user: {
       en: "Welcome back {user}!",
@@ -60766,7 +60825,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Questa \xE8 un'azione permanente, fai attenzione da dove stai copiando",
       pt: "Esta \xE9 uma a\xE7\xE3o permanente, cuidado com o lugar de onde voc\xEA est\xE1 copiando",
       sv: "Det h\xE4r \xE4r permanent, oberoende av vart du kopierar ifr\xE5n",
-      ru: "\u042D\u0442\u043E \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043D\u0435\u043E\u0431\u0440\u0430\u0442\u0438\u043C\u043E, \u0431\u0443\u0434\u044C\u0442\u0435 \u0432\u043D\u0438\u043C\u0430\u0442\u0435\u043B\u044C\u043D\u044B \u043A \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0443 \u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F"
+      ru: "\u042D\u0442\u043E \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043D\u0435\u043E\u0431\u0440\u0430\u0442\u0438\u043C\u043E, \u0431\u0443\u0434\u044C\u0442\u0435 \u0432\u043D\u0438\u043C\u0430\u0442\u0435\u043B\u044C\u043D\u044B \u043A \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0443 \u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F",
+      fr: "Ceci est une action permanente"
     },
     export: {
       en: "Export",
@@ -60786,7 +60846,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Esporta configurazione",
       pt: "Exportar configura\xE7\xF5es",
       sv: "Exportera inst\xE4llningar",
-      ru: "\u042D\u043A\u0441\u043F\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438"
+      ru: "\u042D\u043A\u0441\u043F\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438",
+      fr: "Exporter les param\xE8tres"
     },
     reset: {
       en: "Reset",
@@ -60826,7 +60887,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Opzione ripristinata alle impostazioni predefinite",
       pt: "Restaurar itens para o padr\xE3o",
       sv: "\xC5terst\xE4ll till standard",
-      ru: "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u044D\u043B\u0435\u043C\u0435\u043D\u0442 \u0434\u043E \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E"
+      ru: "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u044D\u043B\u0435\u043C\u0435\u043D\u0442 \u0434\u043E \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E",
+      fr: "R\xE9initialiser les objets par d\xE9faut"
     },
     make_a_backup: {
       en: "Make a backup",
@@ -60846,6 +60908,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Not\xEDcias",
       sv: "Nytt",
       ru: "\u041D\u043E\u0432\u043E\u0441\u0442\u0438",
+      fr: "Actualit\xE9s",
       type: {
         major: {
           en: "Major release",
@@ -60854,7 +60917,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           // should be 'maggiore' as literal translation of 'major', but it sounds awful so falling back to 'important' ~cuto
           pt: "Lan\xE7amento principal",
           sv: "St\xF6rre utg\xE5va",
-          ru: "\u041A\u0440\u0443\u043F\u043D\u044B\u0439 \u0440\u0435\u043B\u0438\u0437"
+          ru: "\u041A\u0440\u0443\u043F\u043D\u044B\u0439 \u0440\u0435\u043B\u0438\u0437",
+          fr: "Sortie majeur"
         },
         minor: {
           en: "Minor release",
@@ -60862,7 +60926,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Aggiornamento secondario",
           sv: "Mindre utg\xE5va",
           pt: "Lan\xE7amento secundario",
-          ru: "\u041C\u0435\u043B\u043A\u0438\u0439 \u0440\u0435\u043B\u0438\u0437"
+          ru: "\u041C\u0435\u043B\u043A\u0438\u0439 \u0440\u0435\u043B\u0438\u0437",
+          fr: "Sortie mineur"
         }
       }
     },
@@ -60873,7 +60938,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Novit\xE0 da {user}",
       pt: "Not\xEDcias de {user}",
       sv: "Nytt fr\xE5n {user}",
-      ru: "\u041D\u043E\u0432\u043E\u0441\u0442\u0438 \u043E\u0442 {user}"
+      ru: "\u041D\u043E\u0432\u043E\u0441\u0442\u0438 \u043E\u0442 {user}",
+      fr: "Actualit\xE9s de {user}"
     },
     default: {
       en: "Default",
@@ -60882,7 +60948,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Predefinito",
       pt: "Padr\xE3o",
       sv: "Standard",
-      ru: "\u041F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E"
+      ru: "\u041F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E",
+      fr: "Par d\xE9faut"
     },
     avatar: {
       en: "Avatar",
@@ -60891,7 +60958,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Foto profilo",
       pt: "Foto de perfil",
       sv: "Profilbild",
-      ru: "\u0410\u0432\u0430\u0442\u0430\u0440"
+      ru: "\u0410\u0432\u0430\u0442\u0430\u0440",
+      fr: "Avatar"
     },
     customise: {
       en: "Customise",
@@ -60900,7 +60968,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Personalizza",
       pt: "Customizar",
       sv: "Anpassa",
-      ru: "\u041D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C"
+      ru: "\u041D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C",
+      fr: "Personnaliser"
     },
     convert: {
       en: "Convert",
@@ -60909,7 +60978,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Converti",
       pt: "Converter",
       sv: "Konvertera",
-      ru: "\u041A\u043E\u043D\u0432\u0435\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C"
+      ru: "\u041A\u043E\u043D\u0432\u0435\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C",
+      fr: "Convertir"
     },
     convert_from_hex: {
       en: "Convert colour",
@@ -60918,7 +60988,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Converti colore",
       pt: "Converter cor",
       sv: "Konvertera f\xE4rg",
-      ru: "\u041A\u043E\u043D\u0432\u0435\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0446\u0432\u0435\u0442"
+      ru: "\u041A\u043E\u043D\u0432\u0435\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0446\u0432\u0435\u0442",
+      fr: "Convertir la couleur"
     },
     fonts: {
       en: "Fonts",
@@ -60938,7 +61009,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Cor de destaque",
       pl: "Kolor akcentu (hue)",
       sv: "Accentf\xE4rg",
-      ru: "\u041E\u0441\u043D\u043E\u0432\u043D\u043E\u0439 \u0446\u0432\u0435\u0442"
+      ru: "\u041E\u0441\u043D\u043E\u0432\u043D\u043E\u0439 \u0446\u0432\u0435\u0442",
+      fr: "Couleur d'accentuation"
     },
     sat: {
       en: "Vibrancy",
@@ -60948,7 +61020,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Vivacidade",
       pl: "Nasycenie (saturation)",
       sv: "F\xE4rgm\xE4ttnad",
-      ru: "\u041D\u0430\u0441\u044B\u0449\u0435\u043D\u043D\u043E\u0441\u0442\u044C"
+      ru: "\u041D\u0430\u0441\u044B\u0449\u0435\u043D\u043D\u043E\u0441\u0442\u044C",
+      fr: "Vibrance"
     },
     lit: {
       en: "Lightness",
@@ -60958,7 +61031,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Claridade",
       pl: "Jasno\u015B\u0107 (lightness)",
       sv: "Ljushet",
-      ru: "\u042F\u0440\u043A\u043E\u0441\u0442\u044C"
+      ru: "\u042F\u0440\u043A\u043E\u0441\u0442\u044C",
+      fr: "Luminosit\xE9"
     },
     solarium: {
       name: {
@@ -60968,7 +61042,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Attiva effetti di vetro del solario",
         pt: "Ativar efeitos de vidro Solarium",
         sv: "Aktivera solariumsglaseffekter",
-        ru: "\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u044D\u0444\u0444\u0435\u043A\u0442 \u043C\u0430\u0442\u043E\u0432\u043E\u0433\u043E \u0441\u0442\u0435\u043A\u043B\u0430 Solarium"
+        ru: "\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u044D\u0444\u0444\u0435\u043A\u0442 \u043C\u0430\u0442\u043E\u0432\u043E\u0433\u043E \u0441\u0442\u0435\u043A\u043B\u0430 Solarium",
+        fr: "Activer les effets de verre Solarium"
       },
       body: {
         en: "Apply a see-through glassy material to many surfaces, which may degrade performance on some devices",
@@ -60977,7 +61052,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Applica un materiale vetrato traslucido a molte superfici, che potrebbe degradare le prestazioni su alcuni dispositivi",
         pt: "Aplicar um material transl\xFAcido e vidrado a v\xE1rias superf\xEDcies, o que pode reduzir o desempenho em alguns dispositivos",
         sv: "L\xE4g till ett genomskinligt glasliknande material till m\xE5nga ytor, som kan degradera prestanda p\xE5 vissa enheter",
-        ru: "\u041F\u0440\u0438\u043C\u0435\u043D\u044F\u0435\u0442 \u043F\u043E\u043B\u0443\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u044B\u0439 \u0441\u0442\u0435\u043A\u043B\u044F\u043D\u043D\u044B\u0439 \u043C\u0430\u0442\u0435\u0440\u0438\u0430\u043B \u043A\u043E \u043C\u043D\u043E\u0433\u0438\u043C \u043F\u043E\u0432\u0435\u0440\u0445\u043D\u043E\u0441\u0442\u044F\u043C, \u0447\u0442\u043E \u043C\u043E\u0436\u0435\u0442 \u0441\u043D\u0438\u0437\u0438\u0442\u044C \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u044C \u043D\u0430 \u043D\u0435\u043A\u043E\u0442\u043E\u0440\u044B\u0445 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0430\u0445"
+        ru: "\u041F\u0440\u0438\u043C\u0435\u043D\u044F\u0435\u0442 \u043F\u043E\u043B\u0443\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u044B\u0439 \u0441\u0442\u0435\u043A\u043B\u044F\u043D\u043D\u044B\u0439 \u043C\u0430\u0442\u0435\u0440\u0438\u0430\u043B \u043A\u043E \u043C\u043D\u043E\u0433\u0438\u043C \u043F\u043E\u0432\u0435\u0440\u0445\u043D\u043E\u0441\u0442\u044F\u043C, \u0447\u0442\u043E \u043C\u043E\u0436\u0435\u0442 \u0441\u043D\u0438\u0437\u0438\u0442\u044C \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u044C \u043D\u0430 \u043D\u0435\u043A\u043E\u0442\u043E\u0440\u044B\u0445 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0430\u0445",
+        fr: "Appliquer l' un mat\xE9riau vitreux transparent sur de nombreuses surface peut d\xE9grader les performances sur certains appareils"
       }
     },
     seasonal_warning: {
@@ -60987,7 +61063,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Questa stagione ha un colore di accento predefinito personalizzato!",
       pt: "Esta esta\xE7\xE3o tem uma cor de destaque personalizada!",
       sv: "Denna \xE5rstid har en anpassad f\xE4rg!",
-      ru: "\u042D\u0442\u043E\u0442 \u0441\u0435\u0437\u043E\u043D \u0438\u043C\u0435\u0435\u0442 \u0441\u043E\u0431\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439 \u0430\u043A\u0446\u0435\u043D\u0442\u043D\u044B\u0439 \u0446\u0432\u0435\u0442 \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E!"
+      ru: "\u042D\u0442\u043E\u0442 \u0441\u0435\u0437\u043E\u043D \u0438\u043C\u0435\u0435\u0442 \u0441\u043E\u0431\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439 \u0430\u043A\u0446\u0435\u043D\u0442\u043D\u044B\u0439 \u0446\u0432\u0435\u0442 \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E!",
+      fr: "Cette saison a une couleur d'accentuation personnalis\xE9e par d\xE9faut"
     },
     card_background_saturation: {
       name: {
@@ -60997,7 +61074,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Vivacit\xE0 dello sfondo delle carte",
         pt: "Vivacidade de fundo do cart\xE3o",
         sv: "Bakgrundsf\xE4rg",
-        ru: "\u041D\u0430\u0441\u044B\u0449\u0435\u043D\u043D\u043E\u0441\u0442\u044C \u0444\u043E\u043D\u0430 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438"
+        ru: "\u041D\u0430\u0441\u044B\u0449\u0435\u043D\u043D\u043E\u0441\u0442\u044C \u0444\u043E\u043D\u0430 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438",
+        fr: "Saturation de l'arri\xE8re plan"
       },
       body: {
         en: "Bring some colour into your world (or reduce it)",
@@ -61006,7 +61084,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Porta un po' di colore nella tua vita (o riducilo)",
         pt: "Traz algumas cores ao mundo (ou diminui elas)",
         sv: "Skaffa lite f\xE4rg i din v\xE4rld (eller minska den)",
-        ru: "\u0414\u043E\u0431\u0430\u0432\u044C\u0442\u0435 \u043A\u0440\u0430\u0441\u043E\u043A \u0432 \u0441\u0432\u043E\u0439 \u043C\u0438\u0440 (\u0438\u043B\u0438 \u0443\u043C\u0435\u043D\u044C\u0448\u0438\u0442\u0435 \u0438\u0445)"
+        ru: "\u0414\u043E\u0431\u0430\u0432\u044C\u0442\u0435 \u043A\u0440\u0430\u0441\u043E\u043A \u0432 \u0441\u0432\u043E\u0439 \u043C\u0438\u0440 (\u0438\u043B\u0438 \u0443\u043C\u0435\u043D\u044C\u0448\u0438\u0442\u0435 \u0438\u0445)",
+        fr: "Ajoutez de la couleur \xE0 votre monde ! (ou r\xE9duisez-l\xE0)"
       }
     },
     noise: {
@@ -61016,7 +61095,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Opacit\xE0 della sovrapposizione di rumore",
         sv: "Brus\xF6verl\xE4ggsopacitet",
         ru: "\u041D\u0435\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u043E\u0441\u0442\u044C \u043D\u0430\u043B\u043E\u0436\u0435\u043D\u0438\u044F \u0448\u0443\u043C\u0430",
-        pt: "Opacidade da sobreposi\xE7\xE3o de ru\xEDdo"
+        pt: "Opacidade da sobreposi\xE7\xE3o de ru\xEDdo",
+        fr: "Niveau d'opcait\xE9 du grain"
       },
       body: {
         en: "Apply a coat of subtle noise to add variation to solid backgrounds",
@@ -61024,7 +61104,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Applica un mantello di rumore leggero per aggiungere variet\xE0 agli sfondi solidi",
         sv: "Till\xE4mpa ett brus\xF6verl\xE4gg f\xF6r lite variation p\xE5 enf\xE4rgade bakgrunder",
         ru: "\u041D\u0430\u043B\u043E\u0436\u0438\u0442\u044C \u0442\u043E\u043D\u043A\u0438\u0439 \u0441\u043B\u043E\u0439 \u0448\u0443\u043C\u0430, \u0447\u0442\u043E\u0431\u044B \u0434\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u0440\u0430\u0437\u043D\u043E\u043E\u0431\u0440\u0430\u0437\u0438\u044F \u043E\u0434\u043D\u043E\u0442\u043E\u043D\u043D\u044B\u043C \u0444\u043E\u043D\u0430\u043C",
-        pt: "Aplica uma camada de ru\xEDdo sutil para adicionar varia\xE7\xE3o a fundos s\xF3lidos"
+        pt: "Aplica uma camada de ru\xEDdo sutil para adicionar varia\xE7\xE3o a fundos s\xF3lidos",
+        fr: "Ajoute une couche subtile de grain pour ajouter de la variation aux fond unis"
       }
     },
     save: {
@@ -61108,7 +61189,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Salta",
       pt: "Pular",
       sv: "Hoppa \xF6ver",
-      ru: "\u041F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442\u044C"
+      ru: "\u041F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442\u044C",
+      fr: "Passer"
     },
     send: {
       en: "Send",
@@ -61423,7 +61505,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Ascoltatori",
       pt: "Ouvintes",
       sv: "Lyssnare",
-      ru: "\u0421\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0438"
+      ru: "\u0421\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0438",
+      fr: "Auditeurs"
     },
     listeners_you_know: {
       en: "Listeners You Know",
@@ -61432,7 +61515,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Ascoltatori che conosci",
       pt: "Ouvintes que voc\xEA conhece",
       sv: "Lyssnare du k\xE4nner",
-      ru: "\u0417\u043D\u0430\u043A\u043E\u043C\u044B\u0435 \u0441\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0438"
+      ru: "\u0417\u043D\u0430\u043A\u043E\u043C\u044B\u0435 \u0441\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0438",
+      fr: "Auditeurs que vous connaissez"
     },
     count_listeners: {
       en: "{c} listeners",
@@ -61441,7 +61525,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "{c} ascoltatori",
       pt: "{c} ouvintes",
       sv: "{c} lyssnare",
-      ru: "{c} \u0441\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0435\u0439"
+      ru: "{c} \u0441\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0435\u0439",
+      fr: "{c} auditeurs"
     },
     tag: {
       en: "Tag",
@@ -61450,7 +61535,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Tag",
       sv: "Tagg",
       ru: "\u0422\u0435\u0433",
-      pt: "Tag"
+      pt: "Tag",
+      fr: "Tag"
     },
     tags: {
       en: "Tags",
@@ -61460,7 +61546,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       ja: "\u30BF\u30B0",
       sv: "Taggar",
       ru: "\u0422\u0435\u0433\u0438",
-      pt: "Tags"
+      pt: "Tags",
+      fr: "Tags"
     },
     reports: {
       // last.fm listening reports
@@ -61471,7 +61558,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       ja: "\u30EC\u30DD\u30FC\u30C8",
       pt: "Relat\xF3rio",
       sv: "Lyssningsrapport",
-      ru: "\u041E\u0442\u0447\u0435\u0442\u044B"
+      ru: "\u041E\u0442\u0447\u0435\u0442\u044B",
+      fr: "Rapports"
     },
     artist_lower: {
       // used inside a sentence not on its own,
@@ -61482,7 +61570,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "artista",
       pt: "artista",
       sv: "artistnamnet",
-      ru: "\u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C"
+      ru: "\u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C",
+      fr: "artiste"
     },
     album_lower: {
       // used inside a sentence not on its own,
@@ -61493,7 +61582,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "album",
       pt: "\xE1lbum",
       sv: "albumtiteln",
-      ru: "\u0430\u043B\u044C\u0431\u043E\u043C"
+      ru: "\u0430\u043B\u044C\u0431\u043E\u043C",
+      fr: "album"
     },
     track_lower: {
       // used inside a sentence not on its own,
@@ -61504,7 +61594,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "brano",
       pt: "faixa",
       sv: "l\xE5ten",
-      ru: "\u0442\u0440\u0435\u043A"
+      ru: "\u0442\u0440\u0435\u043A",
+      fr: "piste"
     },
     lotus_cta: {
       // {t} is replaced by one of the 3 above
@@ -61528,7 +61619,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "L'uso delle maiuscole per questo {t} \xE8 corretto?",
         pt: "Esse(a) {t} est\xE1 capitalizado(a) corretamente?",
         sv: "St\xE4mmer kapitaliseringen p\xE5 {t}?",
-        ru: "\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E \u043B\u0438 \u043D\u0430\u043F\u0438\u0441\u0430\u043D \u0440\u0435\u0433\u0438\u0441\u0442\u0440 \u044D\u0442\u043E\u0433\u043E {t}?"
+        ru: "\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E \u043B\u0438 \u043D\u0430\u043F\u0438\u0441\u0430\u043D \u0440\u0435\u0433\u0438\u0441\u0442\u0440 \u044D\u0442\u043E\u0433\u043E {t}?",
+        fr: "Cet(te) {t} est il/elle capitalis\xE9(e) correctement ?"
       }
     },
     current: {
@@ -61538,7 +61630,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Attuale",
       sv: "Nuvarande",
       ru: "\u0422\u0435\u043A\u0443\u0449\u0438\u0439",
-      pt: "Atual"
+      pt: "Atual",
+      fr: "Actuel"
     },
     current_tip: {
       en: "This is the original capitalisation present on Last.fm",
@@ -61556,7 +61649,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Correzione",
       pt: "Corre\xE7\xE3o",
       sv: "Korrigering",
-      ru: "\u0418\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435"
+      ru: "\u0418\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435",
+      fr: "Correction"
     },
     correction_tip: {
       en: "This is the correct capitalisation, as decided by the artist",
@@ -61565,7 +61659,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Questo \xE8 l'uso delle maiuscole corretto, come deciso dall'artista",
       sv: "Det h\xE4r \xE4r r\xE4tt kapitalisering, som best\xE4md av artisten",
       ru: "\u042D\u0442\u043E \u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u044B\u0439 \u0440\u0435\u0433\u0438\u0441\u0442\u0440, \u043E\u043F\u0440\u0435\u0434\u0435\u043B\u0435\u043D\u043D\u044B\u0439 \u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u0435\u043C",
-      pt: "Esta \xE9 a capitaliza\xE7\xE3o correta, conforme decidido pelo artista"
+      pt: "Esta \xE9 a capitaliza\xE7\xE3o correta, conforme decidido pelo artista",
+      fr: "Voici la capitalisation correct, comme d\xE9cid\xE9e par l'artiste"
     },
     sources: {
       en: "Sources",
@@ -61574,7 +61669,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Sorgenti",
       sv: "K\xE4llor",
       ru: "\u0418\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0438",
-      pt: "Fontes"
+      pt: "Fontes",
+      fr: "Sources"
     },
     sources_tip: {
       en: "Provide reputable sources where this capitalisation is present, excluding sites like Wikipedia, RYM, AOTY, and MusicBrainz",
@@ -61592,7 +61688,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Suggerisci",
       sv: "F\xF6resl\xE5",
       ru: "\u041F\u0440\u0435\u0434\u043B\u043E\u0436\u0438\u0442\u044C",
-      pt: "Sugerir"
+      pt: "Sugerir",
+      fr: "Sugg\xE9rer"
     },
     please_match_the_format: {
       en: "Only capitalisation changes are allowed",
@@ -61601,7 +61698,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Sono consentiti solo i cambi relativi all'uso delle maiuscole",
       sv: "Endast \xE4ndringar p\xE5 kapitalisering \xE4r till\xE5tet",
       ru: "\u0414\u043E\u043F\u0443\u0441\u043A\u0430\u044E\u0442\u0441\u044F \u0442\u043E\u043B\u044C\u043A\u043E \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u044F \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430",
-      pt: "Apenas mudan\xE7as de capitaliza\xE7\xE3o s\xE3o permitidas"
+      pt: "Apenas mudan\xE7as de capitaliza\xE7\xE3o s\xE3o permitidas",
+      fr: "Seulement les changement de capitalisation sont autoris\xE9s"
     },
     suggest_correction: {
       // suggest a correction for the above system
@@ -61611,7 +61709,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Suggerisci una correzione",
       pt: "Sugira uma corre\xE7\xE3o",
       sv: "F\xF6resl\xE5 en \xE4ndring",
-      ru: "\u041F\u0440\u0435\u0434\u043B\u043E\u0436\u0438\u0442\u044C \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435"
+      ru: "\u041F\u0440\u0435\u0434\u043B\u043E\u0436\u0438\u0442\u044C \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435",
+      fr: "Sugg\xE9rer une correction"
     },
     recent_tracks: {
       en: "Recent Tracks",
@@ -61654,7 +61753,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Top Faixas",
       ja: "\u4EBA\u6C17\u30C8\u30E9\u30C3\u30AF",
       sv: "Toppl\xE5tar",
-      ru: "\u041B\u0443\u0447\u0448\u0438\u0435 \u0442\u0440\u0435\u043A\u0438"
+      ru: "\u041B\u0443\u0447\u0448\u0438\u0435 \u0442\u0440\u0435\u043A\u0438",
+      fr: "Top Pistes"
     },
     top_track: {
       en: "Top Track",
@@ -61663,7 +61763,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Brano pi\xF9 ascoltato",
       pt: "Top Faixa",
       sv: "Toppl\xE5t",
-      ru: "\u041B\u0443\u0447\u0448\u0438\u0439 \u0442\u0440\u0435\u043A"
+      ru: "\u041B\u0443\u0447\u0448\u0438\u0439 \u0442\u0440\u0435\u043A",
+      fr: "Top Piste"
     },
     you_share_count_with: {
       // as in your musical taste % between you and someone else
@@ -61675,6 +61776,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Voce \xE9 {c} compat\xEDvel",
       sv: "Du \xE4r {c} kompatibel",
       ru: "\u0412\u0430\u0448\u0430 \u0441\u043E\u0432\u043C\u0435\u0441\u0442\u0438\u043C\u043E\u0441\u0442\u044C {c}",
+      fr: "Vous \xEAtes {c} compatible",
       two: {
         en: "{artist1}, {artist2}",
         de: "{artist1}, {artist2}",
@@ -61683,7 +61785,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         pt: "{artist1}, {artist2}",
         sv: "{artist1}, {artist2}",
         ja: "{artist1}\u3001{artist2}",
-        ru: "{artist1}, {artist2}"
+        ru: "{artist1}, {artist2}",
+        fr: "{artist1}, {artist2}"
       },
       three: {
         en: "{artist1}, {artist2}, {artist3}",
@@ -61693,7 +61796,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         pt: "{artist1}, {artist2}, {artist3}",
         sv: "{artist1}, {artist2}, {artist3}",
         ja: "{artist1}\u3001{artist2}\u3001{artist3}",
-        ru: "{artist1}, {artist2}, {artist3}"
+        ru: "{artist1}, {artist2}, {artist3}",
+        fr: "{artist1}, {artist2}, {artist3}"
       }
     },
     taste_similarity: {
@@ -61703,7 +61807,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Similarit\xE0 dei gusti",
       pt: "Similaridade de gostos",
       sv: "Smaklikhet",
-      ru: "\u0421\u0445\u043E\u0436\u0435\u0441\u0442\u044C \u0432\u043A\u0443\u0441\u043E\u0432"
+      ru: "\u0421\u0445\u043E\u0436\u0435\u0441\u0442\u044C \u0432\u043A\u0443\u0441\u043E\u0432",
+      fr: "Go\xFBts similaires"
     },
     message: {
       // as in a direct message
@@ -61713,7 +61818,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Invia messaggio",
       pt: "Mensagem",
       sv: "Meddela",
-      ru: "\u0421\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0435"
+      ru: "\u0421\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0435",
+      fr: "Message"
     },
     join_discord: {
       en: "Join Discord",
@@ -61794,7 +61900,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Ricevi un distintivo del profilo e un grande grazie da katelyn <3",
       pt: "Receba um emblema no seu perfil e um obrigad\xE3o da katelyn por apoiar <3",
       sv: "F\xE5 ett emblem p\xE5 din profil och ett stort tack fr\xE5n katelyn <3",
-      ru: "\u041F\u043E\u043B\u0443\u0447\u0438\u0442\u0435 \u0437\u043D\u0430\u0447\u043E\u043A \u043F\u0440\u043E\u0444\u0438\u043B\u044F \u0438 \u0431\u043E\u043B\u044C\u0448\u0443\u044E \u0431\u043B\u0430\u0433\u043E\u0434\u0430\u0440\u043D\u043E\u0441\u0442\u044C \u043E\u0442 katelyn <3"
+      ru: "\u041F\u043E\u043B\u0443\u0447\u0438\u0442\u0435 \u0437\u043D\u0430\u0447\u043E\u043A \u043F\u0440\u043E\u0444\u0438\u043B\u044F \u0438 \u0431\u043E\u043B\u044C\u0448\u0443\u044E \u0431\u043B\u0430\u0433\u043E\u0434\u0430\u0440\u043D\u043E\u0441\u0442\u044C \u043E\u0442 katelyn <3",
+      fr: "Recevez un badge de profil et un grand merci de la part de katelyn <3"
     },
     you_are_a_sponsor: {
       en: "You are a sponsor, thank you! :3",
@@ -61803,7 +61910,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Sei uno sponsor, grazie! :3",
       pt: "Voc\xEA \xE9 um apoiador, muito obrigado! :3",
       sv: "Du \xE4r en sponsor, tack s\xE5 mycket! :3",
-      ru: "\u0412\u044B \u044F\u0432\u043B\u044F\u0435\u0442\u0435\u0441\u044C \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u043E\u043C, \u0441\u043F\u0430\u0441\u0438\u0431\u043E! :3"
+      ru: "\u0412\u044B \u044F\u0432\u043B\u044F\u0435\u0442\u0435\u0441\u044C \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u043E\u043C, \u0441\u043F\u0430\u0441\u0438\u0431\u043E! :3",
+      fr: "Vous \xEAtes un sponsor, merci ! :3"
     },
     sponsor_get_badge: {
       en: "A monthly sponsorship grants you a custom badge of your choosing",
@@ -61812,7 +61920,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Una sponsorizzazione mensile ti permette di ottenere un distintivo personalizzato a tua scelta",
       pt: "Um apoio mensal lhe d\xE1 um emblema personalizado de sua escolha",
       sv: "Med ett m\xE5natligt sponsorskap f\xE5r du ett emblem du sj\xE4lv kan anpassa",
-      ru: "\u0415\u0436\u0435\u043C\u0435\u0441\u044F\u0447\u043D\u043E\u0435 \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u0441\u0442\u0432\u043E \u043F\u0440\u0435\u0434\u043E\u0441\u0442\u0430\u0432\u043B\u044F\u0435\u0442 \u0432\u0430\u043C \u043D\u0430 \u0432\u044B\u0431\u043E\u0440 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u043B\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u0437\u043D\u0430\u0447\u043E\u043A"
+      ru: "\u0415\u0436\u0435\u043C\u0435\u0441\u044F\u0447\u043D\u043E\u0435 \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u0441\u0442\u0432\u043E \u043F\u0440\u0435\u0434\u043E\u0441\u0442\u0430\u0432\u043B\u044F\u0435\u0442 \u0432\u0430\u043C \u043D\u0430 \u0432\u044B\u0431\u043E\u0440 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u043B\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u0437\u043D\u0430\u0447\u043E\u043A",
+      fr: "Un abonnement sponsor mensuel vous permet de recevoir un badge personnalis\xE9 de votre choix"
     },
     sponsor_no_badge: {
       en: "A custom badge is only available with a monthly sponsorship.",
@@ -61821,7 +61930,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Un distintivo personalizzato \xE8 disponibile solo con una sponsorizzazione mensile.",
       pt: "Um emblema personalizado s\xF3 est\xE1 dispon\xEDvel com um apoio mensal.",
       sv: "Ett eget anpassat emblem finns bara tillg\xE4ngligt med m\xE5natligt sponsorskap.",
-      ru: "\u041F\u0435\u0440\u0441\u043E\u043D\u0430\u043B\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u0437\u043D\u0430\u0447\u043E\u043A \u0434\u043E\u0441\u0442\u0443\u043F\u0435\u043D \u0442\u043E\u043B\u044C\u043A\u043E \u043F\u0440\u0438 \u0435\u0436\u0435\u043C\u0435\u0441\u044F\u0447\u043D\u043E\u043C \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u0441\u0442\u0432\u0435."
+      ru: "\u041F\u0435\u0440\u0441\u043E\u043D\u0430\u043B\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u0437\u043D\u0430\u0447\u043E\u043A \u0434\u043E\u0441\u0442\u0443\u043F\u0435\u043D \u0442\u043E\u043B\u044C\u043A\u043E \u043F\u0440\u0438 \u0435\u0436\u0435\u043C\u0435\u0441\u044F\u0447\u043D\u043E\u043C \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u0441\u0442\u0432\u0435.",
+      fr: "Un badge personnalis\xE9 est uniquement disponible avec un abonnement sponsor mensuel"
     },
     manage_sponsor: {
       en: "Manage sponsorship",
@@ -61831,7 +61941,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Gerenciar apoio",
       sv: "Sponsorskapsinst\xE4llningar",
       ru: "\u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0441\u043F\u043E\u043D\u0441\u043E\u0440\u0441\u0442\u0432\u043E\u043C",
-      fr: "G\xE9rer la sponsorisation"
+      fr: "G\xE9rer la souscription"
     },
     view: {
       en: "View",
@@ -61996,7 +62106,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Collega a {link}",
       pt: "Links para {link}",
       sv: "L\xE4nkas till {link}",
-      ru: "\u0421\u0441\u044B\u043B\u043A\u0438 \u043D\u0430 {link}"
+      ru: "\u0421\u0441\u044B\u043B\u043A\u0438 \u043D\u0430 {link}",
+      fr: "li\xE9 \xE0 {link}"
     },
     explore_in_library: {
       en: "Explore in library",
@@ -62037,7 +62148,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Mix",
       sv: "Mix",
       ru: "\u041C\u0438\u043A\u0441",
-      pt: "Mix"
+      pt: "Mix",
+      fr: "Mix"
     },
     recommended: {
       // recommended music
@@ -62407,7 +62519,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Commenti e risposte da te in tutto il sito",
           pt: "Seus coment\xE1rios e respostas ao redor do site",
           sv: "Kommentarer och svar fr\xE5n dig \xF6ver hela sidan",
-          ru: "\u0412\u0430\u0448\u0438 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0438 \u0438 \u043E\u0442\u0432\u0435\u0442\u044B \u043D\u0430 \u0441\u0430\u0439\u0442\u0435"
+          ru: "\u0412\u0430\u0448\u0438 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0438 \u0438 \u043E\u0442\u0432\u0435\u0442\u044B \u043D\u0430 \u0441\u0430\u0439\u0442\u0435",
+          fr: "Commentaires et r\xE9ponses venant de vous sur `l'ensemble du site"
         },
         image: {
           en: "Uploading images and starring for your layout",
@@ -62417,7 +62530,9 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           // 'star'/'to star' sounds incredibly bad to me in this context, falling back to 'selection' here ~cuto
           pt: "Imagens enviadas e favoritos do seu layout",
           sv: "Uppladdning av bilder och v\xE4ljer favoritbilder",
-          ru: "\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0430 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0439 \u0438 \u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0438\u0445 \u0432 \u0438\u0437\u0431\u0440\u0430\u043D\u043D\u043E\u0435 \u0434\u043B\u044F \u0432\u0430\u0448\u0435\u0433\u043E \u043C\u0430\u043A\u0435\u0442\u0430"
+          ru: "\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0430 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0439 \u0438 \u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0438\u0445 \u0432 \u0438\u0437\u0431\u0440\u0430\u043D\u043D\u043E\u0435 \u0434\u043B\u044F \u0432\u0430\u0448\u0435\u0433\u043E \u043C\u0430\u043A\u0435\u0442\u0430",
+          fr: "T\xE9l\xE9charger des images et ajouter des \xE9toiles pour votre mise en page"
+          // Hard to translate "starring" in this context, i used the litteral translation but sounds bad to me
         },
         obsess: {
           en: "Tracks you have on loop",
@@ -62426,7 +62541,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Brani che ascolti a ripetizione",
           pt: "Faixas que voc\xEA tem em loop",
           sv: "L\xE5tar du \xE4r besatt av",
-          ru: "\u0422\u0440\u0435\u043A\u0438, \u043A\u043E\u0442\u043E\u0440\u044B\u0435 \u0432\u044B \u0441\u043B\u0443\u0448\u0430\u0435\u0442\u0435 \u043D\u0430 \u043F\u043E\u0432\u0442\u043E\u0440\u0435"
+          ru: "\u0422\u0440\u0435\u043A\u0438, \u043A\u043E\u0442\u043E\u0440\u044B\u0435 \u0432\u044B \u0441\u043B\u0443\u0448\u0430\u0435\u0442\u0435 \u043D\u0430 \u043F\u043E\u0432\u0442\u043E\u0440\u0435",
+          fr: "Pistes que vous \xE9coutez en boucle"
         },
         love: {
           en: "Tracks you love",
@@ -62435,7 +62551,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Brani che adori",
           pt: "Faixas que voc\xEA ama",
           sv: "L\xE5tar du \xE4lskar",
-          ru: "\u0422\u0440\u0435\u043A\u0438, \u043A\u043E\u0442\u043E\u0440\u044B\u0435 \u0432\u0430\u043C \u043D\u0440\u0430\u0432\u044F\u0442\u0441\u044F"
+          ru: "\u0422\u0440\u0435\u043A\u0438, \u043A\u043E\u0442\u043E\u0440\u044B\u0435 \u0432\u0430\u043C \u043D\u0440\u0430\u0432\u044F\u0442\u0441\u044F",
+          fr: "Pistes que vous avez aim\xE9es"
         },
         bookmark: {
           en: "Music you want to check out",
@@ -62444,7 +62561,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Musica che vuoi ascoltare",
           pt: "M\xFAsica que voc\xEA quer conferir",
           sv: "Musik du vill komma ih\xE5g till senare",
-          ru: "\u041C\u0443\u0437\u044B\u043A\u0430, \u043A\u043E\u0442\u043E\u0440\u0443\u044E \u0432\u044B \u0445\u043E\u0442\u0438\u0442\u0435 \u043F\u043E\u0441\u043B\u0443\u0448\u0430\u0442\u044C"
+          ru: "\u041C\u0443\u0437\u044B\u043A\u0430, \u043A\u043E\u0442\u043E\u0440\u0443\u044E \u0432\u044B \u0445\u043E\u0442\u0438\u0442\u0435 \u043F\u043E\u0441\u043B\u0443\u0448\u0430\u0442\u044C",
+          fr: "Musique que vous voulez \xE9couter"
         },
         wiki: {
           en: "Editing of any wiki",
@@ -62453,7 +62571,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Modifica di qualsiasi wiki",
           pt: "Editando de qualquer wiki",
           sv: "Wikiredigering",
-          ru: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043B\u044E\u0431\u043E\u0439 \u0432\u0438\u043A\u0438"
+          ru: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043B\u044E\u0431\u043E\u0439 \u0432\u0438\u043A\u0438",
+          fr: "Modification de n'importe quel wiki"
         },
         install: {
           en: "First installations and updating",
@@ -62462,7 +62581,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
           it: "Prime installazioni ed aggiornamenti",
           pt: "Primeiras instala\xE7\xF5es e atualiza\xE7\xF5es",
           sv: "F\xF6rsta installationen och uppdateringar",
-          ru: "\u041F\u0435\u0440\u0432\u044B\u0435 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0438 \u0438 \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F"
+          ru: "\u041F\u0435\u0440\u0432\u044B\u0435 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0438 \u0438 \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F",
+          fr: "Premi\xE8re installation et mise \xE0 jour"
         }
       }
     },
@@ -62473,7 +62593,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Tieni traccia delle tue attivit\xE0 pi\xF9 recenti localmente sul tuo profilo",
       pt: "Acompanhe suas atividades mais recentes localmente em seu perfil",
       sv: "H\xE5ll koll p\xE5 dina senaste aktiviteter lokalt p\xE5 din profil",
-      ru: "\u041E\u0442\u0441\u043B\u0435\u0436\u0438\u0432\u0430\u0439\u0442\u0435 \u0441\u0432\u043E\u044E \u043D\u0435\u0434\u0430\u0432\u043D\u044E\u044E \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E \u0432 \u0441\u0432\u043E\u0435\u043C \u043F\u0440\u043E\u0444\u0438\u043B\u0435"
+      ru: "\u041E\u0442\u0441\u043B\u0435\u0436\u0438\u0432\u0430\u0439\u0442\u0435 \u0441\u0432\u043E\u044E \u043D\u0435\u0434\u0430\u0432\u043D\u044E\u044E \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E \u0432 \u0441\u0432\u043E\u0435\u043C \u043F\u0440\u043E\u0444\u0438\u043B\u0435",
+      fr: "Suivez votre activit\xE9 la plus r\xE9cente localement sur votre profil"
     },
     activity_tracking: {
       name: {
@@ -62483,7 +62604,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Registra le mie attivit\xE0",
         pt: "Acompanhar minhas atividades",
         sv: "Sp\xE5ra mina aktiviteter",
-        ru: "\u041E\u0442\u0441\u043B\u0435\u0436\u0438\u0432\u0430\u0442\u044C \u043C\u043E\u044E \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C"
+        ru: "\u041E\u0442\u0441\u043B\u0435\u0436\u0438\u0432\u0430\u0442\u044C \u043C\u043E\u044E \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C",
+        fr: "Suivre mes activit\xE9s"
       },
       body: {
         en: "Activities will only be registered while enabled",
@@ -62492,7 +62614,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Le attivit\xE0 saranno registrate solo quando abilitato",
         pt: "As atividades s\xF3 ser\xE3o registradas enquanto estiverem habilitadas",
         sv: "Aktiviteter l\xE4ggs bara till n\xE4r inst\xE4llningen \xE4r aktiverad",
-        ru: "\u0410\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C \u0431\u0443\u0434\u0435\u0442 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043E\u0432\u0430\u0442\u044C\u0441\u044F \u0442\u043E\u043B\u044C\u043A\u043E \u043F\u0440\u0438 \u0432\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0438"
+        ru: "\u0410\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C \u0431\u0443\u0434\u0435\u0442 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043E\u0432\u0430\u0442\u044C\u0441\u044F \u0442\u043E\u043B\u044C\u043A\u043E \u043F\u0440\u0438 \u0432\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0438",
+        fr: "Les activit\xE9s seront uniquement enregistr\xE9e lorsqu'elles seront activ\xE9es"
       }
     },
     clear_history: {
@@ -62502,7 +62625,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Cancella cronologia",
       pt: "Limpar hist\xF3rico",
       sv: "T\xF6m historia",
-      ru: "\u041E\u0447\u0438\u0441\u0442\u0438\u0442\u044C \u0438\u0441\u0442\u043E\u0440\u0438\u044E"
+      ru: "\u041E\u0447\u0438\u0441\u0442\u0438\u0442\u044C \u0438\u0441\u0442\u043E\u0440\u0438\u044E",
+      fr: "Supprimer l'historique"
     },
     cleared_activity_history: {
       en: "Cleared your activity history",
@@ -62511,7 +62635,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Cronologia delle attivit\xE0 cancellata",
       pt: "Hist\xF3rico de atividades limpo",
       sv: "T\xF6mde din aktivitetshistoria",
-      ru: "\u0412\u0430\u0448\u0430 \u0438\u0441\u0442\u043E\u0440\u0438\u044F \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u0438 \u043E\u0447\u0438\u0449\u0435\u043D\u0430"
+      ru: "\u0412\u0430\u0448\u0430 \u0438\u0441\u0442\u043E\u0440\u0438\u044F \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u0438 \u043E\u0447\u0438\u0449\u0435\u043D\u0430",
+      fr: "Historique d'activit\xE9 supprim\xE9"
     },
     activity_settings: {
       en: "Activity settings",
@@ -62530,7 +62655,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Installazione",
       pt: "Instala\xE7\xE3o",
       sv: "Installation",
-      ru: "\u0423\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430"
+      ru: "\u0423\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430",
+      fr: "Installation"
     },
     grid: {
       // as in the view mode
@@ -62541,7 +62667,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Grade",
       sv: "Bildruta",
       ru: "\u0421\u0435\u0442\u043A\u0430",
-      fr: "grille"
+      fr: "Grille"
     },
     list: {
       // as in the view mode
@@ -62624,7 +62750,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "L'anno scorso",
       pt: "Ano passado",
       sv: "F\xF6rra \xE5ret",
-      ru: "\u041F\u0440\u043E\u0448\u043B\u044B\u0439 \u0433\u043E\u0434"
+      ru: "\u041F\u0440\u043E\u0448\u043B\u044B\u0439 \u0433\u043E\u0434",
+      fr: "L'ann\xE9e derni\xE8re"
     },
     love: {
       // as in loving tracks as a concept
@@ -62643,7 +62770,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Imposta come preferito",
       ru: "\u041E\u0442\u043C\u0435\u0442\u0438\u0442\u044C \u0442\u0440\u0435\u043A \u043A\u0430\u043A \u043B\u044E\u0431\u0438\u043C\u044B\u0439",
       pt: "Marcar como favorito",
-      fr: "Aimer la piste"
+      fr: "Lik\xE9 la piste"
+      // "liké" is an commonly used anglicism to mean "loved/liked" (also used by offical platform like Spotify)
     },
     loved: {
       // as in loved tracks, this can be seen
@@ -62656,6 +62784,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       sv: "\xC4lskade l\xE5tar",
       ru: "\u041F\u043E\u043D\u0440\u0430\u0432\u0438\u0432\u0448\u0438\u0435\u0441\u044F",
       fr: "Lik\xE9s"
+      // "liké" is an commonly used anglicism to mean "loved/liked" (also used by offical platform like Spotify)
     },
     velocity: {
       // as in the last.fm labs 'Velocity' tool
@@ -62667,7 +62796,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       // velocity is often mistakenly translated to 'velocidade' in portuguese
       sv: "Velocitet",
       ru: "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C",
-      fr: "Rapidit\xE9"
+      fr: "Velocity"
     },
     logout: {
       en: "Logout",
@@ -62698,7 +62827,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Il recupero dei propri ascolti come elenco ufficiale dei brani non \xE8 disponibile",
       pt: "Reprodu\xE7\xF5es pr\xF3prias recuperadas, pois a lista de faixas oficial n\xE3o est\xE1 dispon\xEDvel",
       sv: "H\xE4mtade dina spelningar f\xF6r en officiell spellista finns inte tillg\xE4nglig",
-      ru: "\u041F\u043E\u043B\u0443\u0447\u0435\u043D\u044B \u0432\u0430\u0448\u0438 \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u044F, \u0442\u0430\u043A \u043A\u0430\u043A \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0441\u043F\u0438\u0441\u043E\u043A \u0442\u0440\u0435\u043A\u043E\u0432 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u0435\u043D"
+      ru: "\u041F\u043E\u043B\u0443\u0447\u0435\u043D\u044B \u0432\u0430\u0448\u0438 \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u044F, \u0442\u0430\u043A \u043A\u0430\u043A \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0441\u043F\u0438\u0441\u043E\u043A \u0442\u0440\u0435\u043A\u043E\u0432 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u0435\u043D",
+      fr: "R\xE9cup\xE9ration des lectures en tant que liste de piste officielle indisponible"
     },
     from_the_album: {
       en: "From {album}",
@@ -62728,7 +62858,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Raccogliendo le tue riproduzioni di album",
       pt: "Coletando suas reprodu\xE7\xF5es de \xE1lbuns",
       sv: "Samlar ihop dina albumspelningar",
-      ru: "\u0421\u0431\u043E\u0440 \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u0439 \u0432\u0430\u0448\u0438\u0445 \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432"
+      ru: "\u0421\u0431\u043E\u0440 \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u0439 \u0432\u0430\u0448\u0438\u0445 \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432",
+      fr: "R\xE9cup\xE9ration de vos lectures d'albums"
     },
     fail_album_plays: {
       en: "No plays could be found",
@@ -62737,7 +62868,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Non sono state trovate riproduzioni",
       pt: "Nenhuma reprodu\xE7\xE3o p\xF4de ser encontrada",
       sv: "Kunde inte hitta p\xE5 albumspelningar",
-      ru: "\u041F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u044F \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u044B"
+      ru: "\u041F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u044F \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u044B",
+      fr: "Aucune lectures ne peuvent \xEAtre trouv\xE9es"
     },
     open_album_as_track: {
       en: "Open album title as track",
@@ -62746,7 +62878,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Apri il titolo dell'album come brano",
       pt: "Abrir t\xEDtulo do \xE1lbum como faixa",
       sv: "\xD6ppna albumtitel som egen l\xE5t",
-      ru: "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435 \u0430\u043B\u044C\u0431\u043E\u043C\u0430 \u043A\u0430\u043A \u0442\u0440\u0435\u043A"
+      ru: "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435 \u0430\u043B\u044C\u0431\u043E\u043C\u0430 \u043A\u0430\u043A \u0442\u0440\u0435\u043A",
+      fr: "Ouvrir le titre de l'album en tant que piste"
     },
     ignored: {
       en: "Ignored",
@@ -62755,7 +62888,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Ignorato",
       pt: "Ignorados",
       sv: "Ignorerad",
-      ru: "\u0418\u0433\u043D\u043E\u0440\u0438\u0440\u0443\u0435\u043C\u044B\u0435"
+      ru: "\u0418\u0433\u043D\u043E\u0440\u0438\u0440\u0443\u0435\u043C\u044B\u0435",
+      fr: "Ignor\xE9"
     },
     count_total: {
       en: "{c} total",
@@ -62950,7 +63084,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Questo evento \xE8 stato annullato (\u2565\uFE4F\u2565)",
       pt: "Este evento foi cancelado (\u2565\uFE4F\u2565)",
       sv: "Detta evenemang har avbrutits (\u2565\uFE4F\u2565)",
-      ru: "\u042D\u0442\u043E \u0441\u043E\u0431\u044B\u0442\u0438\u0435 \u0431\u044B\u043B\u043E \u043E\u0442\u043C\u0435\u043D\u0435\u043D\u043E (\u2565\uFE4F\u2565)"
+      ru: "\u042D\u0442\u043E \u0441\u043E\u0431\u044B\u0442\u0438\u0435 \u0431\u044B\u043B\u043E \u043E\u0442\u043C\u0435\u043D\u0435\u043D\u043E (\u2565\uFE4F\u2565)",
+      fr: "Cet \xE9v\xE9nement a \xE9t\xE9 annul\xE9 (\u2565\uFE4F\u2565)"
     },
     format_guest_features: {
       name: {
@@ -62960,7 +63095,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Tag intelligenti per artisti e brani",
         pt: "Tags inteligentes de artistas e m\xFAsicas",
         sv: "Smartformat f\xF6r g\xE4startister och l\xE5ttaggar",
-        ru: "\u0423\u043C\u043D\u043E\u0435 \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u043D\u044B\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u0438 \u0442\u0435\u0433\u043E\u0432 \u043F\u0435\u0441\u0435\u043D"
+        ru: "\u0423\u043C\u043D\u043E\u0435 \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u043D\u044B\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u0438 \u0442\u0435\u0433\u043E\u0432 \u043F\u0435\u0441\u0435\u043D",
+        fr: "Cr\xE9dits d'artiste et tag des pistes int\xE9lligent"
       },
       body: {
         en: "Analyses album and track titles into their guests, versions, remixes, etc.",
@@ -62969,7 +63105,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Analizza i titoli di album e brani ed estrae artisti partecipanti, versioni, remix, ecc.",
         pt: "Analisa t\xEDtulos de \xE1lbuns e faixas e os separa em seus convidados, vers\xF5es, remixes etc.",
         sv: "Analyserar album och l\xE5ttitlar till g\xE4startister, olika versioner, remixar osv.",
-        ru: "\u0410\u043D\u0430\u043B\u0438\u0437\u0438\u0440\u0443\u0435\u0442 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u044F \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432 \u0438 \u0442\u0440\u0435\u043A\u043E\u0432 \u043D\u0430 \u043F\u0440\u0435\u0434\u043C\u0435\u0442 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u043D\u044B\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432, \u0432\u0435\u0440\u0441\u0438\u0439, \u0440\u0435\u043C\u0438\u043A\u0441\u043E\u0432 \u0438 \u0442.\u0434."
+        ru: "\u0410\u043D\u0430\u043B\u0438\u0437\u0438\u0440\u0443\u0435\u0442 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u044F \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432 \u0438 \u0442\u0440\u0435\u043A\u043E\u0432 \u043D\u0430 \u043F\u0440\u0435\u0434\u043C\u0435\u0442 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u043D\u044B\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432, \u0432\u0435\u0440\u0441\u0438\u0439, \u0440\u0435\u043C\u0438\u043A\u0441\u043E\u0432 \u0438 \u0442.\u0434.",
+        fr: "Analyse des titres, d'albums et de pistes en fonction des invit\xE9s, versions, remix, etc."
       }
     },
     show_guest_features: {
@@ -62980,7 +63117,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Duplica gli artisti partecipanti nel titolo",
         pt: "Artistas creditados duplicados no t\xEDtulo",
         sv: "Duplicera artistnamn i l\xE5ttitel",
-        ru: "\u0414\u0443\u0431\u043B\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u043D\u044B\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u0432 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0438"
+        ru: "\u0414\u0443\u0431\u043B\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u043D\u044B\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u0432 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0438",
+        fr: "Dupliquer les artistes cr\xE9dit\xE9s dans le titre"
       },
       body: {
         en: "Otherwise guests are neatly placed next to the primary artist",
@@ -62989,7 +63127,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Altrimenti gli artisti partecipanti sono disposti in modo pulito vicino all'artista principale",
         pt: "Caso contr\xE1rio os convidados s\xE3o organizados de forma elegante ao lado do artista principal",
         sv: "Annars placeras g\xE4startister fint bredvid huvudartisten",
-        ru: "\u0412 \u043F\u0440\u043E\u0442\u0438\u0432\u043D\u043E\u043C \u0441\u043B\u0443\u0447\u0430\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u043D\u044B\u0435 \u0430\u0440\u0442\u0438\u0441\u0442\u044B \u0430\u043A\u043A\u0443\u0440\u0430\u0442\u043D\u043E \u0440\u0430\u0437\u043C\u0435\u0449\u0430\u044E\u0442\u0441\u044F \u0440\u044F\u0434\u043E\u043C \u0441 \u043E\u0441\u043D\u043E\u0432\u043D\u044B\u043C \u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u0435\u043C"
+        ru: "\u0412 \u043F\u0440\u043E\u0442\u0438\u0432\u043D\u043E\u043C \u0441\u043B\u0443\u0447\u0430\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u043D\u044B\u0435 \u0430\u0440\u0442\u0438\u0441\u0442\u044B \u0430\u043A\u043A\u0443\u0440\u0430\u0442\u043D\u043E \u0440\u0430\u0437\u043C\u0435\u0449\u0430\u044E\u0442\u0441\u044F \u0440\u044F\u0434\u043E\u043C \u0441 \u043E\u0441\u043D\u043E\u0432\u043D\u044B\u043C \u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u0435\u043C",
+        fr: "Sinon, les invit\xE9s sont plac\xE9s \xE0 c\xF4t\xE9 de l'artiste principal"
       }
     },
     track_layout: {
@@ -62999,7 +63138,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Layout dei brani",
         sv: "L\xE5tlayout",
         ru: "\u0420\u0430\u0441\u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0442\u0440\u0435\u043A\u0430",
-        pt: "Layout da faixa"
+        pt: "Layout da faixa",
+        fr: "Mise en page de piste"
       },
       body: {
         en: "Choose which axis to display track information on",
@@ -63007,7 +63147,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Seleziona su quale asse mostrare le informazioni dei brani",
         sv: "V\xE4lj vilken axis att visa l\xE5tinformation p\xE5",
         ru: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u043E\u0441\u044C, \u043D\u0430 \u043A\u043E\u0442\u043E\u0440\u043E\u0439 \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u0442\u044C \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044E \u043E \u0442\u0440\u0435\u043A\u0435",
-        pt: "Escolha em qual eixo exibir as informa\xE7\xF5es da faixa"
+        pt: "Escolha em qual eixo exibir as informa\xE7\xF5es da faixa",
+        fr: "S\xE9lectionnez l'axe pour afficher les informations de la piste"
       },
       column: {
         en: "Place title and artist vertically",
@@ -63015,7 +63156,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Disponi titolo e artista verticalmente",
         sv: "Placera titel och artist lodr\xE4tt",
         ru: "\u0420\u0430\u0437\u043C\u0435\u0441\u0442\u0438\u0442\u044C \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435 \u0438 \u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044F \u0432\u0435\u0440\u0442\u0438\u043A\u0430\u043B\u044C\u043D\u043E",
-        pt: "Colocar t\xEDtulo e artista verticalmente"
+        pt: "Colocar t\xEDtulo e artista verticalmente",
+        fr: "Placer le titre et l'artiste verticalement"
       },
       row: {
         en: "Place title and artist horizontally",
@@ -63023,7 +63165,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Disponi titolo e artista orizzontalmente",
         sv: "Placera titel och artist v\xE5gr\xE4tt",
         ru: "\u0420\u0430\u0437\u043C\u0435\u0441\u0442\u0438\u0442\u044C \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435 \u0438 \u0438\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044F \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430\u043B\u044C\u043D\u043E",
-        pt: "Colocar t\xEDtulo e artista horizontalmente"
+        pt: "Colocar t\xEDtulo e artista horizontalmente",
+        fr: "Placer le titre et l'artiste horizontalement"
       }
     },
     track_album_name_location: {
@@ -63196,7 +63339,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Estilo da tabela",
       ja: "\u30C1\u30E3\u30FC\u30C8\u30B9\u30BF\u30A4\u30EB",
       sv: "Liststil",
-      ru: "\u0421\u0442\u0438\u043B\u044C \u0433\u0440\u0430\u0444\u0438\u043A\u0430"
+      ru: "\u0421\u0442\u0438\u043B\u044C \u0433\u0440\u0430\u0444\u0438\u043A\u0430",
+      fr: "Style d'affichage"
     },
     chart_size: {
       en: "Chart size",
@@ -63205,7 +63349,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Dimensione della vista",
       pt: "Tamanho da tabela",
       sv: "Liststorlek",
-      ru: "\u0420\u0430\u0437\u043C\u0435\u0440 \u0433\u0440\u0430\u0444\u0438\u043A\u0430"
+      ru: "\u0420\u0430\u0437\u043C\u0435\u0440 \u0433\u0440\u0430\u0444\u0438\u043A\u0430",
+      fr: "Taille de l'affichage"
     },
     country: {
       en: "Country",
@@ -63365,7 +63510,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Eles ainda podem ver seu perfil",
       sv: "Dem kan fortfarande se din profil",
       ru: "\u041E\u043D\u0438 \u043F\u043E-\u043F\u0440\u0435\u0436\u043D\u0435\u043C\u0443 \u043C\u043E\u0433\u0443\u0442 \u043F\u0440\u043E\u0441\u043C\u0430\u0442\u0440\u0438\u0432\u0430\u0442\u044C \u0432\u0430\u0448 \u043F\u0440\u043E\u0444\u0438\u043B\u044C",
-      fr: "Ils peuvent toujours voir votre profil"
+      fr: "Cette personne peut toujours voir votre profil"
     },
     shared_with_others: {
       en: "Shared with others",
@@ -63575,7 +63720,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Aggiunge automaticamente +noredirect ai link degli artisti per evitare di essere inviato a pagine come Travi$ Scott",
         pt: "Adiciona automaticamente +noredirect em links de artistas para evitar ser redirecionado para p\xE1ginas como Travi$ Scott",
         sv: "L\xE4gger automatiskt +noredirect p\xE5 artistl\xE4nkar f\xF6r att undvika att bli skickad till sidor som t.ex. Travi$ Scott",
-        ru: "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0447\u0435\u0441\u043A\u0438 \u0434\u043E\u0431\u0430\u0432\u043B\u044F\u0435\u0442 +noredirect \u043A \u0441\u0441\u044B\u043B\u043A\u0430\u043C \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432, \u0447\u0442\u043E\u0431\u044B \u0438\u0437\u0431\u0435\u0436\u0430\u0442\u044C \u043F\u0435\u0440\u0435\u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F \u043D\u0430 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u0442\u0438\u043F\u0430 Travi$ Scott"
+        ru: "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0447\u0435\u0441\u043A\u0438 \u0434\u043E\u0431\u0430\u0432\u043B\u044F\u0435\u0442 +noredirect \u043A \u0441\u0441\u044B\u043B\u043A\u0430\u043C \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432, \u0447\u0442\u043E\u0431\u044B \u0438\u0437\u0431\u0435\u0436\u0430\u0442\u044C \u043F\u0435\u0440\u0435\u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F \u043D\u0430 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u0442\u0438\u043F\u0430 Travi$ Scott",
+        fr: "Ajoute automatiquement +noredirects aux liens d'artistes pour \xE9viter d'\xEAtre redirig\xE9 vers des pages comme Travi$ Scott"
       }
     },
     view_all: {
@@ -63908,7 +64054,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Definisci una selezione di font personalizzata adatta a te",
         pt: "Selecione uma fonte customizada que te agrada",
         sv: "V\xE4lj ett typsnitt som b\xE4st passar dig",
-        ru: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0438\u0439 \u043D\u0430\u0431\u043E\u0440 \u0448\u0440\u0438\u0444\u0442\u043E\u0432, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u0432\u0430\u043C \u043F\u043E\u0434\u0445\u043E\u0434\u0438\u0442"
+        ru: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0438\u0439 \u043D\u0430\u0431\u043E\u0440 \u0448\u0440\u0438\u0444\u0442\u043E\u0432, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u0432\u0430\u043C \u043F\u043E\u0434\u0445\u043E\u0434\u0438\u0442",
+        fr: "Choisissez une s\xE9lection de polices personnalis\xE9es"
       }
     },
     font_style: {
@@ -63925,7 +64072,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Solido",
         sv: "Fast",
         ru: "\u0421\u043F\u043B\u043E\u0448\u043D\u043E\u0439",
-        pt: "S\xF3lido"
+        pt: "S\xF3lido",
+        fr: "Solide"
       },
       pop: {
         en: "Pop",
@@ -63933,10 +64081,12 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Pop",
         sv: "Poppande",
         ru: "\u042F\u0440\u043A\u0438\u0439",
-        pt: "Pop"
+        pt: "Pop",
+        fr: "Pop"
       },
       out: {
-        en: "Outline"
+        en: "Outline",
+        fr: "Contour"
       },
       glow: {
         en: "Glow",
@@ -63966,7 +64116,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Utilizzato per paragrafi regolari di testo",
         pt: "Usado para par\xE1grafos regulares de texto",
         sv: "Anv\xE4nds f\xF6r vanliga textstycke",
-        ru: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0434\u043B\u044F \u043E\u0431\u044B\u0447\u043D\u044B\u0445 \u0442\u0435\u043A\u0441\u0442\u043E\u0432\u044B\u0445 \u0430\u0431\u0437\u0430\u0446\u0435\u0432"
+        ru: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0434\u043B\u044F \u043E\u0431\u044B\u0447\u043D\u044B\u0445 \u0442\u0435\u043A\u0441\u0442\u043E\u0432\u044B\u0445 \u0430\u0431\u0437\u0430\u0446\u0435\u0432",
+        fr: "Utilis\xE9 pour les paragraphes de texte standard"
       }
     },
     font_weight_medium: {
@@ -63978,7 +64129,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         pt: "Espessura m\xE9dia de fonte",
         sv: "Mindre typsnittsvikt",
         ru: "\u0421\u0440\u0435\u0434\u043D\u044F\u044F \u0442\u043E\u043B\u0449\u0438\u043D\u0430 \u0448\u0440\u0438\u0444\u0442\u0430",
-        fr: "Taille de la police de taille moyenne"
+        fr: "\xC9paisseur moyenne de la police"
       },
       body: {
         en: "Used for button text and small headers",
@@ -63987,7 +64138,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Utilizzato per il testo dei pulsanti e per piccole intestazioni",
         pt: "Usada para texto de bot\xF5es e pequenos cabe\xE7alhos",
         sv: "Anv\xE4nds f\xF6r knappar och sm\xE5a rubriker",
-        ru: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0434\u043B\u044F \u0442\u0435\u043A\u0441\u0442\u0430 \u043A\u043D\u043E\u043F\u043E\u043A \u0438 \u043D\u0435\u0431\u043E\u043B\u044C\u0448\u0438\u0445 \u0437\u0430\u0433\u043E\u043B\u043E\u0432\u043A\u043E\u0432"
+        ru: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0434\u043B\u044F \u0442\u0435\u043A\u0441\u0442\u0430 \u043A\u043D\u043E\u043F\u043E\u043A \u0438 \u043D\u0435\u0431\u043E\u043B\u044C\u0448\u0438\u0445 \u0437\u0430\u0433\u043E\u043B\u043E\u0432\u043A\u043E\u0432",
+        fr: "Utilis\xE9 pour le texte des boutons et des petits titres"
       }
     },
     font_weight_bold: {
@@ -63999,7 +64151,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         pt: "Espessura da fonte em negrito",
         sv: "Fet typsnittsvikt",
         ru: "\u0416\u0438\u0440\u043D\u0430\u044F \u0442\u043E\u043B\u0449\u0438\u043D\u0430 \u0448\u0440\u0438\u0444\u0442\u0430",
-        fr: "Taille de la police en gras"
+        fr: "\xC9paisseur de la police en gras"
       },
       body: {
         en: "Used for large headers",
@@ -64008,7 +64160,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Utilizzato per grandi intestazioni",
         pt: "Usado para cabe\xE7alhos grandes",
         sv: "Anv\xE4nds f\xF6r stora rubriker",
-        ru: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0434\u043B\u044F \u0431\u043E\u043B\u044C\u0448\u0438\u0445 \u0437\u0430\u0433\u043E\u043B\u043E\u0432\u043A\u043E\u0432"
+        ru: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F \u0434\u043B\u044F \u0431\u043E\u043B\u044C\u0448\u0438\u0445 \u0437\u0430\u0433\u043E\u043B\u043E\u0432\u043A\u043E\u0432",
+        fr: "Utilis\xE9 pour les grands titres"
       }
     },
     font_emoji: {
@@ -64029,7 +64182,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Richiesto per visualizzare correttamente le emoji prima di Windows 11",
         pt: "Necess\xE1rio para renderizar emojis corretamente antes do Windows 11",
         sv: "Kr\xE4vs f\xF6r att visa emojis korrekt innan Windows 11",
-        ru: "\u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F \u0434\u043B\u044F \u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0433\u043E \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F \u044D\u043C\u043E\u0434\u0437\u0438 \u0434\u043E Windows 11"
+        ru: "\u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F \u0434\u043B\u044F \u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E\u0433\u043E \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F \u044D\u043C\u043E\u0434\u0437\u0438 \u0434\u043E Windows 11",
+        fr: "N\xE9cessite un affichage correct des emojis avant Windows 11"
       }
     },
     font_example: {
@@ -64068,7 +64222,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Cambia ora",
       pt: "Mudar agora",
       sv: "\xC4ndra nu",
-      ru: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0441\u0435\u0439\u0447\u0430\u0441"
+      ru: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0441\u0435\u0439\u0447\u0430\u0441",
+      fr: "Modifier maintenant"
     },
     profiles: {
       en: "Profiles",
@@ -64077,7 +64232,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Profili",
       pt: "Perfis",
       sv: "Profiler",
-      ru: "\u041F\u0440\u043E\u0444\u0438\u043B\u0438"
+      ru: "\u041F\u0440\u043E\u0444\u0438\u043B\u0438",
+      fr: "Profils"
     },
     redirections: {
       en: "Redirections",
@@ -64086,7 +64242,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Reindirizzamenti",
       pt: "Redirecionamentos",
       sv: "Omdirigeringar",
-      ru: "\u041F\u0435\u0440\u0435\u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F"
+      ru: "\u041F\u0435\u0440\u0435\u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F",
+      fr: "Redirections"
     },
     legacy_redirects: {
       name: {
@@ -64096,7 +64253,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Reindirizzamento legacy degli scrobbling",
         pt: "Redirecionamento de scrobble legado",
         sv: "Legacy skrobbelomdirigeringar",
-        ru: "\u0423\u0441\u0442\u0430\u0440\u0435\u0432\u0448\u0435\u0435 \u043F\u0435\u0440\u0435\u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u043E\u0432"
+        ru: "\u0423\u0441\u0442\u0430\u0440\u0435\u0432\u0448\u0435\u0435 \u043F\u0435\u0440\u0435\u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u043E\u0432",
+        fr: "Ancienne redirection des scrobble"
       },
       body: {
         en: "By default, scrobbles will be corrected to faulty replacements that are a decade out of date. Disabling does not fully fix the system but keeps artist names in your library intact.",
@@ -64105,7 +64263,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Per impostazione predefinita, gli scrobbling saranno corretti in base a sostituzioni erronee obsolete da un decennio. Disattivare questa opzione non risolve completamente i problemi ma mantiene intatti i nomi degli artisti nella tua libreria.",
         pt: 'Por padr\xE3o, a Last.fm ir\xE1 "corrigir automaticamente" alguns dos seus scrobbles para redirecionamentos (na maioria) defeituosos. Desativar essa op\xE7\xE3o n\xE3o corrige completamente o sistema, mas mant\xE9m os nomes dos artistas na sua biblioteca intactos.',
         sv: "Vanligtvis omdirigeras skrobblar till felers\xE4ttningar som \xE4r \xF6ver tio \xE5r gamla. Att avaktivera det fixar inte problemet totalt men artistnamn i ditt egna bibliotek visar r\xE4tt profil.",
-        ru: "\u041F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u044B \u0431\u0443\u0434\u0443\u0442 \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u044B \u043D\u0430 \u043D\u0435\u0438\u0441\u043F\u0440\u0430\u0432\u043D\u044B\u0435 \u0437\u0430\u043C\u0435\u043D\u044B, \u043A\u043E\u0442\u043E\u0440\u044B\u043C \u0443\u0436\u0435 \u0434\u0435\u0441\u044F\u0442\u044C \u043B\u0435\u0442. \u041E\u0442\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043D\u0435 \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u044F\u0435\u0442 \u0441\u0438\u0441\u0442\u0435\u043C\u0443, \u043D\u043E \u0441\u043E\u0445\u0440\u0430\u043D\u044F\u0435\u0442 \u0438\u043C\u0435\u043D\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u0432 \u0432\u0430\u0448\u0435\u0439 \u0431\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0435 \u043D\u0435\u0442\u0440\u043E\u043D\u0443\u0442\u044B\u043C\u0438."
+        ru: "\u041F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u044B \u0431\u0443\u0434\u0443\u0442 \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u044B \u043D\u0430 \u043D\u0435\u0438\u0441\u043F\u0440\u0430\u0432\u043D\u044B\u0435 \u0437\u0430\u043C\u0435\u043D\u044B, \u043A\u043E\u0442\u043E\u0440\u044B\u043C \u0443\u0436\u0435 \u0434\u0435\u0441\u044F\u0442\u044C \u043B\u0435\u0442. \u041E\u0442\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043D\u0435 \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u044F\u0435\u0442 \u0441\u0438\u0441\u0442\u0435\u043C\u0443, \u043D\u043E \u0441\u043E\u0445\u0440\u0430\u043D\u044F\u0435\u0442 \u0438\u043C\u0435\u043D\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u0432 \u0432\u0430\u0448\u0435\u0439 \u0431\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0435 \u043D\u0435\u0442\u0440\u043E\u043D\u0443\u0442\u044B\u043C\u0438.",
+        fr: "Par d\xE9faut, les scrobbles sont corrig\xE9s avec des valeurs erron\xE9es datant d'une dizaine d'ann\xE9es. La d\xE9sactivation ne r\xE9sout pas enti\xE8rement le probl\xE8me, mais pr\xE9serve les noms des artistes dans votre biblioth\xE8que."
       }
     },
     redirect_messages: {
@@ -64701,7 +64860,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Sei fluente in un linguaggio supportato?",
         pt: "Voc\xEA \xE9 fluente em algum dos idiomas suportados?",
         sv: "Talar du ett spr\xE5k som st\xF6ds flytande?",
-        ru: "\u0421\u0432\u043E\u0431\u043E\u0434\u043D\u043E \u043B\u0438 \u0432\u044B \u0433\u043E\u0432\u043E\u0440\u0438\u0442\u0435 \u043D\u0430 \u043E\u0434\u043D\u043E\u043C \u0438\u0437 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u043C\u044B\u0445 \u044F\u0437\u044B\u043A\u043E\u0432?"
+        ru: "\u0421\u0432\u043E\u0431\u043E\u0434\u043D\u043E \u043B\u0438 \u0432\u044B \u0433\u043E\u0432\u043E\u0440\u0438\u0442\u0435 \u043D\u0430 \u043E\u0434\u043D\u043E\u043C \u0438\u0437 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u043C\u044B\u0445 \u044F\u0437\u044B\u043A\u043E\u0432?",
+        fr: "Parlez vous couramment une langue prise en charge ?"
       },
       body: {
         en: "Translations are powered by community contributions from wonderful people like you",
@@ -64847,7 +65007,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Forza il re-download degli stili",
         pt: "For\xE7ar o re-download dos estilos",
         sv: "Tvinga omladdning av stiler",
-        ru: "\u041F\u0440\u0438\u043D\u0443\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E \u043F\u0435\u0440\u0435\u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u0441\u0442\u0438\u043B\u0438"
+        ru: "\u041F\u0440\u0438\u043D\u0443\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E \u043F\u0435\u0440\u0435\u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u0441\u0442\u0438\u043B\u0438",
+        fr: "Forcer le re-t\xE9l\xE9chargement des styles"
       },
       body: {
         en: "Deletes your current cache of the bleh stylesheet and retrieves the latest",
@@ -64856,7 +65017,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Elimina la versione dello stylesheet di bleh nella tua cache e scarica la pi\xF9 recente",
         pt: "Exclui o cache atual da folha de estilo do bleh e recupera a vers\xE3o mais recente",
         sv: "Tar bort din nuvarande cache av bleh-stil och h\xE4mtar hem den senaste",
-        ru: "\u0423\u0434\u0430\u043B\u044F\u0435\u0442 \u0432\u0430\u0448 \u0442\u0435\u043A\u0443\u0449\u0438\u0439 \u043A\u044D\u0448 \u0442\u0430\u0431\u043B\u0438\u0446\u044B \u0441\u0442\u0438\u043B\u0435\u0439 bleh \u0438 \u0437\u0430\u0433\u0440\u0443\u0436\u0430\u0435\u0442 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u044E\u044E \u0432\u0435\u0440\u0441\u0438\u044E"
+        ru: "\u0423\u0434\u0430\u043B\u044F\u0435\u0442 \u0432\u0430\u0448 \u0442\u0435\u043A\u0443\u0449\u0438\u0439 \u043A\u044D\u0448 \u0442\u0430\u0431\u043B\u0438\u0446\u044B \u0441\u0442\u0438\u043B\u0435\u0439 bleh \u0438 \u0437\u0430\u0433\u0440\u0443\u0436\u0430\u0435\u0442 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u044E\u044E \u0432\u0435\u0440\u0441\u0438\u044E",
+        fr: "Supprime le cache actuel de la feuille de style de bleh et r\xE9cup\xE8re la derni\xE8re version"
       }
     },
     intended_for_development: {
@@ -64911,7 +65073,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Desenvolvimento",
       sv: "Utveckling",
       ru: "\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430",
-      fr: "Developpement"
+      fr: "D\xE9veloppement"
     },
     this_section_requires_password: {
       en: "This section requires a password to view",
@@ -64920,7 +65082,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Questa sezione richiede una password per accedere",
       pt: "Esta se\xE7\xE3o requer uma senha para ser visualizada",
       sv: "Denna avdelning beh\xF6ver ett l\xF6senord f\xF6r att se",
-      ru: "\u0414\u043B\u044F \u043F\u0440\u043E\u0441\u043C\u043E\u0442\u0440\u0430 \u044D\u0442\u043E\u0433\u043E \u0440\u0430\u0437\u0434\u0435\u043B\u0430 \u0442\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F \u043F\u0430\u0440\u043E\u043B\u044C"
+      ru: "\u0414\u043B\u044F \u043F\u0440\u043E\u0441\u043C\u043E\u0442\u0440\u0430 \u044D\u0442\u043E\u0433\u043E \u0440\u0430\u0437\u0434\u0435\u043B\u0430 \u0442\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F \u043F\u0430\u0440\u043E\u043B\u044C",
+      fr: "Cette section n\xE9cessite un mot de passe pour \xEAtre vue  "
     },
     enter_password: {
       en: "Enter password",
@@ -65213,7 +65376,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Carica",
       pt: "Enviar",
       sv: "Ladda upp",
-      ru: "\u0417\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C"
+      ru: "\u0417\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C",
+      fr: "T\xE9l\xE9charger"
     },
     upload_image: {
       en: "Upload image",
@@ -65222,7 +65386,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Carica immagine",
       sv: "Ladda upp bild",
       ru: "\u0417\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435",
-      pt: "Enviar imagem"
+      pt: "Enviar imagem",
+      fr: "T\xE9l\xE9charger une image"
     },
     image_details: {
       en: "Image details",
@@ -65231,7 +65396,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Dettagli immagine",
       sv: "Bildinformation",
       ru: "\u0418\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F \u043E\u0431 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0438",
-      pt: "Detalhes da imagem"
+      pt: "Detalhes da imagem",
+      fr: "Details de l'image"
     },
     title: {
       en: "Title",
@@ -65240,7 +65406,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Titolo",
       sv: "Titel",
       ru: "\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435",
-      pt: "T\xEDtulo"
+      pt: "T\xEDtulo",
+      fr: "Titre"
     },
     no_title: {
       en: "No title",
@@ -65248,7 +65415,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Senza titolo",
       sv: "Ingen titel",
       ru: "\u0411\u0435\u0437 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u044F",
-      pt: "Sem t\xEDtulo"
+      pt: "Sem t\xEDtulo",
+      fr: "Pas de titre"
     },
     description: {
       en: "Description",
@@ -65257,7 +65425,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Descrizione",
       sv: "Beskrivning",
       ru: "\u041E\u043F\u0438\u0441\u0430\u043D\u0438\u0435",
-      pt: "Descri\xE7\xE3o"
+      pt: "Descri\xE7\xE3o",
+      fr: "Description"
     },
     no_description: {
       en: "No description",
@@ -65265,7 +65434,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Nessuna descrizione",
       sv: "Ingen beskrivning",
       ru: "\u0411\u0435\u0437 \u043E\u043F\u0438\u0441\u0430\u043D\u0438\u044F",
-      pt: "Sem descri\xE7\xE3o"
+      pt: "Sem descri\xE7\xE3o",
+      fr: "Pas de description"
     },
     change_avatar: {
       en: "Change avatar",
@@ -65274,7 +65444,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Cambia foto profilo",
       pt: "Mudar foto de perfil",
       sv: "\xC4ndra profilbild",
-      ru: "\u0421\u043C\u0435\u043D\u0438\u0442\u044C \u0430\u0432\u0430\u0442\u0430\u0440"
+      ru: "\u0421\u043C\u0435\u043D\u0438\u0442\u044C \u0430\u0432\u0430\u0442\u0430\u0440",
+      fr: "Modifier l'avatar"
     },
     crop_avatar: {
       en: "Crop avatar",
@@ -65283,7 +65454,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Ritaglia foto profilo",
       pt: "Recortar avatar",
       sv: "Besk\xE4r profilbild",
-      ru: "\u041E\u0431\u0440\u0435\u0437\u0430\u0442\u044C \u0430\u0432\u0430\u0442\u0430\u0440"
+      ru: "\u041E\u0431\u0440\u0435\u0437\u0430\u0442\u044C \u0430\u0432\u0430\u0442\u0430\u0440",
+      fr: "Recadrer l'avatar"
     },
     crop_notice: {
       en: "Use your scroll wheel to zoom in and out, click and drag to move the image.",
@@ -65301,7 +65473,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Modifica nota del profilo",
       pt: "Editar recado de perfil",
       sv: "\xC4ndra profilanteckning",
-      ru: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0437\u0430\u043C\u0435\u0442\u043A\u0443 \u043F\u0440\u043E\u0444\u0438\u043B\u044F"
+      ru: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0437\u0430\u043C\u0435\u0442\u043A\u0443 \u043F\u0440\u043E\u0444\u0438\u043B\u044F",
+      fr: "Modifier la note de profil"
     },
     update_to_version: {
       en: "Update to {v}",
@@ -65310,7 +65483,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Aggiorna a {v}",
       pt: "Atualizar para {v}",
       sv: "Uppdatera till {v}",
-      ru: "\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C \u0434\u043E {v}"
+      ru: "\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C \u0434\u043E {v}",
+      fr: "Mettre \xE0 jour vers {v}"
     },
     all: {
       // all photos
@@ -65320,7 +65494,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Tutte",
       pt: "Todos",
       sv: "Visa alla",
-      ru: "\u0412\u0441\u0435"
+      ru: "\u0412\u0441\u0435",
+      fr: "Toutes"
     },
     saved: {
       // saved/bookmarked photos
@@ -65330,7 +65505,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Salvate",
       pt: "Salvo",
       sv: "Sparade",
-      ru: "\u0421\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043D\u044B\u0435"
+      ru: "\u0421\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043D\u044B\u0435",
+      fr: "Sauvegard\xE9"
     },
     remove_save: {
       en: "Remove save",
@@ -65338,7 +65514,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Rimuovi salvataggio",
       sv: "Ta bort bokm\xE4rkning",
       ru: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0438\u0437 \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043D\u043E\u0433\u043E",
-      pt: "Remover salvamento"
+      pt: "Remover salvamento",
+      fr: "Retirer la sauvegarde"
     },
     no_images_saved: {
       en: "No photos saved",
@@ -65347,7 +65524,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Nessuna immagine salvata",
       pt: "Nenhuma foto salva",
       sv: "Inga foton sparade",
-      ru: "\u041D\u0435\u0442 \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043D\u044B\u0445 \u0444\u043E\u0442\u043E\u0433\u0440\u0430\u0444\u0438\u0439"
+      ru: "\u041D\u0435\u0442 \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043D\u044B\u0445 \u0444\u043E\u0442\u043E\u0433\u0440\u0430\u0444\u0438\u0439",
+      fr: "Aucune photos sauvegard\xE9es"
     },
     going: {
       // going as in attending an event
@@ -66051,7 +66229,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Salvato nei segnalibri",
       pt: "Salvo nos marcadores",
       sv: "Sparad till dina bokm\xE4rken",
-      ru: "\u0421\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043E \u0432 \u0437\u0430\u043A\u043B\u0430\u0434\u043A\u0438"
+      ru: "\u0421\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043E \u0432 \u0437\u0430\u043A\u043B\u0430\u0434\u043A\u0438",
+      fr: "Sauvegard\xE9 dans les signets"
     },
     bookmark_save_msg: {
       en: "Find your bookmarks in your Home or {link}",
@@ -66060,7 +66239,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Trova i tuoi segnalibri nella tua Home o {link}",
       pt: "Encontre seus marcadores na sua p\xE1gina inicial ou em {link}",
       sv: "Hitta dina bokm\xE4rken p\xE5 startsidan eller {link}",
-      ru: "\u041D\u0430\u0439\u0434\u0438\u0442\u0435 \u0432\u0430\u0448\u0438 \u0437\u0430\u043A\u043B\u0430\u0434\u043A\u0438 \u043D\u0430 \u0414\u043E\u043C\u0430\u0448\u043D\u0435\u0439 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u0435 \u0438\u043B\u0438 {link}"
+      ru: "\u041D\u0430\u0439\u0434\u0438\u0442\u0435 \u0432\u0430\u0448\u0438 \u0437\u0430\u043A\u043B\u0430\u0434\u043A\u0438 \u043D\u0430 \u0414\u043E\u043C\u0430\u0448\u043D\u0435\u0439 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u0435 \u0438\u043B\u0438 {link}",
+      fr: "Retrouvez vos signets dans votre page d'accueil ou {link}"
     },
     go_there_now_lower: {
       // in sentence above
@@ -66070,7 +66250,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "vai l\xEC ora",
       pt: "vai l\xE1 agora",
       sv: "g\xE5 dit nu",
-      ru: "\u043F\u0435\u0440\u0435\u0439\u0442\u0438 \u0441\u0435\u0439\u0447\u0430\u0441"
+      ru: "\u043F\u0435\u0440\u0435\u0439\u0442\u0438 \u0441\u0435\u0439\u0447\u0430\u0441",
+      fr: "allez-y maintenant"
     },
     always_remind_me: {
       en: "Always remind me",
@@ -66079,7 +66260,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Ricordamelo sempre",
       sv: "P\xE5minn mig alltid",
       ru: "\u041D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u0442\u044C \u0432\u0441\u0435\u0433\u0434\u0430",
-      pt: "Sempre me lembre"
+      pt: "Sempre me lembre",
+      fr: "Toujours me le rappeler"
     },
     never: {
       en: "Never",
@@ -66088,7 +66270,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Mai",
       sv: "Aldrig",
       ru: "\u041D\u0438\u043A\u043E\u0433\u0434\u0430",
-      pt: "Nunca"
+      pt: "Nunca",
+      fr: "Jamais"
     },
     edit_scrobble: {
       en: "Edit scrobble",
@@ -66097,7 +66280,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Modifica scrobbling",
       pt: "Editar scrobble",
       sv: "Redigera skrobbel",
-      ru: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0441\u043A\u0440\u043E\u0431\u0431\u043B"
+      ru: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0441\u043A\u0440\u043E\u0431\u0431\u043B",
+      fr: "Modifier le scrobble"
     },
     edit_scrobbles_in_bulk: {
       en: "Edit scrobbles in bulk",
@@ -66106,7 +66290,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Modifica scrobbling in massa",
       pt: "Editar scrobbles em massa",
       sv: "Massredigera skrobblingar",
-      ru: "\u041C\u0430\u0441\u0441\u043E\u0432\u043E\u0435 \u0440\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u043E\u0432"
+      ru: "\u041C\u0430\u0441\u0441\u043E\u0432\u043E\u0435 \u0440\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u043A\u0440\u043E\u0431\u0431\u043B\u043E\u0432",
+      fr: "Modifier les scrobbles en masse"
     },
     timeline: {
       en: "Timeline",
@@ -66115,7 +66300,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Cronologia",
       sv: "Tidslinje",
       ru: "\u0425\u0440\u043E\u043D\u043E\u043B\u043E\u0433\u0438\u044F",
-      pt: "Linha do tempo"
+      pt: "Linha do tempo",
+      fr: "Chronologie"
     },
     view_latest: {
       en: "View latest",
@@ -66124,7 +66310,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Mostra i pi\xF9 recenti",
       sv: "Visa senaste",
       ru: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435",
-      pt: "Ver mais recentes"
+      pt: "Ver mais recentes",
+      fr: "Voir le dernier"
     },
     custom: {
       en: "Custom",
@@ -66133,7 +66320,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Personalizzato",
       sv: "Anpassad",
       ru: "\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0438\u0439",
-      pt: "Personalizado"
+      pt: "Personalizado",
+      fr: "Personnalis\xE9"
     },
     star: {
       en: "Star",
@@ -66160,7 +66348,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Segnala",
       pt: "Reportar",
       sv: "Anm\xE4l",
-      ru: "\u041F\u043E\u0436\u0430\u043B\u043E\u0432\u0430\u0442\u044C\u0441\u044F"
+      ru: "\u041F\u043E\u0436\u0430\u043B\u043E\u0432\u0430\u0442\u044C\u0441\u044F",
+      fr: "Signaler"
     },
     auto: {
       // automatic theme
@@ -66170,7 +66359,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Automatico",
       sv: "Automatiskt",
       ru: "\u0410\u0432\u0442\u043E",
-      pt: "Autom\xE1tico"
+      pt: "Autom\xE1tico",
+      fr: "Auto"
     },
     glass: {
       en: "Glass",
@@ -66179,7 +66369,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Vetro",
       sv: "Glas",
       ru: "\u0421\u0442\u0435\u043A\u043B\u043E",
-      pt: "Vidro"
+      pt: "Vidro",
+      fr: "Verre"
     },
     high_contrast: {
       en: "Prefer high contrast",
@@ -66188,7 +66379,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Preferisci contrasto elevato",
       sv: "F\xF6redra h\xF6gkontrast",
       ru: "\u041F\u0440\u0435\u0434\u043F\u043E\u0447\u0438\u0442\u0430\u0442\u044C \u0432\u044B\u0441\u043E\u043A\u0443\u044E \u043A\u043E\u043D\u0442\u0440\u0430\u0441\u0442\u043D\u043E\u0441\u0442\u044C",
-      pt: "Preferir alto contraste"
+      pt: "Preferir alto contraste",
+      fr: "Pr\xE9f\xE9rer un contraste \xE9lev\xE9"
     },
     external: {
       en: "External",
@@ -66197,7 +66389,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Esterno",
       sv: "Extern",
       ru: "\u0412\u043D\u0435\u0448\u043D\u0438\u0439",
-      pt: "Externo"
+      pt: "Externo",
+      fr: "Externe"
     },
     watch: {
       en: "Watch",
@@ -66206,7 +66399,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Guarda",
       sv: "Se",
       ru: "\u0421\u043C\u043E\u0442\u0440\u0435\u0442\u044C",
-      pt: "Assistir"
+      pt: "Assistir",
+      fr: "Regarder"
     },
     watch_video: {
       en: "Watch video",
@@ -66215,7 +66409,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Guarda video",
       sv: "Se video",
       ru: "\u0421\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0432\u0438\u0434\u0435\u043E",
-      pt: "Assistir v\xEDdeo"
+      pt: "Assistir v\xEDdeo",
+      fr: "Regarder la vid\xE9o"
     },
     latest_album: {
       en: "Latest album",
@@ -66224,7 +66419,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Ultimo ablum",
       sv: "Senaste album",
       ru: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u0430\u043B\u044C\u0431\u043E\u043C",
-      pt: "\xDAltimo \xE1lbum"
+      pt: "\xDAltimo \xE1lbum",
+      fr: "Dernier album"
     },
     popular_now: {
       en: "Popular now",
@@ -66233,7 +66429,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Popolare ora",
       sv: "Popul\xE4r just nu",
       ru: "\u041F\u043E\u043F\u0443\u043B\u044F\u0440\u043D\u043E \u0441\u0435\u0439\u0447\u0430\u0441",
-      pt: "Popular agora"
+      pt: "Popular agora",
+      fr: "Populaire actuellement"
     },
     missing_album_info: {
       en: "This album is missing key details, maybe you can help out?",
@@ -66756,7 +66953,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Manuale",
       sv: "Manuellt",
       ru: "\u0412\u0440\u0443\u0447\u043D\u0443\u044E",
-      pt: "Manual"
+      pt: "Manual",
+      fr: "Manuel"
     },
     enter_a_manual_date: {
       en: "Enter a date in the format YYYY-MM-DD",
@@ -66765,7 +66963,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Inserisci una data in formato YYYY-MM-DD",
       sv: "Skriv in ett datum med formatet YYYY-MM-DD",
       ru: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0434\u0430\u0442\u0443 \u0432 \u0444\u043E\u0440\u043C\u0430\u0442\u0435 \u0413\u0413\u0413\u0413-\u041C\u041C-\u0414\u0414",
-      pt: "Insira uma data no formato AAAA-MM-DD"
+      pt: "Insira uma data no formato AAAA-MM-DD",
+      fr: "Ins\xE9rez une date dans le format AAAA-MM-JJ"
     },
     minimum_value: {
       en: "Minimum: {v}",
@@ -66774,7 +66973,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Minimo: {v}",
       sv: "Minst: {v}",
       ru: "\u041C\u0438\u043D\u0438\u043C\u0443\u043C: {v}",
-      pt: "M\xEDnimo: {v}"
+      pt: "M\xEDnimo: {v}",
+      fr: "Minimum: {v}"
     },
     maximum_value: {
       en: "Maximum: {v}",
@@ -66783,7 +66983,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Massimo: {v}",
       sv: "Max: {v}",
       ru: "\u041C\u0430\u043A\u0441\u0438\u043C\u0443\u043C: {v}",
-      pt: "M\xE1ximo: {v}"
+      pt: "M\xE1ximo: {v}",
+      fr: "Maximum: {v}"
     },
     manual_date: {
       en: "Type a date manually",
@@ -66792,7 +66993,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Inserisci una data manualmente",
       sv: "Skriv in ett datum manuellt",
       ru: "\u0412\u0432\u0435\u0441\u0442\u0438 \u0434\u0430\u0442\u0443 \u0432\u0440\u0443\u0447\u043D\u0443\u044E",
-      pt: "Digite uma data manualmente"
+      pt: "Digite uma data manualmente",
+      fr: "Entrez une date manuellement"
     },
     red: {
       en: "Red",
@@ -66801,7 +67003,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Rosso",
       pt: "Vermelho",
       sv: "R\xF6d",
-      ru: "\u041A\u0440\u0430\u0441\u043D\u044B\u0439"
+      ru: "\u041A\u0440\u0430\u0441\u043D\u044B\u0439",
+      fr: "Rouge"
     },
     orange: {
       en: "Orange",
@@ -66809,7 +67012,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       es: "Naranja",
       it: "Arancione",
       pt: "Laranja",
-      ru: "\u041E\u0440\u0430\u043D\u0436\u0435\u0432\u044B\u0439"
+      ru: "\u041E\u0440\u0430\u043D\u0436\u0435\u0432\u044B\u0439",
+      fr: "Orange"
     },
     yellow: {
       en: "Yellow",
@@ -66818,7 +67022,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Giallo",
       pt: "Amarelo",
       sv: "Gul",
-      ru: "\u0416\u0435\u043B\u0442\u044B\u0439"
+      ru: "\u0416\u0435\u043B\u0442\u044B\u0439",
+      fr: "Jaune"
     },
     lime: {
       en: "Lime",
@@ -66826,7 +67031,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       es: "Lima",
       it: "Lime",
       pt: "Lima",
-      ru: "\u0421\u0430\u043B\u0430\u0442\u043E\u0432\u044B\u0439"
+      ru: "\u0421\u0430\u043B\u0430\u0442\u043E\u0432\u044B\u0439",
+      fr: "Lime"
     },
     green: {
       en: "Green",
@@ -66835,7 +67041,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Verde",
       pt: "Verde",
       sv: "Gr\xF6n",
-      ru: "\u0417\u0435\u043B\u0435\u043D\u044B\u0439"
+      ru: "\u0417\u0435\u043B\u0435\u043D\u044B\u0439",
+      fr: "Vert"
     },
     aqua: {
       en: "Aqua",
@@ -66844,7 +67051,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Turchese",
       pt: "\xC1gua",
       sv: "Turkos",
-      ru: "\u0411\u0438\u0440\u044E\u0437\u043E\u0432\u044B\u0439"
+      ru: "\u0411\u0438\u0440\u044E\u0437\u043E\u0432\u044B\u0439",
+      fr: "Turquoise"
     },
     blue: {
       en: "Blue",
@@ -66853,7 +67061,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Blu",
       pt: "Azul",
       sv: "Bl\xE5",
-      ru: "\u0421\u0438\u043D\u0438\u0439"
+      ru: "\u0421\u0438\u043D\u0438\u0439",
+      fr: "Bleu"
     },
     purple: {
       en: "Purple",
@@ -66862,7 +67071,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Viola",
       pt: "Roxo",
       sv: "Lila",
-      ru: "\u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u044B\u0439"
+      ru: "\u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u044B\u0439",
+      fr: "Violet"
     },
     pink: {
       en: "Pink",
@@ -66871,7 +67081,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Rosa",
       pt: "Rosa",
       sv: "Rosa",
-      ru: "\u0420\u043E\u0437\u043E\u0432\u044B\u0439"
+      ru: "\u0420\u043E\u0437\u043E\u0432\u044B\u0439",
+      fr: "Rose"
     },
     grey: {
       en: "Grey",
@@ -66880,7 +67091,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Grigio",
       pt: "Cinza",
       sv: "Gr\xE5",
-      ru: "\u0421\u0435\u0440\u044B\u0439"
+      ru: "\u0421\u0435\u0440\u044B\u0439",
+      fr: "Gris"
     },
     minis: {
       // 'Minis' is the word i eventually settled on for
@@ -66891,7 +67103,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Minis",
       sv: "Mini",
       ru: "\u041C\u0438\u043D\u0438",
-      pt: "Minis"
+      pt: "Minis",
+      fr: "Minis"
     },
     minis_description: {
       en: "Play mini-games, puzzles, and interact with tools all powered by your listening history",
@@ -66909,7 +67122,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Nessun mini trovato per \u2018{v}\u2019",
       sv: "Ingen mini hittad f\xF6r \u2018{v}\u2019",
       ru: "\u041C\u0438\u043D\u0438-\u0438\u0433\u0440\u0430 \u0434\u043B\u044F \xAB{v}\xBB \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u0430",
-      pt: "Nenhum mini encontrado para \u2018{v}\u2019"
+      pt: "Nenhum mini encontrado para \u2018{v}\u2019",
+      fr: "Aucun mini trouv\xE9 pour \u2018{v}\u2019"
     },
     pixel: {
       name: {
@@ -66919,7 +67133,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         sv: "Pixel",
         ru: "\u041F\u0438\u043A\u0441\u0435\u043B\u044C",
         de: "Pixel",
-        pt: "Pixel"
+        pt: "Pixel",
+        fr: "Pixel"
       },
       body: {
         en: "Guess the album from its pixelated artwork and clues",
@@ -66928,7 +67143,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Indovina l'album dalla sua copertina pixellata e indizi",
         sv: "Gissa albumet fr\xE5n sin pixellerad konst och ledtr\xE5dar",
         ru: "\u0423\u0433\u0430\u0434\u0430\u0439\u0442\u0435 \u0430\u043B\u044C\u0431\u043E\u043C \u043F\u043E \u0435\u0433\u043E \u043F\u0438\u043A\u0441\u0435\u043B\u044C\u043D\u043E\u043C\u0443 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044E \u0438 \u043F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430\u043C",
-        pt: "Adivinhe o \xE1lbum a partir de sua arte pixelada e pistas"
+        pt: "Adivinhe o \xE1lbum a partir de sua arte pixelada e pistas",
+        fr: "Trouvez l'album pour cette pochette pixelis\xE9e et indices"
       }
     },
     rainbow: {
@@ -66939,7 +67155,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Arcobaleno",
         sv: "Rainbow",
         ru: "\u0420\u0430\u0434\u0443\u0433\u0430",
-        pt: "Arco-\xEDris"
+        pt: "Arco-\xEDris",
+        fr: "Arc-en-ciel"
       },
       body: {
         en: "Arrange your listening history into a swirl of colours",
@@ -66959,7 +67176,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Scontrino",
         sv: "Kvitto",
         ru: "\u0427\u0435\u043A",
-        pt: "Recibo"
+        pt: "Recibo",
+        fr: "Re\xE7u"
       },
       body: {
         en: "Print out your top tracks as a receipt",
@@ -67006,7 +67224,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Inserisci un profilo",
       sv: "Skriv in ett anv\xE4ndarnamn",
       ru: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043F\u0440\u043E\u0444\u0438\u043B\u044C",
-      pt: "Insira um perfil"
+      pt: "Insira um perfil",
+      fr: "Entrez un profil"
     },
     compare_with: {
       en: "Compare with",
@@ -67015,7 +67234,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Confronta con",
       sv: "J\xE4mf\xF6r",
       ru: "\u0421\u0440\u0430\u0432\u043D\u0438\u0442\u044C \u0441",
-      pt: "Comparar com"
+      pt: "Comparar com",
+      fr: "Comparez avec"
     },
     value_settings: {
       en: "{v} Settings",
@@ -67024,7 +67244,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Impostazioni {v}",
       sv: "{v} Inst\xE4llningar",
       ru: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 {v}",
-      pt: "Configura\xE7\xF5es de {v}"
+      pt: "Configura\xE7\xF5es de {v}",
+      fr: "{v} Param\xE8tres"
     },
     suggest_title: {
       name: {
@@ -67034,7 +67255,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Questa pagina non sembra ufficiale",
         sv: "Denna sida ser inte ut att vara officiell",
         ru: "\u042D\u0442\u0430 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u0430 \u043D\u0435 \u043A\u0430\u0436\u0435\u0442\u0441\u044F \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u043E\u0439",
-        pt: "Esta p\xE1gina n\xE3o parece oficial"
+        pt: "Esta p\xE1gina n\xE3o parece oficial",
+        fr: "Cette page ne semble pas officielle"
       },
       body: {
         en: "Navigate to {v} instead",
@@ -67054,6 +67276,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Letra",
       sv: "Lyrics",
       ru: "\u0422\u0435\u043A\u0441\u0442\u044B \u043F\u0435\u0441\u0435\u043D",
+      fr: "Paroles",
       name: {
         // the game
         en: "Lyrics",
@@ -67061,7 +67284,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Testo",
         pt: "Letra",
         sv: "Lyrics",
-        ru: "\u0422\u0435\u043A\u0441\u0442\u044B \u043F\u0435\u0441\u0435\u043D"
+        ru: "\u0422\u0435\u043A\u0441\u0442\u044B \u043F\u0435\u0441\u0435\u043D",
+        fr: "Paroles"
       },
       body: {
         en: "Guess the song from a random lyric",
@@ -67070,7 +67294,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Indovina la canzone da una riga casuale del testo",
         pt: "Adivinhe a m\xFAsica a partir de uma letra aleat\xF3ria",
         sv: "Gissa l\xE5ten fr\xE5n en slumpad l\xE5ttext",
-        ru: "\u0423\u0433\u0430\u0434\u0430\u0439\u0442\u0435 \u043F\u0435\u0441\u043D\u044E \u043F\u043E \u0441\u043B\u0443\u0447\u0430\u0439\u043D\u043E\u0439 \u0441\u0442\u0440\u043E\u0447\u043A\u0435 \u0442\u0435\u043A\u0441\u0442\u0430"
+        ru: "\u0423\u0433\u0430\u0434\u0430\u0439\u0442\u0435 \u043F\u0435\u0441\u043D\u044E \u043F\u043E \u0441\u043B\u0443\u0447\u0430\u0439\u043D\u043E\u0439 \u0441\u0442\u0440\u043E\u0447\u043A\u0435 \u0442\u0435\u043A\u0441\u0442\u0430",
+        fr: "Trouvez la musique pour ces paroles al\xE9atoires"
       }
     },
     jumbled_title: {
@@ -67098,7 +67323,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Inizia",
       pt: "Come\xE7ar",
       sv: "B\xF6rja",
-      ru: "\u041D\u0430\u0447\u0430\u0442\u044C"
+      ru: "\u041D\u0430\u0447\u0430\u0442\u044C",
+      fr: "Commencer"
     },
     jumbled_guess: {
       en: "Guess the album name with the pixelated cover, jumbled title, and hints!",
@@ -67116,7 +67342,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Aggiungi indizio",
       pt: "Adicionar dica",
       sv: "L\xE4gg till ledtr\xE5d",
-      ru: "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u043F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0443"
+      ru: "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u043F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0443",
+      fr: "Ajouter un indice"
     },
     give_up: {
       en: "Give up",
@@ -67125,7 +67352,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Arrenditi",
       pt: "Desistir",
       sv: "Ge upp",
-      ru: "\u0421\u0434\u0430\u0442\u044C\u0441\u044F"
+      ru: "\u0421\u0434\u0430\u0442\u044C\u0441\u044F",
+      fr: "Abandonner"
     },
     you_guessed_correctly: {
       en: "You guessed correctly!",
@@ -67134,7 +67362,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Hai indovinato!",
       pt: "Voc\xEA adivinhou corretamente!",
       sv: "Du gissade r\xE4tt!",
-      ru: "\u0412\u044B \u0443\u0433\u0430\u0434\u0430\u043B\u0438 \u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E!"
+      ru: "\u0412\u044B \u0443\u0433\u0430\u0434\u0430\u043B\u0438 \u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E!",
+      fr: "Vous avez trouv\xE9 !"
     },
     guess: {
       en: "Guess",
@@ -67143,7 +67372,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Indovina",
       pt: "Adivinhar",
       sv: "Gissa",
-      ru: "\u0423\u0433\u0430\u0434\u0430\u0442\u044C"
+      ru: "\u0423\u0433\u0430\u0434\u0430\u0442\u044C",
+      fr: "Deviner"
     },
     enter_a_guess: {
       en: "Enter a guess",
@@ -67152,7 +67382,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Inserisci la tua risposta",
       pt: "Digite um palpite",
       sv: "Skriv in en gissning",
-      ru: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0434\u043E\u0433\u0430\u0434\u043A\u0443"
+      ru: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0434\u043E\u0433\u0430\u0434\u043A\u0443",
+      fr: "Ins\xE9rez une supposition"
     },
     hints: {
       en: "Hints",
@@ -67162,6 +67393,7 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       pt: "Dicas",
       sv: "Ledtr\xE5dar",
       ru: "\u041F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0438",
+      fr: "Indices",
       plays: {
         en: "You have {v} plays on this album",
         de: "Du hast {v} mal einen Song von diesem Album geh\xF6rt",
@@ -67224,7 +67456,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Globali",
       pt: "Global",
       sv: "Globalt",
-      ru: "\u0413\u043B\u043E\u0431\u0430\u043B\u044C\u043D\u044B\u0439"
+      ru: "\u0413\u043B\u043E\u0431\u0430\u043B\u044C\u043D\u044B\u0439",
+      fr: "Global"
     },
     mutuals: {
       en: "Mutuals",
@@ -67233,7 +67466,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Reciproci",
       pt: "Mutuais",
       sv: "\xD6msesidiga f\xF6ljare",
-      ru: "\u0412\u0437\u0430\u0438\u043C\u043D\u044B\u0435 \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0438"
+      ru: "\u0412\u0437\u0430\u0438\u043C\u043D\u044B\u0435 \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0438",
+      fr: "Mutuels"
     },
     missing_component: {
       // cases when last.fm simply doesn't provide a tasteometer or other things
@@ -67242,7 +67476,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       es: "Last.fm fall\xF3 al cargar este componente",
       pt: "Last.fm falhou ao carregar este componente",
       sv: "Last.fm kunde inte ladda denna komponent",
-      ru: "Last.fm \u043D\u0435 \u0441\u043C\u043E\u0433 \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u044D\u0442\u043E\u0442 \u043A\u043E\u043C\u043F\u043E\u043D\u0435\u043D\u0442"
+      ru: "Last.fm \u043D\u0435 \u0441\u043C\u043E\u0433 \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u044D\u0442\u043E\u0442 \u043A\u043E\u043C\u043F\u043E\u043D\u0435\u043D\u0442",
+      fr: "Last.fm a \xE9chou\xE9 \xE0 charger ce composant"
     },
     last_scrobbled_replace: {
       // dont translate this, its replaced
@@ -67286,7 +67521,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "{u} ha commentato",
       pt: "{u} comentou",
       sv: "{u} kommenterade",
-      ru: "{u} \u043F\u0440\u043E\u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0438\u0440\u043E\u0432\u0430\u043B(\u0430)"
+      ru: "{u} \u043F\u0440\u043E\u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0438\u0440\u043E\u0432\u0430\u043B(\u0430)",
+      fr: "{u} a comment\xE9"
     },
     users_commented: {
       en: "{u} and {c} others commented",
@@ -67295,7 +67531,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "{u} e altri {c} hanno commentato",
       pt: "{u} e {c} outros comentaram",
       sv: "{u} och {c} andra kommenterade",
-      ru: "{u} \u0438 \u0435\u0449\u0435 {c} \u043F\u0440\u043E\u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0438\u0440\u043E\u0432\u0430\u043B\u0438"
+      ru: "{u} \u0438 \u0435\u0449\u0435 {c} \u043F\u0440\u043E\u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0438\u0440\u043E\u0432\u0430\u043B\u0438",
+      fr: "{u} et {c} autres personnes ont comment\xE9"
     },
     user_replied: {
       en: "{u} replied",
@@ -67304,7 +67541,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "{u} ha risposto",
       pt: "{u} respondeu",
       sv: "{u} svarade",
-      ru: "{u} \u043E\u0442\u0432\u0435\u0442\u0438\u043B(\u0430)"
+      ru: "{u} \u043E\u0442\u0432\u0435\u0442\u0438\u043B(\u0430)",
+      fr: "{u} a r\xE9pondu"
     },
     users_replied: {
       en: "{u} and {c} others replied",
@@ -67313,7 +67551,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "{u} e altri {c} hanno risposto",
       pt: "{u} e {c} outros responderam",
       sv: "{u} och {c} andra svarade",
-      ru: "{u} \u0438 \u0435\u0449\u0435 {c} \u043E\u0442\u0432\u0435\u0442\u0438\u043B\u0438"
+      ru: "{u} \u0438 \u0435\u0449\u0435 {c} \u043E\u0442\u0432\u0435\u0442\u0438\u043B\u0438",
+      fr: "{u} et {c} autres personnes ont r\xE9pondu"
     },
     obsession_expired: {
       en: "Your obsession has expired",
@@ -67322,7 +67561,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "La tua passione \xE8 scaduta",
       pt: "Sua obsess\xE3o expirou",
       sv: "Din besatthet har tagit slut",
-      ru: "\u0412\u0430\u0448\u0430 \u043E\u0434\u0435\u0440\u0436\u0438\u043C\u043E\u0441\u0442\u044C \u0438\u0441\u0442\u0435\u043A\u043B\u0430"
+      ru: "\u0412\u0430\u0448\u0430 \u043E\u0434\u0435\u0440\u0436\u0438\u043C\u043E\u0441\u0442\u044C \u0438\u0441\u0442\u0435\u043A\u043B\u0430",
+      fr: "Votre obsession a expir\xE9"
     },
     listening_report_available: {
       en: "View your {m} listening report",
@@ -67331,7 +67571,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Visualizza il tuo rapporto di ascolto di {m}",
       pt: "Ver seu relat\xF3rio de reprodu\xE7\xE3o de {m}",
       sv: "Visa din lyssningsrapport f\xF6r {m}",
-      ru: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0432\u0430\u0448 \u043E\u0442\u0447\u0435\u0442 \u043E \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u044F\u0445 \u0437\u0430 {m}"
+      ru: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0432\u0430\u0448 \u043E\u0442\u0447\u0435\u0442 \u043E \u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u044F\u0445 \u0437\u0430 {m}",
+      fr: "Voir votre rapport d'\xE9coute de {m}"
     },
     count_mutual_listeners: {
       en: "You have {c} mutual listeners",
@@ -67340,7 +67581,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Hai {c} ascoltatori in comune",
       pt: "Voc\xEA tem {c} ouvintes m\xFAtuos",
       sv: "Du har {c} \xF6msesidiga lyssnare",
-      ru: "\u0423 \u0432\u0430\u0441 {c} \u0432\u0437\u0430\u0438\u043C\u043D\u044B\u0445 \u0441\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0435\u0439"
+      ru: "\u0423 \u0432\u0430\u0441 {c} \u0432\u0437\u0430\u0438\u043C\u043D\u044B\u0445 \u0441\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0435\u0439",
+      fr: "Vous avez {c} auditeurs en commun"
     },
     no_mutual_listeners: {
       en: "You have no mutual listeners",
@@ -67349,7 +67591,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Non hai ascoltatori in comune",
       pt: "Voc\xEA n\xE3o tem ouvintes m\xFAtuos",
       sv: "Du har inga \xF6msesidiga lyssnare",
-      ru: "\u0423 \u0432\u0430\u0441 \u043D\u0435\u0442 \u0432\u0437\u0430\u0438\u043C\u043D\u044B\u0445 \u0441\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0435\u0439"
+      ru: "\u0423 \u0432\u0430\u0441 \u043D\u0435\u0442 \u0432\u0437\u0430\u0438\u043C\u043D\u044B\u0445 \u0441\u043B\u0443\u0448\u0430\u0442\u0435\u043B\u0435\u0439",
+      fr: "Vous n'avez pas d'auditeurs en commun"
     },
     no_mutual_listeners_explain: {
       en: "This can be due to either simply lacking mutuals who listen or the page being subject to a broken redirect.",
@@ -67368,7 +67611,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Accesso rapido",
         pt: "Acesso r\xE1pido",
         sv: "Snabb\xE5tkomst",
-        ru: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0434\u043E\u0441\u0442\u0443\u043F"
+        ru: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0434\u043E\u0441\u0442\u0443\u043F",
+        fr: "Acc\xE8s rapide"
       },
       body: {
         en: "Arrange your navigation menu to suit your usage best",
@@ -67377,7 +67621,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Riordina il tuo menu di navigazione per adattarlo meglio alle tue preferenze",
         pt: "Organize seu menu de navega\xE7\xE3o para melhor se adequar ao seu uso",
         sv: "Ordna din navigationsmeny f\xF6r att b\xE4st passa dig",
-        ru: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u0442\u0435 \u0432\u0430\u0448\u0435 \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u043E\u043D\u043D\u043E\u0435 \u043C\u0435\u043D\u044E, \u0447\u0442\u043E\u0431\u044B \u043E\u043D\u043E \u043D\u0430\u0438\u043B\u0443\u0447\u0448\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u043E\u0432\u0430\u043B\u043E \u0432\u0430\u0448\u0435\u043C\u0443 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u043D\u0438\u044E"
+        ru: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u0442\u0435 \u0432\u0430\u0448\u0435 \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u043E\u043D\u043D\u043E\u0435 \u043C\u0435\u043D\u044E, \u0447\u0442\u043E\u0431\u044B \u043E\u043D\u043E \u043D\u0430\u0438\u043B\u0443\u0447\u0448\u0438\u043C \u043E\u0431\u0440\u0430\u0437\u043E\u043C \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u043E\u0432\u0430\u043B\u043E \u0432\u0430\u0448\u0435\u043C\u0443 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u043D\u0438\u044E",
+        fr: "Arrange votre menu de navigation selon vos pr\xE9f\xE9rences."
       }
     },
     edit_quick_access: {
@@ -67387,7 +67632,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Modifica accesso rapido",
       pt: "Editar acesso r\xE1pido",
       sv: "Redigera snabb\xE5tkomst",
-      ru: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0431\u044B\u0441\u0442\u0440\u044B\u0439 \u0434\u043E\u0441\u0442\u0443\u043F"
+      ru: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0431\u044B\u0441\u0442\u0440\u044B\u0439 \u0434\u043E\u0441\u0442\u0443\u043F",
+      fr: "Modifier l'acc\xE8s rapide"
     },
     navigation_language: {
       en: "Show option to change language",
@@ -67396,7 +67642,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Mostra opzione per cambiare lingua",
       pt: "Mostrar op\xE7\xE3o para mudar idioma",
       sv: "Visa alternativet att \xE4ndra spr\xE5k",
-      ru: "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u043E\u043F\u0446\u0438\u044E \u0441\u043C\u0435\u043D\u044B \u044F\u0437\u044B\u043A\u0430"
+      ru: "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u043E\u043F\u0446\u0438\u044E \u0441\u043C\u0435\u043D\u044B \u044F\u0437\u044B\u043A\u0430",
+      fr: "Afficher l'option permettant de changer de langue"
     },
     branding: {
       en: "Branding",
@@ -67405,7 +67652,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Branding",
       sv: "Branding",
       ru: "\u0411\u0440\u0435\u043D\u0434\u0438\u043D\u0433",
-      pt: "Branding"
+      pt: "Branding",
+      fr: "Logo"
     },
     branding_type: {
       name: {
@@ -67415,7 +67663,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Tipo di logo",
         pt: "Tipo de branding",
         sv: "Brandingalternativ",
-        ru: "\u0422\u0438\u043F \u0431\u0440\u0435\u043D\u0434\u0438\u043D\u0433\u0430"
+        ru: "\u0422\u0438\u043F \u0431\u0440\u0435\u043D\u0434\u0438\u043D\u0433\u0430",
+        fr: "Type de logo"
       },
       body: {
         en: "Decide which branding source to use for the header",
@@ -67424,7 +67673,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Decidi quale sorgente di branding utilizzare per l'intestazione",
         pt: "Escolha qual logo usar para o cabe\xE7alho",
         sv: "V\xE4lj vilken sorts branding f\xF6r att anv\xE4nda p\xE5 sidhuvudet",
-        ru: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435, \u043A\u0430\u043A\u043E\u0439 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A \u0431\u0440\u0435\u043D\u0434\u0438\u043D\u0433\u0430 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0434\u043B\u044F \u0437\u0430\u0433\u043E\u043B\u043E\u0432\u043A\u0430"
+        ru: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435, \u043A\u0430\u043A\u043E\u0439 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A \u0431\u0440\u0435\u043D\u0434\u0438\u043D\u0433\u0430 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0434\u043B\u044F \u0437\u0430\u0433\u043E\u043B\u043E\u0432\u043A\u0430",
+        fr: "D\xE9cide quel source de logo est utilis\xE9 pour le l'en-t\xEAte"
       }
     },
     rain: {
@@ -67456,7 +67706,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Immagini",
       pt: "Imagens",
       sv: "Bilder",
-      ru: "\u0418\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F"
+      ru: "\u0418\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F",
+      fr: "Images"
     },
     static_gifs: {
       en: "Control animation of GIFs",
@@ -67465,7 +67716,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Controlla l'animazione di GIF",
       pt: "Controlar anima\xE7\xE3o de GIFs",
       sv: "Kontrollera GIF-animation",
-      ru: "\u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0430\u043D\u0438\u043C\u0430\u0446\u0438\u0435\u0439 GIF"
+      ru: "\u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0430\u043D\u0438\u043C\u0430\u0446\u0438\u0435\u0439 GIF",
+      fr: "Contr\xF4le l'animation des GIFs"
     },
     always_animate: {
       en: "Always animate",
@@ -67474,7 +67726,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Anima sempre",
       pt: "Sempre animar",
       sv: "Animera alltid",
-      ru: "\u0412\u0441\u0435\u0433\u0434\u0430 \u0430\u043D\u0438\u043C\u0438\u0440\u043E\u0432\u0430\u0442\u044C"
+      ru: "\u0412\u0441\u0435\u0433\u0434\u0430 \u0430\u043D\u0438\u043C\u0438\u0440\u043E\u0432\u0430\u0442\u044C",
+      fr: "Toujours anim\xE9"
     },
     only_on_hover: {
       en: "Only on hover",
@@ -67483,7 +67736,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Solo al passaggio del mouse",
       pt: "Apenas ao passar o mouse",
       sv: "Endast under hovring",
-      ru: "\u0422\u043E\u043B\u044C\u043A\u043E \u043F\u0440\u0438 \u043D\u0430\u0432\u0435\u0434\u0435\u043D\u0438\u0438"
+      ru: "\u0422\u043E\u043B\u044C\u043A\u043E \u043F\u0440\u0438 \u043D\u0430\u0432\u0435\u0434\u0435\u043D\u0438\u0438",
+      fr: "Uniquement au survol du curseur"
     },
     static_banners: {
       en: "Prevent animations in profile banners",
@@ -67492,7 +67746,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Blocca animazioni nei banner del profilo",
       pt: "Impedir anima\xE7\xF5es em banners de perfil",
       sv: "St\xE4ng av animationer i profilbanners",
-      ru: "\u041F\u0440\u0435\u0434\u043E\u0442\u0432\u0440\u0430\u0442\u0438\u0442\u044C \u0430\u043D\u0438\u043C\u0430\u0446\u0438\u044E \u0432 \u0431\u0430\u043D\u043D\u0435\u0440\u0430\u0445 \u043F\u0440\u043E\u0444\u0438\u043B\u044F"
+      ru: "\u041F\u0440\u0435\u0434\u043E\u0442\u0432\u0440\u0430\u0442\u0438\u0442\u044C \u0430\u043D\u0438\u043C\u0430\u0446\u0438\u044E \u0432 \u0431\u0430\u043D\u043D\u0435\u0440\u0430\u0445 \u043F\u0440\u043E\u0444\u0438\u043B\u044F",
+      fr: "Emp\xEAcher les animations dans les banni\xE8res de profil"
     },
     change_zoom: {
       en: "Change zoom level",
@@ -67501,7 +67756,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Cambia livello di zoom",
       pt: "Alterar n\xEDvel de zoom",
       sv: "\xC4ndra zoomniv\xE5",
-      ru: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0443\u0440\u043E\u0432\u0435\u043D\u044C \u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F"
+      ru: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0443\u0440\u043E\u0432\u0435\u043D\u044C \u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F",
+      fr: "Change le niveau de zoom"
     },
     static_avatars: {
       en: "User avatars",
@@ -67510,7 +67766,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Foto profilo degli utenti",
       pt: "Avatares de usu\xE1rio",
       sv: "Anv\xE4ndarprofilbilder",
-      ru: "\u0410\u0432\u0430\u0442\u0430\u0440\u044B \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439"
+      ru: "\u0410\u0432\u0430\u0442\u0430\u0440\u044B \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439",
+      fr: "Avatar utilisateur"
     },
     static_music: {
       en: "Artists and albums",
@@ -67519,7 +67776,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Artisti e album",
       pt: "Artistas e \xE1lbuns",
       sv: "Artister och album",
-      ru: "\u0418\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u0438 \u0438 \u0430\u043B\u044C\u0431\u043E\u043C\u044B"
+      ru: "\u0418\u0441\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u0438 \u0438 \u0430\u043B\u044C\u0431\u043E\u043C\u044B",
+      fr: "Artistes et albums"
     },
     apply_to: {
       en: "Apply to",
@@ -67528,7 +67786,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Applica a",
       pt: "Aplicar a",
       sv: "Till\xE4mpa till",
-      ru: "\u041F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C \u043A"
+      ru: "\u041F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C \u043A",
+      fr: "Appliquer \xE0"
     },
     change_images_for: {
       en: "Change images for",
@@ -67537,7 +67796,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Cambia immagini per",
       pt: "Alterar imagens para",
       sv: "\xC4ndra bild f\xF6r",
-      ru: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F \u0434\u043B\u044F"
+      ru: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F \u0434\u043B\u044F",
+      fr: "Modifier les images pour"
     },
     leaving_site: {
       name: {
@@ -67547,7 +67807,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Non perderti",
         pt: "N\xE3o se perca",
         sv: "G\xE5 inte vilse",
-        ru: "\u041D\u0435 \u043F\u043E\u0442\u0435\u0440\u044F\u0439\u0442\u0435\u0441\u044C"
+        ru: "\u041D\u0435 \u043F\u043E\u0442\u0435\u0440\u044F\u0439\u0442\u0435\u0441\u044C",
+        fr: "Ne vous perdez pas"
       },
       body: {
         en: "This link is taking you to the following location",
@@ -67556,7 +67817,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Questo link ti sta portando nella seguente posizione",
         pt: "Este link est\xE1 te levando para o seguinte local",
         sv: "L\xE4nken tar dig till den h\xE4r platsen",
-        ru: "\u042D\u0442\u0430 \u0441\u0441\u044B\u043B\u043A\u0430 \u0432\u0435\u0434\u0435\u0442 \u0432\u0430\u0441 \u0432 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0435 \u043C\u0435\u0441\u0442\u043E\u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435"
+        ru: "\u042D\u0442\u0430 \u0441\u0441\u044B\u043B\u043A\u0430 \u0432\u0435\u0434\u0435\u0442 \u0432\u0430\u0441 \u0432 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0435 \u043C\u0435\u0441\u0442\u043E\u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435",
+        fr: "Ce lien vous emm\xE8ne \xE0 la l'emplacement suivant"
       }
     },
     leaving_site_dangerous: {
@@ -67567,7 +67829,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Fai attenzione",
         pt: "Tenha cuidado",
         sv: "Var f\xF6rsiktig",
-        ru: "\u0411\u0443\u0434\u044C\u0442\u0435 \u043E\u0441\u0442\u043E\u0440\u043E\u0436\u043D\u044B"
+        ru: "\u0411\u0443\u0434\u044C\u0442\u0435 \u043E\u0441\u0442\u043E\u0440\u043E\u0436\u043D\u044B",
+        fr: "Soyez prudent"
       },
       body: {
         en: "This link can open an application on your device",
@@ -67576,7 +67839,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         it: "Questo link pu\xF2 aprire un'applicazione sul tuo dispositivo",
         pt: "Este link pode abrir um aplicativo no seu dispositivo",
         sv: "L\xE4nken kan \xF6ppna en applikation p\xE5 din enhet",
-        ru: "\u042D\u0442\u0430 \u0441\u0441\u044B\u043B\u043A\u0430 \u043C\u043E\u0436\u0435\u0442 \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043D\u0430 \u0432\u0430\u0448\u0435\u043C \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0435"
+        ru: "\u042D\u0442\u0430 \u0441\u0441\u044B\u043B\u043A\u0430 \u043C\u043E\u0436\u0435\u0442 \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043D\u0430 \u0432\u0430\u0448\u0435\u043C \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0435",
+        fr: "Ce lien peut ouvrir une application sur votre appareil"
       }
     },
     leaving_site_checkbox: {
@@ -67586,7 +67850,8 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
       it: "Fidati dei link {v} in futuro",
       pt: "Confiar em links de {v} no futuro",
       sv: "Lita p\xE5 l\xE4nkar fr\xE5n {v} i framtiden",
-      ru: "\u0414\u043E\u0432\u0435\u0440\u044F\u0442\u044C \u0441\u0441\u044B\u043B\u043A\u0430\u043C {v} \u0432 \u0431\u0443\u0434\u0443\u0449\u0435\u043C"
+      ru: "\u0414\u043E\u0432\u0435\u0440\u044F\u0442\u044C \u0441\u0441\u044B\u043B\u043A\u0430\u043C {v} \u0432 \u0431\u0443\u0434\u0443\u0449\u0435\u043C",
+      fr: "Faire confiance aux liens de {v} dans le futur"
     },
     visit: {
       // visit site
@@ -68017,31 +68282,36 @@ ${e ? html.node`<span class="error-type">${e.name}</span>: ${e.message}` : ""}</
         en: "Replace native browser right-click menus",
         es: "Reemplazar men\xFAs de clic derecho nativos del navegador",
         it: "Sostituisci i menu contestuali nativi del browser",
-        pt: "Substituir menus de clique direito nativos do navegador"
+        pt: "Substituir menus de clique direito nativos do navegador",
+        fr: "Remplace le menu clic droit natif du navigateur"
       },
       body: {
         en: "Provide bleh context-specific actions when right-clicking",
         es: "Proporciona acciones espec\xEDficas de bleh al hacer clic derecho",
         it: "Fornisci azioni specifiche a bleh nei menu contestuali",
-        pt: "Fornecer a\xE7\xF5es espec\xEDficas do bleh ao clicar com o bot\xE3o direito"
+        pt: "Fornecer a\xE7\xF5es espec\xEDficas do bleh ao clicar com o bot\xE3o direito",
+        fr: "Permet d'effectuer des actions bleh sp\xE9cifique au contexte avec un clic-droit"
       }
     },
     you_have_new_badges: {
       en: "You have new badges!",
       es: "\xA1Tienes nuevos emblemas!",
       it: "Hai dei nuovi distintivi!",
-      pt: "Voc\xEA tem novas ins\xEDgnias!"
+      pt: "Voc\xEA tem novas ins\xEDgnias!",
+      fr: "Vous avez de nouveau badges !"
     },
     translator: {
       name: {
         en: "Show translator tools",
         es: "Mostrar herramientas de traducci\xF3n",
-        pt: "Mostrar ferramentas de tradu\xE7\xE3o"
+        pt: "Mostrar ferramentas de tradu\xE7\xE3o",
+        fr: "Voir les outils de traductions"
       },
       body: {
         en: "View expanded details on all languages for use when translating",
         es: "Ve detalles ampliados de todos los idiomas para usar al traducir",
-        pt: "Veja detalhes expandidos sobre todos os idiomas para uso ao traduzir"
+        pt: "Veja detalhes expandidos sobre todos os idiomas para uso ao traduzir",
+        fr: "Voir plus de d\xE9tails pour toutes les langues \xE0 utiliser lors de la traduction"
       }
     },
     translate: {

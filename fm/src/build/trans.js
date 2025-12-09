@@ -97,7 +97,8 @@ export const trans = {
             it: '{name} di {sister} - {page} su {brand} {build}.{sku}',
             pt: '{name} por {sister} - {page} no {brand} {build}.{sku}',
             sv: '{name} av {sister} - {page} på {brand} {build}.{sku}',
-            ru: '{name} от {sister} - {page} в {brand} {build}.{sku}'
+            ru: '{name} от {sister} - {page} в {brand} {build}.{sku}',
+            fr: '{name} par {sister} - {page} sur {brand} {build}.{sku}'
         }
     },
     badges: {
@@ -109,7 +110,8 @@ export const trans = {
                 it: 'Nessun distintivo',
                 pt: 'Sem emblemas',
                 sv: 'Inga emblem',
-                ru: 'Нету значка'
+                ru: 'Нету значка',
+                fr: 'Pas de badges'
             },
             reason: {
                 en: 'Become a sponsor to get a badge!',
@@ -118,7 +120,8 @@ export const trans = {
                 it: 'Diventa uno sponsor per ottenere un distintivo!',
                 pt: 'Se torne um apoiador para ganhar um emblema!',
                 sv: 'Bli en sponsor för att få ett emblem!',
-                ru: 'Стань спонсором для получения значка!'
+                ru: 'Стань спонсором для получения значка!',
+                fr: 'Devenez sponsor pour obtenir un badge!'
             }
         },
         'user-status-subscriber': {
@@ -129,7 +132,8 @@ export const trans = {
                 it: 'Last.fm Pro',
                 pt: 'Last.fm Pro',
                 sv: 'Last.fm Pro',
-                ru: 'Last.fm Про'
+                ru: 'Last.fm Про',
+                fr: 'Last.fm Pro'
             },
             reason: {
                 en: 'Active Pro subscription',
@@ -138,7 +142,8 @@ export const trans = {
                 it: 'Abbonamento Pro attivo',
                 pt: 'Plano Pro ativo',
                 sv: 'Aktiv Pro prenumeration',
-                ru: 'Активна Про подписка'
+                ru: 'Активна Про подписка',
+                fr: 'Abonnement pro actif'
             }
         },
         'user-status-staff': {
@@ -149,7 +154,8 @@ export const trans = {
                 it: 'Personale',
                 pt: 'Equipe',
                 sv: 'Personal',
-                ru: 'Администраторы'
+                ru: 'Администраторы',
+                fr: 'Staff'
             },
             reason: {
                 en: 'Official member of Last.fm',
@@ -158,7 +164,8 @@ export const trans = {
                 it: 'Membro ufficiale di Last.fm',
                 pt: 'Membro oficial da Last.fm',
                 sv: 'Officiell medlem på Last.fm',
-                ru: 'Оффициальный участник Last.fm'
+                ru: 'Оффициальный участник Last.fm',
+                fr: 'Membre officiel de Last.fm'
             }
         },
         'user-status-mod': {
@@ -169,7 +176,8 @@ export const trans = {
                 it: 'Moderatore',
                 pt: 'Moderador(a)',
                 sv: 'Moderator',
-                ru: 'Модератор'
+                ru: 'Модератор',
+                fr: 'Modérateur'
             },
             reason: {
                 en: 'Official member of Last.fm',
@@ -178,7 +186,8 @@ export const trans = {
                 it: 'Membro ufficiale di Last.fm',
                 pt: 'Membro oficial do Last.fm',
                 sv: 'Officiell medlem på Last.fm',
-                ru: 'Оффициальный участник Last.fm'
+                ru: 'Оффициальный участник Last.fm',
+                fr: 'Membre officiel de Last.fm'
             }
         },
         'user-status-alum': {
@@ -207,7 +216,8 @@ export const trans = {
                 it: 'Ti segue!',
                 pt: 'Ele(a) te segue!',
                 sv: 'Denna medlem följer dig!',
-                ru: 'Они на вас подписаны!'
+                ru: 'Они на вас подписаны!',
+                fr: 'Cette personne vous suit !'
             }
         },
         contributor: {
@@ -218,7 +228,8 @@ export const trans = {
                 it: 'Contributore',
                 pt: 'Contribuidor(a)',
                 sv: 'Bidragsgivare',
-                ru: 'Участник'
+                ru: 'Участник',
+                fr: 'Contributeur'
             },
             reason: {
                 en: 'Has worked on bleh or bwaa',
@@ -227,7 +238,8 @@ export const trans = {
                 it: 'Ha contribuito a bleh o bwaa',
                 pt: 'Contribuiu para o bleh ou bwaa',
                 sv: 'Har arbetat på bleh eller bwaa',
-                ru: 'Помогал разработке bleh или bwaa'
+                ru: 'Помогал разработке bleh или bwaa',
+                fr: 'A travaillé sur bleh ou sur bwaa'
             }
         },
         translation: {
@@ -238,7 +250,8 @@ export const trans = {
                 it: 'Traduzioni',
                 pt: 'Traduções',
                 sv: 'Översättningar',
-                ru: 'Переводы'
+                ru: 'Переводы',
+                fr: 'Traductions'
             }
         },
         cat: {
@@ -249,7 +262,8 @@ export const trans = {
                 it: 'è un gattino!!!',
                 pt: 'é um(a) gatinho(a)!!',
                 sv: 'en kissekatt!!',
-                ru: 'это котикк!!!'
+                ru: 'это котикк!!!',
+                fr: 'C\'est un chaton !!'
             }
         },
         sponsor: {
@@ -260,7 +274,8 @@ export const trans = {
                 it: 'Sponsor',
                 pt: 'Apoiador(a)',
                 sv: 'Sponsor',
-                ru: 'Спонсор'
+                ru: 'Спонсор',
+                fr: 'Sponsor'
             },
             reason: {
                 en: 'thank you from kate <3',
@@ -269,7 +284,8 @@ export const trans = {
                 it: 'grazie da parte di kate <3',
                 pt: 'obrigadão da kate <3',
                 sv: 'tack ifrån kate <3',
-                ru: 'спасибо от кейт <3'
+                ru: 'спасибо от кейт <3',
+                fr: 'Merci de la part de kate <3'
             }
         },
         cute: {
@@ -280,7 +296,8 @@ export const trans = {
                 it: 'Riservato',
                 pt: 'Reservado',
                 sv: 'Exklusiv',
-                ru: 'Зарезервированный'
+                ru: 'Зарезервированный',
+                fr: 'Réservé'
             }
         },
         reserved: {
@@ -291,7 +308,8 @@ export const trans = {
                 it: 'Riservato',
                 pt: 'Reservado',
                 sv: 'Exklusiv',
-                ru: 'Зарезервированный'
+                ru: 'Зарезервированный',
+                fr: 'Réservé'
             }
         },
         plaster: {
@@ -343,7 +361,7 @@ export const trans = {
         pt: 'Requer a versão mais recente do bleh',
         sv: 'Behöver en nyare version av bleh',
         ru: 'Требуется обновленная версия bleh',
-        fr: 'Requiert une version plus récente de bleh'
+        fr: 'Nécessite une version plus récente de bleh'
     },
     home: {
         en: 'Home',
@@ -509,7 +527,7 @@ export const trans = {
         pt: 'Atualizado',
         sv: 'Laddats om',
         ru: 'Перезагружено',
-        fr: 'Rafraîchis'
+        fr: 'Rafraîchi'
     },
     refresh_tracks: {
         en: 'Refresh tracks',
@@ -611,7 +629,7 @@ export const trans = {
         pt: '{c} páginas',
         sv: '{c} sidor',
         ru: '{c} страниц', // can't have the exact here due to russian have "3 страницы" and "5 страниц"
-        fr: 'pages'
+        fr: '{c} pages'
     },
     gathering_plays_for_user_pages: {
         en: 'Gathering plays for {u} ({current_page}/{pages})',
@@ -629,7 +647,8 @@ export const trans = {
         it: 'Niente in comune (๑-﹏-๑)',
         pt: 'Nada em comum (๑-﹏-๑)',
         sv: 'Inget gemensamt (๑-﹏-๑)',
-        ru: 'Ничего общего (๑-﹏-๑)'
+        ru: 'Ничего общего (๑-﹏-๑)',
+        fr: 'Rien en commun (๑-﹏-๑)'
     },
     others_featured: {
         // guest features on a song or album
@@ -639,7 +658,8 @@ export const trans = {
         it: 'Altri partecipanti',
         pt: 'Outros em destaque',
         sv: 'Gästartister',
-        ru: 'Другие исполнители'
+        ru: 'Другие исполнители',
+        fr: 'Autres artistes invités'
     },
     your_scrobbles: {
         en: 'Your scrobbles',
@@ -648,7 +668,8 @@ export const trans = {
         it: 'I tuoi scrobbling',
         pt: 'Seus scrobbles',
         sv: 'Dina skrobblingar',
-        ru: 'Ваши скробблы'
+        ru: 'Ваши скробблы',
+        fr: 'Vos scrobbles'
     },
     play: {
         // play a song
@@ -658,7 +679,8 @@ export const trans = {
         it: 'Riproduci',
         sv: 'Spela upp',
         ru: 'Воспроизвести',
-        pt: 'Reproduzir'
+        pt: 'Reproduzir',
+        fr: 'Jouer'
     },
     plays: {
         // your play count on a song or album or whatever
@@ -668,7 +690,8 @@ export const trans = {
         it: 'Riproduzioni',
         pt: 'Reproduções',
         sv: 'Spelningar',
-        ru: 'Прослушивания'
+        ru: 'Прослушивания',
+        fr: 'Lectures'
     },
     try_again: {
         en: 'Try again',
@@ -677,7 +700,8 @@ export const trans = {
         it: 'Riprova',
         pt: 'Tentar novamente',
         sv: 'Försök igen',
-        ru: 'Повторить'
+        ru: 'Повторить',
+        fr: 'Essayer à nouveau' // I hesitate with "Reessayer", both works
     },
     back: {
         en: 'Back',
@@ -686,7 +710,8 @@ export const trans = {
         it: 'Indietro',
         pt: 'Voltar',
         sv: 'Tillbaks',
-        ru: 'Назад'
+        ru: 'Назад',
+        fr: 'Retour'
     },
     settings: {
         en: 'Settings',
@@ -726,7 +751,8 @@ export const trans = {
         it: 'Resta aggiornato su quello che i tuoi amici stanno ascoltando',
         pt: 'Fique por dentro do que seus amigos estão ouvindo',
         sv: 'Håll koll på vad dina vänner lyssnar på',
-        ru: 'Следите за тем, что слушают ваши друзья'
+        ru: 'Следите за тем, что слушают ваши друзья',
+        fr: 'Restez au courant des écoutes de vos amis '
     },
     add_friends: {
         en: 'Add friends',
@@ -766,7 +792,8 @@ export const trans = {
             it: 'Non vedi le opzioni che cerchi? Imposta la tua lista amici nelle impostazioni.',
             pt: 'Não está encontrando as opções que você quer? Preencha sua lista de amigos nas configurações.',
             sv: 'Ser du inte inställningar du letar efter? Fyll upp din vänlista i inställningarna.',
-            ru: 'Не видите нужных опций? Заполните свой список друзей в настройках.'
+            ru: 'Не видите нужных опций? Заполните свой список друзей в настройках.',
+            fr: 'Vous ne trouvez pas les options que vous cherchez ? Complétez votre liste d\'amis dans les paramètres'
         }
     },
     friend_difference: {
@@ -776,7 +803,8 @@ export const trans = {
         it: '‘Amici’ è una funzione esclusiva di bleh che ti permette di restare aggiornato con la cronologia di ascolto dei tuoi amici, è locale e non influenza la tua lista dei seguiti.',
         pt: '‘Amigos’ é um recurso exclusivo do bleh que permite você acompanhar o histórico de músicas dos seus amigos. É um recurso local que não influencia a sua lista de seguidores.',
         sv: '’Vänner’ är en exklusiv del av bleh som tillåter dig att hålla koll på dina vänners lyssnarhistoria, det hanteras lokalt och rör inte din följarlista.',
-        ru: '«Друзья» — это эксклюзивная функция bleh, которая позволяет вам следить за историей прослушиваний ваших друзей. Список управляется локально и не влияет на ваш список подписок.'
+        ru: '«Друзья» — это эксклюзивная функция bleh, которая позволяет вам следить за историей прослушиваний ваших друзей. Список управляется локально и не влияет на ваш список подписок.',
+        fr: '‘Amis’ est une fonctionnalité exclusive à bleh qui vous permet de garder à jour l\'historique d\'écoute de vos amis, cela reste local et n\'influence pas votre liste d\'abonnement'
     },
     add_as_friend: {
         en: 'Add as friend',
@@ -785,7 +813,8 @@ export const trans = {
         it: 'Aggiungi come amico',
         pt: 'Adicionar como amigo',
         sv: 'Lägg till som vän',
-        ru: 'Добавить как друга'
+        ru: 'Добавить как друга',
+        fr: 'Ajouter en tant qu\'ami'
     },
     remove_friend: {
         name: {
@@ -795,7 +824,8 @@ export const trans = {
             it: 'Rimuovi amico',
             pt: 'Desfazer amizade',
             sv: 'Ta bort vän',
-            ru: 'Удалить друга'
+            ru: 'Удалить друга',
+            fr: 'Retirer des amis'
         },
         body: {
             en: 'Are you sure you want to remove {u} as a friend, you will stay following them - it‘s only local.',
@@ -804,7 +834,8 @@ export const trans = {
             it: 'Sei sicuro di voler rimuovere {u} come amico? Continuerai a seguirlo - è solamente locale.',
             pt: 'Tem certeza de que quer remover {u} da sua lista de amigos? Você continuará o/a seguindo - é só algo local.',
             sv: 'Är du säker på att du vill ta bort {u} som vän? Du följer dem fortfarande - vänlistan hanteras lokalt.',
-            ru: 'Вы уверены, что хотите удалить {u} из друзей? Вы останетесь подписаны на него/нее — это локальный список.'
+            ru: 'Вы уверены, что хотите удалить {u} из друзей? Вы останетесь подписаны на него/нее — это локальный список.',
+            fr: 'Êtes vous sûr de retirer {u} de vos amis, vous le suiverez toujours - cela est uniquement local'
         }
     },
     added_as_friend: {
@@ -814,7 +845,8 @@ export const trans = {
         it: 'Amico aggiunto',
         pt: 'Amigo(a) adicionado(a)',
         sv: 'Lagt till som vän',
-        ru: 'Друг добавлен'
+        ru: 'Друг добавлен',
+        fr: 'Ami ajouté'
     },
     removed_friend: {
         en: 'Removed friend',
@@ -823,7 +855,8 @@ export const trans = {
         it: 'Amico rimosso',
         pt: 'Amigo(a) removido(a)',
         sv: 'Tagit bort vän',
-        ru: 'Друг удален'
+        ru: 'Друг удален',
+        fr: 'Ami retiré'
     },
     added_star: {
         en: 'Added star status',
@@ -955,7 +988,7 @@ export const trans = {
         pt: 'Média',
         sv: 'Genomsnitt',
         ru: 'Среднее',
-        fr: 'Moyen'
+        fr: 'Moyenne'
     },
     scrobbles: {
         en: 'Scrobbles',
@@ -1234,7 +1267,8 @@ export const trans = {
             it: 'Quando il tuo sistema indica il tema chiaro',
             pt: 'Quando o seu sistema indica tema claro',
             sv: 'När ditt system rapporterar ett ljust tema',
-            ru: 'Когда в системе используется светлая тема'
+            ru: 'Когда в системе используется светлая тема',
+            fr: 'Quand votre système utilise un mode clair'
         }
     },
     theme_night: {
@@ -1255,7 +1289,8 @@ export const trans = {
             it: 'Quando il tuo sistema indica il tema scuro',
             pt: 'Quando o seu sistema indica tema escuro',
             sv: 'När ditt system rapporterar ett mörk tema',
-            ru: 'Когда в системе используется темная тема'
+            ru: 'Когда в системе используется темная тема',
+            fr: 'Quand votre système utilise un mode sombre'
         }
     },
     theme_schedule: {
@@ -1265,7 +1300,8 @@ export const trans = {
         it: 'Seleziona quali impostazioni del tema applicare in base al tuo tema di sistema.',
         pt: 'Escolha qual preferência de tema aplicar com base no tema do seu sistema.',
         sv: 'Välj föredraget tema att tillämpa utgående från ditt systemtema.',
-        ru: 'Выберите тему, которая будет применяться в зависимости от системной темы.'
+        ru: 'Выберите тему, которая будет применяться в зависимости от системной темы.',
+        fr: 'Choisissez quel thème sera appliqué selon le thème de votre système'
     },
     themes: {
         name: {
@@ -1276,7 +1312,7 @@ export const trans = {
             pt: 'Temas',
             sv: 'Teman',
             ru: 'Темы',
-            fr: 'Themes'
+            fr: 'Thèmes'
         },
         light: {
             en: 'Light',
@@ -1336,7 +1372,8 @@ export const trans = {
         it: 'Colori',
         pt: 'Cores',
         sv: 'Färger',
-        ru: 'Цвета'
+        ru: 'Цвета',
+        fr: 'Couleurs'
     },
     adaptive: {
         en: 'Adaptive',
@@ -1345,7 +1382,8 @@ export const trans = {
         it: 'Adattivo',
         pt: 'Adaptativo',
         sv: 'Adaptiv',
-        ru: 'Адаптивный'
+        ru: 'Адаптивный',
+        fr: 'Adaptatif'
     },
     adaptive_tip: {
         // the space on the end is intentional
@@ -1355,7 +1393,8 @@ export const trans = {
         it: 'Il tuo tema selezionato sarà {day} o {night}, in base al tuo tema di sistema. ',
         pt: 'Sua preferência de tema será {day} ou {night}, com base no seu sistema. ',
         sv: 'Ditt föredragna tema blir antigen {day} eller {night}, beroende på ditt system. ',
-        ru: 'Предпочтительная тема будет {day} или {night} в зависимости от настроек вашей системы. '
+        ru: 'Предпочтительная тема будет {day} или {night} в зависимости от настроек вашей системы. ',
+        fr: 'Vos préférences de thèmes seront {day} ou {night}, selon votre système. '
     },
     change_schedule: {
         en: 'Change schedule',
@@ -1364,7 +1403,8 @@ export const trans = {
         it: 'Cambia orari',
         pt: 'Alterar cronograma',
         sv: 'Ändra schema',
-        ru: 'Изменить расписание'
+        ru: 'Изменить расписание',
+        fr: 'Modifier les préférences'
     },
     change_my_colour_when: {
         name: {
@@ -1374,7 +1414,8 @@ export const trans = {
             it: 'Usa un colore di accento basato sul contesto quando',
             pt: 'Usar uma cor de destaque baseada no contexto quando',
             sv: 'Använd kontextbaserad accentfärg när',
-            ru: 'Использовать контекстный акцентный цвет, когда'
+            ru: 'Использовать контекстный акцентный цвет, когда',
+            fr: 'Utiliser une couleur d\'accentuation contextuelle lorsque'
         },
         body: {
             en: 'Temporarily override your selected accent to match album art',
@@ -1383,7 +1424,8 @@ export const trans = {
             it: 'Sovrascrivi temporaneamente il tuo colore di accento selezionato per abbinarsi con la copertina dell\'album',
             pt: 'Substituir temporariamente sua cor de destaque selecionada para combinar com a arte do álbum',
             sv: 'Ändra tillfälligt din valda accentfärg för att matcha albumkonsten',
-            ru: 'Временно заменять выбранный акцентный цвет на цвет обложки альбома'
+            ru: 'Временно заменять выбранный акцентный цвет на цвет обложки альбома',
+            fr: 'Remplacer temporairement votre couleur d\'accentuation sélectionnée pour correspondre à la pochette d\'album'
         }
     },
     hue_from_album: {
@@ -1394,7 +1436,8 @@ export const trans = {
         it: 'Navigo tra le pagine degli album',
         pt: 'Navegando pelas páginas de álbuns',
         sv: 'Du är på albumsidor',
-        ru: 'Просматриваются страницы альбомов'
+        ru: 'Просматриваются страницы альбомов',
+        fr: 'Parcourir les pages d\'album'
     },
     colourful_active: {
         // a sub-option for change_my_colour_when
@@ -1404,7 +1447,8 @@ export const trans = {
         it: 'Sto facendo lo scrobbling di un brano',
         pt: 'Scrobblando uma faixa ativamente',
         sv: 'Aktivt skrobblar en låt',
-        ru: 'Происходит активный скробблинг трека'
+        ru: 'Происходит активный скробблинг трека',
+        fr: 'Scrobble activement une piste'
     },
     colourful_all: {
         // a sub-option for change_my_colour_when
@@ -1414,7 +1458,8 @@ export const trans = {
         it: 'Sto visualizzando un brano',
         pt: 'Visualizando qualquer faixa',
         sv: 'Visar en låt',
-        ru: 'Просматривается любой трек'
+        ru: 'Просматривается любой трек',
+        fr: 'Visualise n\'importe quelle piste'
     },
     configure: {
         en: 'Configure',
@@ -1464,7 +1509,8 @@ export const trans = {
         it: 'Programmazione',
         pt: 'Programação',
         sv: 'Spelschema',
-        ru: 'Участники'
+        ru: 'Участники',
+        fr: 'Line-up'
     },
     attendance: {
         en: 'Attendance',
@@ -1473,7 +1519,8 @@ export const trans = {
         it: 'Partecipazione',
         pt: 'Comparecimento',
         sv: 'Närvarande',
-        ru: 'Посещаемость'
+        ru: 'Посещаемость',
+        fr: 'Présence'
     },
     top_badge: {
         en: 'Top Badge',
@@ -1482,7 +1529,8 @@ export const trans = {
         it: 'Distintivo superiore',
         pt: 'Emblema superior',
         sv: 'Toppemblem',
-        ru: 'Топ значок'
+        ru: 'Топ значок',
+        fr: 'Top Badge'
     },
     general: {
         en: 'General',
@@ -1531,7 +1579,8 @@ export const trans = {
         it: 'Riproduzione',
         pt: 'Reprodução',
         sv: 'Uppspelning',
-        ru: 'Воспроизведение'
+        ru: 'Воспроизведение',
+        fr: 'Playback'
     },
     profile: {
         en: 'Profile',
@@ -1551,7 +1600,8 @@ export const trans = {
         es: 'Ver perfil',
         pt: 'Ver perfil',
         sv: 'Visa profil',
-        ru: 'Посмотреть профиль'
+        ru: 'Посмотреть профиль',
+        fr: 'Voir le profil'
     },
     edit_profile: {
         en: 'Edit profile',
@@ -1561,7 +1611,7 @@ export const trans = {
         pt: 'Editar perfil',
         sv: 'Redigera profil',
         ru: 'Редактировать профиль',
-        fr: 'Modifier le profil'
+        fr: 'Modifier le profil',
     },
     current_season: {
         en: 'Current season',
@@ -1692,7 +1742,8 @@ export const trans = {
                 it: 'Un Natale senza senso',
                 pt: 'Um Natal Sem Sentido',
                 sv: 'A Nonsense Christmas',
-                ru: 'Бессмысленное Рождество'
+                ru: 'Бессмысленное Рождество',
+                fr: 'A Nonsense Christmas'
             },
             fruitcake: {
                 // reference to https://open.spotify.com/album/7EisdwWcodpmHxgpGVE5Pg
@@ -1701,7 +1752,8 @@ export const trans = {
                 it: 'torta di frutta',
                 sv: 'fruitcake',
                 pt: 'bolo de frutas',
-                ru: 'фруктовый кекс'
+                ru: 'фруктовый кекс',
+                fr: 'fruitcake'
             },
             mistletoe: {
                 en: 'Mistletoe',
@@ -1709,7 +1761,8 @@ export const trans = {
                 it: 'Vischio',
                 sv: 'Mistel',
                 pt: 'Visco',
-                ru: 'Омела'
+                ru: 'Омела',
+                fr: 'Mistletoe'
             },
             festival: {
                 en: 'Christmas Eve',
@@ -1717,13 +1770,15 @@ export const trans = {
                 it: 'Vigilia di Natale',
                 sv: 'Julafton',
                 pt: 'Véspera de Natal',
-                ru: 'Сочельник'
+                ru: 'Сочельник',
+                fr: 'Christmas Eve'
             }
         },
         exclusive: {
             en: 'Limited time',
             es: 'Tiempo limitado',
-            pt: 'Tempo limitado'
+            pt: 'Tempo limitado',
+            fr: 'Durée limitée'
         }
     },
     new_season: {
@@ -1827,7 +1882,8 @@ export const trans = {
         it: 'Gli eventi stagionali sono attivati in base al tuo fuso orario, che abbiamo calcolato come {offset}',
         pt: 'Eventos sazonais são realizados em seu fuso horário, que calculamos como {offset}',
         sv: 'Årstidsevenemang hålls i din tidszon, som vi räknade ut vara {offset}',
-        ru: 'Сезонные события проводятся по вашему часовому поясу, который мы определили как {offset}'
+        ru: 'Сезонные события проводятся по вашему часовому поясу, который мы определили как {offset}',
+        fr: 'Les événements saisonniers seront déclenchés dans votre fuseau horaire, que nous avons calculé comme {offset}'
     },
     calculated_offset: {
         // timezone offset
@@ -1921,7 +1977,7 @@ export const trans = {
         pt: 'Lançamentos',
         sv: 'Skivsläpp',
         ru: 'Релизы',
-        fr: 'Publication'
+        fr: 'Sorties'
     },
     no_releases_found: {
         en: 'No releases found here',
@@ -1929,7 +1985,7 @@ export const trans = {
         it: 'Nessuna pubblicazione trovata',
         ru: 'Здесь не найдено ни одного релиза',
         pt: 'Nenhum lançamento encontrado aqui',
-        fr: 'Pas de publication trouvée'
+        fr: 'Pas de sortie trouvée'
     },
     tracklist_source: {
         name: {
@@ -1968,14 +2024,16 @@ export const trans = {
         pt: 'Paradas',
         ja: 'チャート',
         sv: 'Topplistor',
-        ru: 'Чарты'
+        ru: 'Чарты',
+        fr: 'Charts'
     },
     view_the_charts: {
         en: 'View the charts',
         es: 'Ver las listas',
         it: 'Visualizza le classifiche',
         pt: 'Ver as paradas',
-        ru: 'Посмотреть чарты'
+        ru: 'Посмотреть чарты',
+        fr: 'Voir les charts'
     },
     welcome_back_user: {
         en: 'Welcome back {user}!',
@@ -2085,7 +2143,7 @@ export const trans = {
         pt: 'Importar configurações',
         sv: 'Importera inställningar',
         ru: 'Импортировать настройки',
-        fr : 'Paramètres d\'importation'
+        fr: 'Paramètres d\'importation'
     },
     import_notice: {
         en: 'This is a permanent action, beware of where you are copying from',
@@ -2094,7 +2152,8 @@ export const trans = {
         it: 'Questa è un\'azione permanente, fai attenzione da dove stai copiando',
         pt: 'Esta é uma ação permanente, cuidado com o lugar de onde você está copiando',
         sv: 'Det här är permanent, oberoende av vart du kopierar ifrån',
-        ru: 'Это действие необратимо, будьте внимательны к источнику копирования'
+        ru: 'Это действие необратимо, будьте внимательны к источнику копирования',
+        fr: 'Ceci est une action permanente'
     },
     export: {
         en: 'Export',
@@ -2114,7 +2173,8 @@ export const trans = {
         it: 'Esporta configurazione',
         pt: 'Exportar configurações',
         sv: 'Exportera inställningar',
-        ru: 'Экспортировать настройки'
+        ru: 'Экспортировать настройки',
+        fr: 'Exporter les paramètres'
     },
     reset: {
         en: 'Reset',
@@ -2154,7 +2214,8 @@ export const trans = {
         it: 'Opzione ripristinata alle impostazioni predefinite',
         pt: 'Restaurar itens para o padrão',
         sv: 'Återställ till standard',
-        ru: 'Сбросить элемент до значения по умолчанию'
+        ru: 'Сбросить элемент до значения по умолчанию',
+        fr: 'Réinitialiser les objets par défaut'
     },
     make_a_backup: {
         en: 'Make a backup',
@@ -2174,6 +2235,7 @@ export const trans = {
         pt: 'Notícias',
         sv: 'Nytt',
         ru: 'Новости',
+        fr: 'Actualités',
         type: {
             major: {
                 en: 'Major release',
@@ -2181,7 +2243,8 @@ export const trans = {
                 it: 'Aggiornamento importante', // should be 'maggiore' as literal translation of 'major', but it sounds awful so falling back to 'important' ~cuto
                 pt: 'Lançamento principal',
                 sv: 'Större utgåva',
-                ru: 'Крупный релиз'
+                ru: 'Крупный релиз',
+                fr: 'Sortie majeur'
             },
             minor: {
                 en: 'Minor release',
@@ -2189,7 +2252,8 @@ export const trans = {
                 it: 'Aggiornamento secondario',
                 sv: 'Mindre utgåva',
                 pt: 'Lançamento secundario',
-                ru: 'Мелкий релиз'
+                ru: 'Мелкий релиз',
+                fr: 'Sortie mineur'
             }
         }
     },
@@ -2200,7 +2264,8 @@ export const trans = {
         it: 'Novità da {user}',
         pt: 'Notícias de {user}',
         sv: 'Nytt från {user}',
-        ru: 'Новости от {user}'
+        ru: 'Новости от {user}',
+        fr: 'Actualités de {user}'
     },
     default: {
         en: 'Default',
@@ -2209,7 +2274,8 @@ export const trans = {
         it: 'Predefinito',
         pt: 'Padrão',
         sv: 'Standard',
-        ru: 'По умолчанию'
+        ru: 'По умолчанию',
+        fr: 'Par défaut'
     },
     avatar: {
         en: 'Avatar',
@@ -2218,7 +2284,8 @@ export const trans = {
         it: 'Foto profilo',
         pt: 'Foto de perfil',
         sv: 'Profilbild',
-        ru: 'Аватар'
+        ru: 'Аватар',
+        fr: 'Avatar'
     },
     customise: {
         en: 'Customise',
@@ -2227,7 +2294,8 @@ export const trans = {
         it: 'Personalizza',
         pt: 'Customizar',
         sv: 'Anpassa',
-        ru: 'Настроить'
+        ru: 'Настроить',
+        fr: 'Personnaliser'
     },
     convert: {
         en: 'Convert',
@@ -2236,7 +2304,8 @@ export const trans = {
         it: 'Converti',
         pt: 'Converter',
         sv: 'Konvertera',
-        ru: 'Конвертировать'
+        ru: 'Конвертировать',
+        fr: 'Convertir'
     },
     convert_from_hex: {
         en: 'Convert colour',
@@ -2245,7 +2314,8 @@ export const trans = {
         it: 'Converti colore',
         pt: 'Converter cor',
         sv: 'Konvertera färg',
-        ru: 'Конвертировать цвет'
+        ru: 'Конвертировать цвет',
+        fr: 'Convertir la couleur'
     },
     fonts: {
         en: 'Fonts',
@@ -2265,7 +2335,8 @@ export const trans = {
         pt: 'Cor de destaque',
         pl: 'Kolor akcentu (hue)',
         sv: 'Accentfärg',
-        ru: 'Основной цвет'
+        ru: 'Основной цвет',
+        fr: 'Couleur d\'accentuation'
     },
     sat: {
         en: 'Vibrancy',
@@ -2275,7 +2346,8 @@ export const trans = {
         pt: 'Vivacidade',
         pl: 'Nasycenie (saturation)',
         sv: 'Färgmättnad',
-        ru: 'Насыщенность'
+        ru: 'Насыщенность',
+        fr: 'Vibrance'
     },
     lit: {
         en: 'Lightness',
@@ -2285,7 +2357,8 @@ export const trans = {
         pt: 'Claridade',
         pl: 'Jasność (lightness)',
         sv: 'Ljushet',
-        ru: 'Яркость'
+        ru: 'Яркость',
+        fr: 'Luminosité'
     },
     solarium: {
         name: {
@@ -2295,7 +2368,8 @@ export const trans = {
             it: 'Attiva effetti di vetro del solario',
             pt: 'Ativar efeitos de vidro Solarium',
             sv: 'Aktivera solariumsglaseffekter',
-            ru: 'Включить эффект матового стекла Solarium'
+            ru: 'Включить эффект матового стекла Solarium',
+            fr: 'Activer les effets de verre Solarium'
         },
         body: {
             en: 'Apply a see-through glassy material to many surfaces, which may degrade performance on some devices',
@@ -2304,7 +2378,8 @@ export const trans = {
             it: 'Applica un materiale vetrato traslucido a molte superfici, che potrebbe degradare le prestazioni su alcuni dispositivi',
             pt: 'Aplicar um material translúcido e vidrado a várias superfícies, o que pode reduzir o desempenho em alguns dispositivos',
             sv: 'Läg till ett genomskinligt glasliknande material till många ytor, som kan degradera prestanda på vissa enheter',
-            ru: 'Применяет полупрозрачный стеклянный материал ко многим поверхностям, что может снизить производительность на некоторых устройствах'
+            ru: 'Применяет полупрозрачный стеклянный материал ко многим поверхностям, что может снизить производительность на некоторых устройствах',
+            fr: 'Appliquer l\' un matériau vitreux transparent sur de nombreuses surface peut dégrader les performances sur certains appareils'
         }
     },
     seasonal_warning: {
@@ -2314,7 +2389,8 @@ export const trans = {
         it: 'Questa stagione ha un colore di accento predefinito personalizzato!',
         pt: 'Esta estação tem uma cor de destaque personalizada!',
         sv: 'Denna årstid har en anpassad färg!',
-        ru: 'Этот сезон имеет собственный акцентный цвет по умолчанию!'
+        ru: 'Этот сезон имеет собственный акцентный цвет по умолчанию!',
+        fr: 'Cette saison a une couleur d\'accentuation personnalisée par défaut'
     },
     card_background_saturation: {
         name: {
@@ -2324,7 +2400,8 @@ export const trans = {
             it: 'Vivacità dello sfondo delle carte',
             pt: 'Vivacidade de fundo do cartão',
             sv: 'Bakgrundsfärg',
-            ru: 'Насыщенность фона карточки'
+            ru: 'Насыщенность фона карточки',
+            fr: 'Saturation de l\'arrière plan'
         },
         body: {
             en: 'Bring some colour into your world (or reduce it)',
@@ -2333,7 +2410,8 @@ export const trans = {
             it: 'Porta un po\' di colore nella tua vita (o riducilo)',
             pt: 'Traz algumas cores ao mundo (ou diminui elas)',
             sv: 'Skaffa lite färg i din värld (eller minska den)',
-            ru: 'Добавьте красок в свой мир (или уменьшите их)'
+            ru: 'Добавьте красок в свой мир (или уменьшите их)',
+            fr: 'Ajoutez de la couleur à votre monde ! (ou réduisez-là)'
         }
     },
     noise: {
@@ -2343,7 +2421,8 @@ export const trans = {
             it: 'Opacità della sovrapposizione di rumore',
             sv: 'Brusöverläggsopacitet',
             ru: 'Непрозрачность наложения шума',
-            pt: 'Opacidade da sobreposição de ruído'
+            pt: 'Opacidade da sobreposição de ruído',
+            fr: 'Niveau d\'opcaité du grain'
         },
         body: {
             en: 'Apply a coat of subtle noise to add variation to solid backgrounds',
@@ -2351,7 +2430,8 @@ export const trans = {
             it: 'Applica un mantello di rumore leggero per aggiungere varietà agli sfondi solidi',
             sv: 'Tillämpa ett brusöverlägg för lite variation på enfärgade bakgrunder',
             ru: 'Наложить тонкий слой шума, чтобы добавить разнообразия однотонным фонам',
-            pt: 'Aplica uma camada de ruído sutil para adicionar variação a fundos sólidos'
+            pt: 'Aplica uma camada de ruído sutil para adicionar variação a fundos sólidos',
+            fr: 'Ajoute une couche subtile de grain pour ajouter de la variation aux fond unis'
         }
     },
     save: {
@@ -2437,6 +2517,7 @@ export const trans = {
         pt: 'Pular',
         sv: 'Hoppa över',
         ru: 'Пропустить',
+        fr: 'Passer'
     },
     send: {
         en: 'Send',
@@ -2751,7 +2832,8 @@ export const trans = {
         it: 'Ascoltatori',
         pt: 'Ouvintes',
         sv: 'Lyssnare',
-        ru: 'Слушатели'
+        ru: 'Слушатели',
+        fr: 'Auditeurs'
     },
     listeners_you_know: {
         en: 'Listeners You Know',
@@ -2760,7 +2842,8 @@ export const trans = {
         it: 'Ascoltatori che conosci',
         pt: 'Ouvintes que você conhece',
         sv: 'Lyssnare du känner',
-        ru: 'Знакомые слушатели'
+        ru: 'Знакомые слушатели',
+        fr: 'Auditeurs que vous connaissez'
     },
     count_listeners: {
         en: '{c} listeners',
@@ -2769,7 +2852,8 @@ export const trans = {
         it: '{c} ascoltatori',
         pt: '{c} ouvintes',
         sv: '{c} lyssnare',
-        ru: '{c} слушателей'
+        ru: '{c} слушателей',
+        fr: '{c} auditeurs'
     },
     tag: {
         en: 'Tag',
@@ -2778,7 +2862,8 @@ export const trans = {
         it: 'Tag',
         sv: 'Tagg',
         ru: 'Тег',
-        pt: 'Tag'
+        pt: 'Tag',
+        fr: 'Tag'
     },
     tags: {
         en: 'Tags',
@@ -2788,7 +2873,8 @@ export const trans = {
         ja: 'タグ',
         sv: 'Taggar',
         ru: 'Теги',
-        pt: 'Tags'
+        pt: 'Tags',
+        fr: 'Tags'
     },
     reports: {
         // last.fm listening reports
@@ -2799,7 +2885,8 @@ export const trans = {
         ja: 'レポート',
         pt: 'Relatório',
         sv: 'Lyssningsrapport',
-        ru: 'Отчеты'
+        ru: 'Отчеты',
+        fr: 'Rapports'
     },
     artist_lower: {
         // used inside a sentence not on its own,
@@ -2810,7 +2897,8 @@ export const trans = {
         it: 'artista',
         pt: 'artista',
         sv: 'artistnamnet',
-        ru: 'исполнитель'
+        ru: 'исполнитель',
+        fr: 'artiste'
     },
     album_lower: {
         // used inside a sentence not on its own,
@@ -2821,7 +2909,8 @@ export const trans = {
         it: 'album',
         pt: 'álbum',
         sv: 'albumtiteln',
-        ru: 'альбом'
+        ru: 'альбом',
+        fr: 'album'
     },
     track_lower: {
         // used inside a sentence not on its own,
@@ -2832,7 +2921,8 @@ export const trans = {
         it: 'brano',
         pt: 'faixa',
         sv: 'låten',
-        ru: 'трек'
+        ru: 'трек',
+        fr: 'piste'
     },
     lotus_cta: {
         // {t} is replaced by one of the 3 above
@@ -2857,7 +2947,8 @@ export const trans = {
             it: 'L\'uso delle maiuscole per questo {t} è corretto?',
             pt: 'Esse(a) {t} está capitalizado(a) corretamente?',
             sv: 'Stämmer kapitaliseringen på {t}?',
-            ru: 'Правильно ли написан регистр этого {t}?'
+            ru: 'Правильно ли написан регистр этого {t}?',
+            fr: 'Cet(te) {t} est il/elle capitalisé(e) correctement ?'
         }
     },
     current: {
@@ -2867,7 +2958,8 @@ export const trans = {
         it: 'Attuale',
         sv: 'Nuvarande',
         ru: 'Текущий',
-        pt: 'Atual'
+        pt: 'Atual',
+        fr: 'Actuel'
     },
     current_tip: {
         en: 'This is the original capitalisation present on Last.fm',
@@ -2885,7 +2977,8 @@ export const trans = {
         it: 'Correzione',
         pt: 'Correção',
         sv: 'Korrigering',
-        ru: 'Исправление'
+        ru: 'Исправление',
+        fr: 'Correction'
     },
     correction_tip: {
         en: 'This is the correct capitalisation, as decided by the artist',
@@ -2894,7 +2987,8 @@ export const trans = {
         it: 'Questo è l\'uso delle maiuscole corretto, come deciso dall\'artista',
         sv: 'Det här är rätt kapitalisering, som bestämd av artisten',
         ru: 'Это правильный регистр, определенный исполнителем',
-        pt: 'Esta é a capitalização correta, conforme decidido pelo artista'
+        pt: 'Esta é a capitalização correta, conforme decidido pelo artista',
+        fr: 'Voici la capitalisation correct, comme décidée par l\'artiste'
     },
     sources: {
         en: 'Sources',
@@ -2903,7 +2997,8 @@ export const trans = {
         it: 'Sorgenti',
         sv: 'Källor',
         ru: 'Источники',
-        pt: 'Fontes'
+        pt: 'Fontes',
+        fr: 'Sources'
     },
     sources_tip: {
         en: 'Provide reputable sources where this capitalisation is present, excluding sites like Wikipedia, RYM, AOTY, and MusicBrainz',
@@ -2921,7 +3016,8 @@ export const trans = {
         it: 'Suggerisci',
         sv: 'Föreslå',
         ru: 'Предложить',
-        pt: 'Sugerir'
+        pt: 'Sugerir',
+        fr: 'Suggérer'
     },
     please_match_the_format: {
         en: 'Only capitalisation changes are allowed',
@@ -2930,7 +3026,8 @@ export const trans = {
         it: 'Sono consentiti solo i cambi relativi all\'uso delle maiuscole',
         sv: 'Endast ändringar på kapitalisering är tillåtet',
         ru: 'Допускаются только изменения регистра',
-        pt: 'Apenas mudanças de capitalização são permitidas'
+        pt: 'Apenas mudanças de capitalização são permitidas',
+        fr: 'Seulement les changement de capitalisation sont autorisés'
     },
     suggest_correction: {
         // suggest a correction for the above system
@@ -2940,7 +3037,8 @@ export const trans = {
         it: 'Suggerisci una correzione',
         pt: 'Sugira uma correção',
         sv: 'Föreslå en ändring',
-        ru: 'Предложить исправление'
+        ru: 'Предложить исправление',
+        fr: 'Suggérer une correction'
     },
     recent_tracks: {
         en: 'Recent Tracks',
@@ -2951,7 +3049,7 @@ export const trans = {
         ja: '最近のトラック',
         sv: 'Nyligen spelat',
         ru: 'Недавние треки',
-        fr: 'Pistes récentes'
+        fr: 'Pistes récentes',
     },
     top_artists: {
         en: 'Top Artists',
@@ -2983,7 +3081,8 @@ export const trans = {
         pt: 'Top Faixas',
         ja: '人気トラック',
         sv: 'Topplåtar',
-        ru: 'Лучшие треки'
+        ru: 'Лучшие треки',
+        fr: 'Top Pistes'
     },
     top_track: {
         en: 'Top Track',
@@ -2992,7 +3091,8 @@ export const trans = {
         it: 'Brano più ascoltato',
         pt: 'Top Faixa',
         sv: 'Topplåt',
-        ru: 'Лучший трек'
+        ru: 'Лучший трек',
+        fr: 'Top Piste'
     },
     you_share_count_with: {
         // as in your musical taste % between you and someone else
@@ -3004,6 +3104,7 @@ export const trans = {
         pt: 'Voce é {c} compatível',
         sv: 'Du är {c} kompatibel',
         ru: 'Ваша совместимость {c}',
+        fr: 'Vous êtes {c} compatible',
         two: {
             en: '{artist1}, {artist2}',
             de: '{artist1}, {artist2}',
@@ -3012,7 +3113,8 @@ export const trans = {
             pt: '{artist1}, {artist2}',
             sv: '{artist1}, {artist2}',
             ja: '{artist1}、{artist2}',
-            ru: '{artist1}, {artist2}'
+            ru: '{artist1}, {artist2}',
+            fr: '{artist1}, {artist2}'
         },
         three: {
             en: '{artist1}, {artist2}, {artist3}',
@@ -3022,7 +3124,8 @@ export const trans = {
             pt: '{artist1}, {artist2}, {artist3}',
             sv: '{artist1}, {artist2}, {artist3}',
             ja: '{artist1}、{artist2}、{artist3}',
-            ru: '{artist1}, {artist2}, {artist3}'
+            ru: '{artist1}, {artist2}, {artist3}',
+            fr: '{artist1}, {artist2}, {artist3}'
         }
     },
     taste_similarity: {
@@ -3032,7 +3135,8 @@ export const trans = {
         it: 'Similarità dei gusti',
         pt: 'Similaridade de gostos',
         sv: 'Smaklikhet',
-        ru: 'Схожесть вкусов'
+        ru: 'Схожесть вкусов',
+        fr: 'Goûts similaires'
     },
     message: {
         // as in a direct message
@@ -3042,7 +3146,8 @@ export const trans = {
         it: 'Invia messaggio',
         pt: 'Mensagem',
         sv: 'Meddela',
-        ru: 'Сообщение'
+        ru: 'Сообщение',
+        fr: 'Message'
     },
     join_discord: {
         en: 'Join Discord',
@@ -3123,7 +3228,8 @@ export const trans = {
         it: 'Ricevi un distintivo del profilo e un grande grazie da katelyn <3',
         pt: 'Receba um emblema no seu perfil e um obrigadão da katelyn por apoiar <3',
         sv: 'Få ett emblem på din profil och ett stort tack från katelyn <3',
-        ru: 'Получите значок профиля и большую благодарность от katelyn <3'
+        ru: 'Получите значок профиля и большую благодарность от katelyn <3',
+        fr: 'Recevez un badge de profil et un grand merci de la part de katelyn <3'
     },
     you_are_a_sponsor: {
         en: 'You are a sponsor, thank you! :3',
@@ -3132,7 +3238,8 @@ export const trans = {
         it: 'Sei uno sponsor, grazie! :3',
         pt: 'Você é um apoiador, muito obrigado! :3',
         sv: 'Du är en sponsor, tack så mycket! :3',
-        ru: 'Вы являетесь спонсором, спасибо! :3'
+        ru: 'Вы являетесь спонсором, спасибо! :3',
+        fr: 'Vous êtes un sponsor, merci ! :3'
     },
     sponsor_get_badge: {
         en: 'A monthly sponsorship grants you a custom badge of your choosing',
@@ -3141,7 +3248,8 @@ export const trans = {
         it: 'Una sponsorizzazione mensile ti permette di ottenere un distintivo personalizzato a tua scelta',
         pt: 'Um apoio mensal lhe dá um emblema personalizado de sua escolha',
         sv: 'Med ett månatligt sponsorskap får du ett emblem du själv kan anpassa',
-        ru: 'Ежемесячное спонсорство предоставляет вам на выбор персонализированный значок'
+        ru: 'Ежемесячное спонсорство предоставляет вам на выбор персонализированный значок',
+        fr: 'Un abonnement sponsor mensuel vous permet de recevoir un badge personnalisé de votre choix'
     },
     sponsor_no_badge: {
         en: 'A custom badge is only available with a monthly sponsorship.',
@@ -3150,7 +3258,8 @@ export const trans = {
         it: 'Un distintivo personalizzato è disponibile solo con una sponsorizzazione mensile.',
         pt: 'Um emblema personalizado só está disponível com um apoio mensal.',
         sv: 'Ett eget anpassat emblem finns bara tillgängligt med månatligt sponsorskap.',
-        ru: 'Персонализированный значок доступен только при ежемесячном спонсорстве.'
+        ru: 'Персонализированный значок доступен только при ежемесячном спонсорстве.',
+        fr: 'Un badge personnalisé est uniquement disponible avec un abonnement sponsor mensuel'
     },
     manage_sponsor: {
         en: 'Manage sponsorship',
@@ -3160,7 +3269,7 @@ export const trans = {
         pt: 'Gerenciar apoio',
         sv: 'Sponsorskapsinställningar',
         ru: 'Управление спонсорством',
-        fr: 'Gérer la sponsorisation'
+        fr: 'Gérer la souscription',
     },
     view: {
         en: 'View',
@@ -3325,7 +3434,8 @@ export const trans = {
         it: 'Collega a {link}',
         pt: 'Links para {link}',
         sv: 'Länkas till {link}',
-        ru: 'Ссылки на {link}'
+        ru: 'Ссылки на {link}',
+        fr: 'lié à {link}'
     },
     explore_in_library: {
         en: 'Explore in library',
@@ -3366,7 +3476,8 @@ export const trans = {
         it: 'Mix',
         sv: 'Mix',
         ru: 'Микс',
-        pt: 'Mix'
+        pt: 'Mix',
+        fr: 'Mix'
     },
     recommended: {
         // recommended music
@@ -3736,7 +3847,8 @@ export const trans = {
                 it: 'Commenti e risposte da te in tutto il sito',
                 pt: 'Seus comentários e respostas ao redor do site',
                 sv: 'Kommentarer och svar från dig över hela sidan',
-                ru: 'Ваши комментарии и ответы на сайте'
+                ru: 'Ваши комментарии и ответы на сайте',
+                fr: 'Commentaires et réponses venant de vous sur `l\'ensemble du site'
             },
             image: {
                 en: 'Uploading images and starring for your layout',
@@ -3745,7 +3857,8 @@ export const trans = {
                 it: 'Caricamento e selezione di immagini per il tuo layout', // 'star'/'to star' sounds incredibly bad to me in this context, falling back to 'selection' here ~cuto
                 pt: 'Imagens enviadas e favoritos do seu layout',
                 sv: 'Uppladdning av bilder och väljer favoritbilder',
-                ru: 'Загрузка изображений и добавление их в избранное для вашего макета'
+                ru: 'Загрузка изображений и добавление их в избранное для вашего макета',
+                fr: 'Télécharger des images et ajouter des étoiles pour votre mise en page' // Hard to translate "starring" in this context, i used the litteral translation but sounds bad to me
             },
             obsess: {
                 en: 'Tracks you have on loop',
@@ -3754,7 +3867,8 @@ export const trans = {
                 it: 'Brani che ascolti a ripetizione',
                 pt: 'Faixas que você tem em loop',
                 sv: 'Låtar du är besatt av',
-                ru: 'Треки, которые вы слушаете на повторе'
+                ru: 'Треки, которые вы слушаете на повторе',
+                fr: 'Pistes que vous écoutez en boucle'
             },
             love: {
                 en: 'Tracks you love',
@@ -3763,7 +3877,8 @@ export const trans = {
                 it: 'Brani che adori',
                 pt: 'Faixas que você ama',
                 sv: 'Låtar du älskar',
-                ru: 'Треки, которые вам нравятся'
+                ru: 'Треки, которые вам нравятся',
+                fr: 'Pistes que vous avez aimées'
             },
             bookmark: {
                 en: 'Music you want to check out',
@@ -3772,7 +3887,8 @@ export const trans = {
                 it: 'Musica che vuoi ascoltare',
                 pt: 'Música que você quer conferir',
                 sv: 'Musik du vill komma ihåg till senare',
-                ru: 'Музыка, которую вы хотите послушать'
+                ru: 'Музыка, которую вы хотите послушать',
+                fr: 'Musique que vous voulez écouter'
             },
             wiki: {
                 en: 'Editing of any wiki',
@@ -3781,7 +3897,8 @@ export const trans = {
                 it: 'Modifica di qualsiasi wiki',
                 pt: 'Editando de qualquer wiki',
                 sv: 'Wikiredigering',
-                ru: 'Редактирование любой вики'
+                ru: 'Редактирование любой вики',
+                fr: 'Modification de n\'importe quel wiki'
             },
             install: {
                 en: 'First installations and updating',
@@ -3790,7 +3907,8 @@ export const trans = {
                 it: 'Prime installazioni ed aggiornamenti',
                 pt: 'Primeiras instalações e atualizações',
                 sv: 'Första installationen och uppdateringar',
-                ru: 'Первые установки и обновления'
+                ru: 'Первые установки и обновления',
+                fr: 'Première installation et mise à jour'
             }
         }
     },
@@ -3801,7 +3919,8 @@ export const trans = {
         it: 'Tieni traccia delle tue attività più recenti localmente sul tuo profilo',
         pt: 'Acompanhe suas atividades mais recentes localmente em seu perfil',
         sv: 'Håll koll på dina senaste aktiviteter lokalt på din profil',
-        ru: 'Отслеживайте свою недавнюю активность локально в своем профиле'
+        ru: 'Отслеживайте свою недавнюю активность локально в своем профиле',
+        fr: 'Suivez votre activité la plus récente localement sur votre profil'
     },
     activity_tracking: {
         name: {
@@ -3811,7 +3930,8 @@ export const trans = {
             it: 'Registra le mie attività',
             pt: 'Acompanhar minhas atividades',
             sv: 'Spåra mina aktiviteter',
-            ru: 'Отслеживать мою активность'
+            ru: 'Отслеживать мою активность',
+            fr: 'Suivre mes activités'
         },
         body: {
             en: 'Activities will only be registered while enabled',
@@ -3820,7 +3940,8 @@ export const trans = {
             it: 'Le attività saranno registrate solo quando abilitato',
             pt: 'As atividades só serão registradas enquanto estiverem habilitadas',
             sv: 'Aktiviteter läggs bara till när inställningen är aktiverad',
-            ru: 'Активность будет регистрироваться только при включении'
+            ru: 'Активность будет регистрироваться только при включении',
+            fr: 'Les activités seront uniquement enregistrée lorsqu\'elles seront activées'
         }
     },
     clear_history: {
@@ -3830,7 +3951,8 @@ export const trans = {
         it: 'Cancella cronologia',
         pt: 'Limpar histórico',
         sv: 'Töm historia',
-        ru: 'Очистить историю'
+        ru: 'Очистить историю',
+        fr: 'Supprimer l\'historique'
     },
     cleared_activity_history: {
         en: 'Cleared your activity history',
@@ -3839,7 +3961,8 @@ export const trans = {
         it: 'Cronologia delle attività cancellata',
         pt: 'Histórico de atividades limpo',
         sv: 'Tömde din aktivitetshistoria',
-        ru: 'Ваша история активности очищена'
+        ru: 'Ваша история активности очищена',
+        fr: 'Historique d\'activité supprimé'
     },
     activity_settings: {
         en: 'Activity settings',
@@ -3858,7 +3981,8 @@ export const trans = {
         it: 'Installazione',
         pt: 'Instalação',
         sv: 'Installation',
-        ru: 'Установка'
+        ru: 'Установка',
+        fr: 'Installation'
     },
     grid: {
         // as in the view mode
@@ -3869,7 +3993,7 @@ export const trans = {
         pt: 'Grade',
         sv: 'Bildruta',
         ru: 'Сетка',
-        fr: 'grille'
+        fr: 'Grille'
     },
     list: {
         // as in the view mode
@@ -3952,7 +4076,8 @@ export const trans = {
         it: 'L\'anno scorso',
         pt: 'Ano passado',
         sv: 'Förra året',
-        ru: 'Прошлый год'
+        ru: 'Прошлый год',
+        fr: 'L\'année dernière'
     },
     love: {
         // as in loving tracks as a concept
@@ -3971,7 +4096,7 @@ export const trans = {
         it: 'Imposta come preferito',
         ru: 'Отметить трек как любимый',
         pt: 'Marcar como favorito',
-        fr: 'Aimer la piste'
+        fr: 'Liké la piste' // "liké" is an commonly used anglicism to mean "loved/liked" (also used by offical platform like Spotify)
     },
     loved: {
         // as in loved tracks, this can be seen
@@ -3983,7 +4108,7 @@ export const trans = {
         pt: 'Favoritadas',
         sv: 'Älskade låtar',
         ru: 'Понравившиеся',
-        fr: 'Likés'
+        fr: 'Likés' // "liké" is an commonly used anglicism to mean "loved/liked" (also used by offical platform like Spotify)
     },
     velocity: {
         // as in the last.fm labs 'Velocity' tool
@@ -3994,7 +4119,7 @@ export const trans = {
         pt: 'Rapidez', // velocity is often mistakenly translated to 'velocidade' in portuguese
         sv: 'Velocitet',
         ru: 'Скорость',
-        fr: 'Rapidité'
+        fr: 'Velocity'
     },
     logout: {
         en: 'Logout',
@@ -4025,7 +4150,8 @@ export const trans = {
         it: 'Il recupero dei propri ascolti come elenco ufficiale dei brani non è disponibile',
         pt: 'Reproduções próprias recuperadas, pois a lista de faixas oficial não está disponível',
         sv: 'Hämtade dina spelningar för en officiell spellista finns inte tillgänglig',
-        ru: 'Получены ваши прослушивания, так как официальный список треков недоступен'
+        ru: 'Получены ваши прослушивания, так как официальный список треков недоступен',
+        fr: 'Récupération des lectures en tant que liste de piste officielle indisponible'
     },
     from_the_album: {
         en: 'From {album}',
@@ -4055,7 +4181,8 @@ export const trans = {
         it: 'Raccogliendo le tue riproduzioni di album',
         pt: 'Coletando suas reproduções de álbuns',
         sv: 'Samlar ihop dina albumspelningar',
-        ru: 'Сбор прослушиваний ваших альбомов'
+        ru: 'Сбор прослушиваний ваших альбомов',
+        fr: 'Récupération de vos lectures d\'albums'
     },
     fail_album_plays: {
         en: 'No plays could be found',
@@ -4064,7 +4191,8 @@ export const trans = {
         it: 'Non sono state trovate riproduzioni',
         pt: 'Nenhuma reprodução pôde ser encontrada',
         sv: 'Kunde inte hitta på albumspelningar',
-        ru: 'Прослушивания не найдены'
+        ru: 'Прослушивания не найдены',
+        fr: 'Aucune lectures ne peuvent être trouvées'
     },
     open_album_as_track: {
         en: 'Open album title as track',
@@ -4073,7 +4201,8 @@ export const trans = {
         it: 'Apri il titolo dell\'album come brano',
         pt: 'Abrir título do álbum como faixa',
         sv: 'Öppna albumtitel som egen låt',
-        ru: 'Открыть название альбома как трек'
+        ru: 'Открыть название альбома как трек',
+        fr: 'Ouvrir le titre de l\'album en tant que piste'
     },
     ignored: {
         en: 'Ignored',
@@ -4082,7 +4211,8 @@ export const trans = {
         it: 'Ignorato',
         pt: 'Ignorados',
         sv: 'Ignorerad',
-        ru: 'Игнорируемые'
+        ru: 'Игнорируемые',
+        fr: 'Ignoré'
     },
     count_total: {
         en: '{c} total',
@@ -4277,7 +4407,8 @@ export const trans = {
         it: 'Questo evento è stato annullato (╥﹏╥)',
         pt: 'Este evento foi cancelado (╥﹏╥)',
         sv: 'Detta evenemang har avbrutits (╥﹏╥)',
-        ru: 'Это событие было отменено (╥﹏╥)'
+        ru: 'Это событие было отменено (╥﹏╥)',
+        fr: 'Cet événement a été annulé (╥﹏╥)'
     },
     format_guest_features: {
         name: {
@@ -4287,7 +4418,8 @@ export const trans = {
             it: 'Tag intelligenti per artisti e brani',
             pt: 'Tags inteligentes de artistas e músicas',
             sv: 'Smartformat för gästartister och låttaggar',
-            ru: 'Умное форматирование приглашенных артистов и тегов песен'
+            ru: 'Умное форматирование приглашенных артистов и тегов песен',
+            fr: 'Crédits d\'artiste et tag des pistes intélligent'
         },
         body: {
             en: 'Analyses album and track titles into their guests, versions, remixes, etc.',
@@ -4296,7 +4428,8 @@ export const trans = {
             it: 'Analizza i titoli di album e brani ed estrae artisti partecipanti, versioni, remix, ecc.',
             pt: 'Analisa títulos de álbuns e faixas e os separa em seus convidados, versões, remixes etc.',
             sv: 'Analyserar album och låttitlar till gästartister, olika versioner, remixar osv.',
-            ru: 'Анализирует названия альбомов и треков на предмет приглашенных артистов, версий, ремиксов и т.д.'
+            ru: 'Анализирует названия альбомов и треков на предмет приглашенных артистов, версий, ремиксов и т.д.',
+            fr: 'Analyse des titres, d\'albums et de pistes en fonction des invités, versions, remix, etc.'
         }
     },
     show_guest_features: {
@@ -4307,7 +4440,8 @@ export const trans = {
             it: 'Duplica gli artisti partecipanti nel titolo',
             pt: 'Artistas creditados duplicados no título',
             sv: 'Duplicera artistnamn i låttitel',
-            ru: 'Дублировать приглашенных артистов в названии'
+            ru: 'Дублировать приглашенных артистов в названии',
+            fr: 'Dupliquer les artistes crédités dans le titre'
         },
         body: {
             en: 'Otherwise guests are neatly placed next to the primary artist',
@@ -4316,7 +4450,8 @@ export const trans = {
             it: 'Altrimenti gli artisti partecipanti sono disposti in modo pulito vicino all\'artista principale',
             pt: 'Caso contrário os convidados são organizados de forma elegante ao lado do artista principal',
             sv: 'Annars placeras gästartister fint bredvid huvudartisten',
-            ru: 'В противном случае приглашенные артисты аккуратно размещаются рядом с основным исполнителем'
+            ru: 'В противном случае приглашенные артисты аккуратно размещаются рядом с основным исполнителем',
+            fr: 'Sinon, les invités sont placés à côté de l\'artiste principal'
         }
     },
     track_layout: {
@@ -4326,7 +4461,8 @@ export const trans = {
             it: 'Layout dei brani',
             sv: 'Låtlayout',
             ru: 'Расположение трека',
-            pt: 'Layout da faixa'
+            pt: 'Layout da faixa',
+            fr: 'Mise en page de piste'
         },
         body: {
             en: 'Choose which axis to display track information on',
@@ -4334,7 +4470,8 @@ export const trans = {
             it: 'Seleziona su quale asse mostrare le informazioni dei brani',
             sv: 'Välj vilken axis att visa låtinformation på',
             ru: 'Выберите ось, на которой отображать информацию о треке',
-            pt: 'Escolha em qual eixo exibir as informações da faixa'
+            pt: 'Escolha em qual eixo exibir as informações da faixa',
+            fr: 'Sélectionnez l\'axe pour afficher les informations de la piste'
         },
         column: {
             en: 'Place title and artist vertically',
@@ -4342,7 +4479,8 @@ export const trans = {
             it: 'Disponi titolo e artista verticalmente',
             sv: 'Placera titel och artist lodrätt',
             ru: 'Разместить название и исполнителя вертикально',
-            pt: 'Colocar título e artista verticalmente'
+            pt: 'Colocar título e artista verticalmente',
+            fr: 'Placer le titre et l\'artiste verticalement'
         },
         row: {
             en: 'Place title and artist horizontally',
@@ -4350,7 +4488,8 @@ export const trans = {
             it: 'Disponi titolo e artista orizzontalmente',
             sv: 'Placera titel och artist vågrätt',
             ru: 'Разместить название и исполнителя горизонтально',
-            pt: 'Colocar título e artista horizontalmente'
+            pt: 'Colocar título e artista horizontalmente',
+            fr: 'Placer le titre et l\'artiste horizontalement'
         }
     },
     track_album_name_location: {
@@ -4523,7 +4662,8 @@ export const trans = {
         pt: 'Estilo da tabela',
         ja: 'チャートスタイル',
         sv: 'Liststil',
-        ru: 'Стиль графика'
+        ru: 'Стиль графика',
+        fr: 'Style d\'affichage'
     },
     chart_size: {
         en: 'Chart size',
@@ -4532,7 +4672,8 @@ export const trans = {
         it: 'Dimensione della vista',
         pt: 'Tamanho da tabela',
         sv: 'Liststorlek',
-        ru: 'Размер графика'
+        ru: 'Размер графика',
+        fr: 'Taille de l\'affichage'
     },
     country: {
         en: 'Country',
@@ -4692,7 +4833,7 @@ export const trans = {
         pt: 'Eles ainda podem ver seu perfil',
         sv: 'Dem kan fortfarande se din profil',
         ru: 'Они по-прежнему могут просматривать ваш профиль',
-        fr: 'Ils peuvent toujours voir votre profil'
+        fr: 'Cette personne peut toujours voir votre profil'
     },
     shared_with_others: {
         en: 'Shared with others',
@@ -4902,7 +5043,8 @@ export const trans = {
             it: 'Aggiunge automaticamente +noredirect ai link degli artisti per evitare di essere inviato a pagine come Travi$ Scott',
             pt: 'Adiciona automaticamente +noredirect em links de artistas para evitar ser redirecionado para páginas como Travi$ Scott',
             sv: 'Lägger automatiskt +noredirect på artistlänkar för att undvika att bli skickad till sidor som t.ex. Travi$ Scott',
-            ru: 'Автоматически добавляет +noredirect к ссылкам артистов, чтобы избежать перенаправления на страницы типа Travi$ Scott'
+            ru: 'Автоматически добавляет +noredirect к ссылкам артистов, чтобы избежать перенаправления на страницы типа Travi$ Scott',
+            fr: 'Ajoute automatiquement +noredirects aux liens d\'artistes pour éviter d\'être redirigé vers des pages comme Travi$ Scott'
         }
     },
     view_all: {
@@ -5235,7 +5377,8 @@ export const trans = {
             it: 'Definisci una selezione di font personalizzata adatta a te',
             pt: 'Selecione uma fonte customizada que te agrada',
             sv: 'Välj ett typsnitt som bäst passar dig',
-            ru: 'Выберите пользовательский набор шрифтов, который вам подходит'
+            ru: 'Выберите пользовательский набор шрифтов, который вам подходит',
+            fr: 'Choisissez une sélection de polices personnalisées'
         }
     },
     font_style: {
@@ -5252,7 +5395,8 @@ export const trans = {
             it: 'Solido',
             sv: 'Fast',
             ru: 'Сплошной',
-            pt: 'Sólido'
+            pt: 'Sólido',
+            fr: 'Solide'
         },
         pop: {
             en: 'Pop',
@@ -5260,10 +5404,12 @@ export const trans = {
             it: 'Pop',
             sv: 'Poppande',
             ru: 'Яркий',
-            pt: 'Pop'
+            pt: 'Pop',
+            fr: 'Pop'
         },
         out: {
-            en: 'Outline'
+            en: 'Outline',
+            fr: 'Contour'
         },
         glow: {
             en: 'Glow',
@@ -5293,7 +5439,8 @@ export const trans = {
             it: 'Utilizzato per paragrafi regolari di testo',
             pt: 'Usado para parágrafos regulares de texto',
             sv: 'Används för vanliga textstycke',
-            ru: 'Используется для обычных текстовых абзацев'
+            ru: 'Используется для обычных текстовых абзацев',
+            fr: 'Utilisé pour les paragraphes de texte standard'
         }
     },
     font_weight_medium: {
@@ -5305,7 +5452,7 @@ export const trans = {
             pt: 'Espessura média de fonte',
             sv: 'Mindre typsnittsvikt',
             ru: 'Средняя толщина шрифта',
-            fr: 'Taille de la police de taille moyenne'
+            fr: 'Épaisseur moyenne de la police'
         },
         body: {
             en: 'Used for button text and small headers',
@@ -5314,7 +5461,8 @@ export const trans = {
             it: 'Utilizzato per il testo dei pulsanti e per piccole intestazioni',
             pt: 'Usada para texto de botões e pequenos cabeçalhos',
             sv: 'Används för knappar och småa rubriker',
-            ru: 'Используется для текста кнопок и небольших заголовков'
+            ru: 'Используется для текста кнопок и небольших заголовков',
+            fr: 'Utilisé pour le texte des boutons et des petits titres'
         }
     },
     font_weight_bold: {
@@ -5326,7 +5474,7 @@ export const trans = {
             pt: 'Espessura da fonte em negrito',
             sv: 'Fet typsnittsvikt',
             ru: 'Жирная толщина шрифта',
-            fr: 'Taille de la police en gras'
+            fr: 'Épaisseur de la police en gras'
         },
         body: {
             en: 'Used for large headers',
@@ -5335,7 +5483,8 @@ export const trans = {
             it: 'Utilizzato per grandi intestazioni',
             pt: 'Usado para cabeçalhos grandes',
             sv: 'Används för stora rubriker',
-            ru: 'Используется для больших заголовков'
+            ru: 'Используется для больших заголовков',
+            fr: 'Utilisé pour les grands titres'
         }
     },
     font_emoji: {
@@ -5356,7 +5505,8 @@ export const trans = {
             it: 'Richiesto per visualizzare correttamente le emoji prima di Windows 11',
             pt: 'Necessário para renderizar emojis corretamente antes do Windows 11',
             sv: 'Krävs för att visa emojis korrekt innan Windows 11',
-            ru: 'Требуется для правильного отображения эмодзи до Windows 11'
+            ru: 'Требуется для правильного отображения эмодзи до Windows 11',
+            fr: 'Nécessite un affichage correct des emojis avant Windows 11'
         }
     },
     font_example: {
@@ -5395,7 +5545,8 @@ export const trans = {
         it: 'Cambia ora',
         pt: 'Mudar agora',
         sv: 'Ändra nu',
-        ru: 'Изменить сейчас'
+        ru: 'Изменить сейчас',
+        fr: 'Modifier maintenant'
     },
     profiles: {
         en: 'Profiles',
@@ -5404,7 +5555,8 @@ export const trans = {
         it: 'Profili',
         pt: 'Perfis',
         sv: 'Profiler',
-        ru: 'Профили'
+        ru: 'Профили',
+        fr: 'Profils'
     },
     redirections: {
         en: 'Redirections',
@@ -5413,7 +5565,8 @@ export const trans = {
         it: 'Reindirizzamenti',
         pt: 'Redirecionamentos',
         sv: 'Omdirigeringar',
-        ru: 'Перенаправления'
+        ru: 'Перенаправления',
+        fr: 'Redirections'
     },
     legacy_redirects: {
         name: {
@@ -5423,7 +5576,8 @@ export const trans = {
             it: 'Reindirizzamento legacy degli scrobbling',
             pt: 'Redirecionamento de scrobble legado',
             sv: 'Legacy skrobbelomdirigeringar',
-            ru: 'Устаревшее перенаправление скробблов'
+            ru: 'Устаревшее перенаправление скробблов',
+            fr: 'Ancienne redirection des scrobble'
         },
         body: {
             en: 'By default, scrobbles will be corrected to faulty replacements that are a decade out of date. Disabling does not fully fix the system but keeps artist names in your library intact.',
@@ -5432,7 +5586,8 @@ export const trans = {
             it: 'Per impostazione predefinita, gli scrobbling saranno corretti in base a sostituzioni erronee obsolete da un decennio. Disattivare questa opzione non risolve completamente i problemi ma mantiene intatti i nomi degli artisti nella tua libreria.',
             pt: 'Por padrão, a Last.fm irá "corrigir automaticamente" alguns dos seus scrobbles para redirecionamentos (na maioria) defeituosos. Desativar essa opção não corrige completamente o sistema, mas mantém os nomes dos artistas na sua biblioteca intactos.',
             sv: 'Vanligtvis omdirigeras skrobblar till felersättningar som är över tio år gamla. Att avaktivera det fixar inte problemet totalt men artistnamn i ditt egna bibliotek visar rätt profil.',
-            ru: 'По умолчанию скробблы будут исправлены на неисправные замены, которым уже десять лет. Отключение не полностью исправляет систему, но сохраняет имена артистов в вашей библиотеке нетронутыми.'
+            ru: 'По умолчанию скробблы будут исправлены на неисправные замены, которым уже десять лет. Отключение не полностью исправляет систему, но сохраняет имена артистов в вашей библиотеке нетронутыми.',
+            fr: 'Par défaut, les scrobbles sont corrigés avec des valeurs erronées datant d\'une dizaine d\'années. La désactivation ne résout pas entièrement le problème, mais préserve les noms des artistes dans votre bibliothèque.'
         }
     },
     redirect_messages: {
@@ -6028,7 +6183,8 @@ export const trans = {
             it: 'Sei fluente in un linguaggio supportato?',
             pt: 'Você é fluente em algum dos idiomas suportados?',
             sv: 'Talar du ett språk som stöds flytande?',
-            ru: 'Свободно ли вы говорите на одном из поддерживаемых языков?'
+            ru: 'Свободно ли вы говорите на одном из поддерживаемых языков?',
+            fr: 'Parlez vous couramment une langue prise en charge ?'
         },
         body: {
             en: 'Translations are powered by community contributions from wonderful people like you',
@@ -6174,7 +6330,8 @@ export const trans = {
             it: 'Forza il re-download degli stili',
             pt: 'Forçar o re-download dos estilos',
             sv: 'Tvinga omladdning av stiler',
-            ru: 'Принудительно перезагрузить стили'
+            ru: 'Принудительно перезагрузить стили',
+            fr: 'Forcer le re-téléchargement des styles'
         },
         body: {
             en: 'Deletes your current cache of the bleh stylesheet and retrieves the latest',
@@ -6183,7 +6340,8 @@ export const trans = {
             it: 'Elimina la versione dello stylesheet di bleh nella tua cache e scarica la più recente',
             pt: 'Exclui o cache atual da folha de estilo do bleh e recupera a versão mais recente',
             sv: 'Tar bort din nuvarande cache av bleh-stil och hämtar hem den senaste',
-            ru: 'Удаляет ваш текущий кэш таблицы стилей bleh и загружает последнюю версию'
+            ru: 'Удаляет ваш текущий кэш таблицы стилей bleh и загружает последнюю версию',
+            fr: 'Supprime le cache actuel de la feuille de style de bleh et récupère la dernière version'
         }
     },
     intended_for_development: {
@@ -6238,7 +6396,7 @@ export const trans = {
         pt: 'Desenvolvimento',
         sv: 'Utveckling',
         ru: 'Разработка',
-        fr: 'Developpement'
+        fr: 'Développement'
     },
     this_section_requires_password: {
         en: 'This section requires a password to view',
@@ -6247,7 +6405,8 @@ export const trans = {
         it: 'Questa sezione richiede una password per accedere',
         pt: 'Esta seção requer uma senha para ser visualizada',
         sv: 'Denna avdelning behöver ett lösenord för att se',
-        ru: 'Для просмотра этого раздела требуется пароль'
+        ru: 'Для просмотра этого раздела требуется пароль',
+        fr: 'Cette section nécessite un mot de passe pour être vue  '
     },
     enter_password: {
         en: 'Enter password',
@@ -6540,7 +6699,8 @@ export const trans = {
         it: 'Carica',
         pt: 'Enviar',
         sv: 'Ladda upp',
-        ru: 'Загрузить'
+        ru: 'Загрузить',
+        fr: 'Télécharger'
     },
     upload_image: {
         en: 'Upload image',
@@ -6549,7 +6709,8 @@ export const trans = {
         it: 'Carica immagine',
         sv: 'Ladda upp bild',
         ru: 'Загрузить изображение',
-        pt: 'Enviar imagem'
+        pt: 'Enviar imagem',
+        fr: 'Télécharger une image'
     },
     image_details: {
         en: 'Image details',
@@ -6558,7 +6719,8 @@ export const trans = {
         it: 'Dettagli immagine',
         sv: 'Bildinformation',
         ru: 'Информация об изображении',
-        pt: 'Detalhes da imagem'
+        pt: 'Detalhes da imagem',
+        fr: 'Details de l\'image'
     },
     title: {
         en: 'Title',
@@ -6567,7 +6729,8 @@ export const trans = {
         it: 'Titolo',
         sv: 'Titel',
         ru: 'Название',
-        pt: 'Título'
+        pt: 'Título',
+        fr: 'Titre'
     },
     no_title: {
         en: 'No title',
@@ -6575,7 +6738,8 @@ export const trans = {
         it: 'Senza titolo',
         sv: 'Ingen titel',
         ru: 'Без названия',
-        pt: 'Sem título'
+        pt: 'Sem título',
+        fr: 'Pas de titre'
     },
     description: {
         en: 'Description',
@@ -6584,7 +6748,8 @@ export const trans = {
         it: 'Descrizione',
         sv: 'Beskrivning',
         ru: 'Описание',
-        pt: 'Descrição'
+        pt: 'Descrição',
+        fr: 'Description'
     },
     no_description: {
         en: 'No description',
@@ -6592,7 +6757,8 @@ export const trans = {
         it: 'Nessuna descrizione',
         sv: 'Ingen beskrivning',
         ru: 'Без описания',
-        pt: 'Sem descrição'
+        pt: 'Sem descrição',
+        fr: 'Pas de description'
     },
     change_avatar: {
         en: 'Change avatar',
@@ -6601,7 +6767,8 @@ export const trans = {
         it: 'Cambia foto profilo',
         pt: 'Mudar foto de perfil',
         sv: 'Ändra profilbild',
-        ru: 'Сменить аватар'
+        ru: 'Сменить аватар',
+        fr: 'Modifier l\'avatar'
     },
     crop_avatar: {
         en: 'Crop avatar',
@@ -6610,7 +6777,8 @@ export const trans = {
         it: 'Ritaglia foto profilo',
         pt: 'Recortar avatar',
         sv: 'Beskär profilbild',
-        ru: 'Обрезать аватар'
+        ru: 'Обрезать аватар',
+        fr: 'Recadrer l\'avatar'
     },
     crop_notice: {
         en: 'Use your scroll wheel to zoom in and out, click and drag to move the image.',
@@ -6628,7 +6796,8 @@ export const trans = {
         it: 'Modifica nota del profilo',
         pt: 'Editar recado de perfil',
         sv: 'Ändra profilanteckning',
-        ru: 'Редактировать заметку профиля'
+        ru: 'Редактировать заметку профиля',
+        fr: 'Modifier la note de profil'
     },
     update_to_version: {
         en: 'Update to {v}',
@@ -6637,7 +6806,8 @@ export const trans = {
         it: 'Aggiorna a {v}',
         pt: 'Atualizar para {v}',
         sv: 'Uppdatera till {v}',
-        ru: 'Обновить до {v}'
+        ru: 'Обновить до {v}',
+        fr: 'Mettre à jour vers {v}'
     },
     all: {
         // all photos
@@ -6647,7 +6817,8 @@ export const trans = {
         it: 'Tutte',
         pt: 'Todos',
         sv: 'Visa alla',
-        ru: 'Все'
+        ru: 'Все',
+        fr: 'Toutes'
     },
     saved: {
         // saved/bookmarked photos
@@ -6657,7 +6828,8 @@ export const trans = {
         it: 'Salvate',
         pt: 'Salvo',
         sv: 'Sparade',
-        ru: 'Сохраненные'
+        ru: 'Сохраненные',
+        fr: 'Sauvegardé'
     },
     remove_save: {
         en: 'Remove save',
@@ -6665,7 +6837,8 @@ export const trans = {
         it: 'Rimuovi salvataggio',
         sv: 'Ta bort bokmärkning',
         ru: 'Удалить из сохраненного',
-        pt: 'Remover salvamento'
+        pt: 'Remover salvamento',
+        fr: 'Retirer la sauvegarde'
     },
     no_images_saved: {
         en: 'No photos saved',
@@ -6674,7 +6847,8 @@ export const trans = {
         it: 'Nessuna immagine salvata',
         pt: 'Nenhuma foto salva',
         sv: 'Inga foton sparade',
-        ru: 'Нет сохраненных фотографий'
+        ru: 'Нет сохраненных фотографий',
+        fr: 'Aucune photos sauvegardées'
     },
     going: {
         // going as in attending an event
@@ -7378,7 +7552,8 @@ export const trans = {
         it: 'Salvato nei segnalibri',
         pt: 'Salvo nos marcadores',
         sv: 'Sparad till dina bokmärken',
-        ru: 'Сохранено в закладки'
+        ru: 'Сохранено в закладки',
+        fr: 'Sauvegardé dans les signets'
     },
     bookmark_save_msg: {
         en: 'Find your bookmarks in your Home or {link}',
@@ -7387,7 +7562,8 @@ export const trans = {
         it: 'Trova i tuoi segnalibri nella tua Home o {link}',
         pt: 'Encontre seus marcadores na sua página inicial ou em {link}',
         sv: 'Hitta dina bokmärken på startsidan eller {link}',
-        ru: 'Найдите ваши закладки на Домашней странице или {link}'
+        ru: 'Найдите ваши закладки на Домашней странице или {link}',
+        fr: 'Retrouvez vos signets dans votre page d\'accueil ou {link}'
     },
     go_there_now_lower: {
         // in sentence above
@@ -7397,7 +7573,8 @@ export const trans = {
         it: 'vai lì ora',
         pt: 'vai lá agora',
         sv: 'gå dit nu',
-        ru: 'перейти сейчас'
+        ru: 'перейти сейчас',
+        fr: 'allez-y maintenant'
     },
     always_remind_me: {
         en: 'Always remind me',
@@ -7406,7 +7583,8 @@ export const trans = {
         it: 'Ricordamelo sempre',
         sv: 'Påminn mig alltid',
         ru: 'Напоминать всегда',
-        pt: 'Sempre me lembre'
+        pt: 'Sempre me lembre',
+        fr: 'Toujours me le rappeler'
     },
     never: {
         en: 'Never',
@@ -7415,7 +7593,8 @@ export const trans = {
         it: 'Mai',
         sv: 'Aldrig',
         ru: 'Никогда',
-        pt: 'Nunca'
+        pt: 'Nunca',
+        fr: 'Jamais'
     },
     edit_scrobble: {
         en: 'Edit scrobble',
@@ -7424,7 +7603,8 @@ export const trans = {
         it: 'Modifica scrobbling',
         pt: 'Editar scrobble',
         sv: 'Redigera skrobbel',
-        ru: 'Редактировать скроббл'
+        ru: 'Редактировать скроббл',
+        fr: 'Modifier le scrobble'
     },
     edit_scrobbles_in_bulk: {
         en: 'Edit scrobbles in bulk',
@@ -7433,7 +7613,8 @@ export const trans = {
         it: 'Modifica scrobbling in massa',
         pt: 'Editar scrobbles em massa',
         sv: 'Massredigera skrobblingar',
-        ru: 'Массовое редактирование скробблов'
+        ru: 'Массовое редактирование скробблов',
+        fr: 'Modifier les scrobbles en masse'
     },
     timeline: {
         en: 'Timeline',
@@ -7442,7 +7623,8 @@ export const trans = {
         it: 'Cronologia',
         sv: 'Tidslinje',
         ru: 'Хронология',
-        pt: 'Linha do tempo'
+        pt: 'Linha do tempo',
+        fr: 'Chronologie'
     },
     view_latest: {
         en: 'View latest',
@@ -7451,7 +7633,8 @@ export const trans = {
         it: 'Mostra i più recenti',
         sv: 'Visa senaste',
         ru: 'Посмотреть последние',
-        pt: 'Ver mais recentes'
+        pt: 'Ver mais recentes',
+        fr: 'Voir le dernier'
     },
     custom: {
         en: 'Custom',
@@ -7460,7 +7643,8 @@ export const trans = {
         it: 'Personalizzato',
         sv: 'Anpassad',
         ru: 'Пользовательский',
-        pt: 'Personalizado'
+        pt: 'Personalizado',
+        fr: 'Personnalisé'
     },
     star: {
         en: 'Star',
@@ -7487,7 +7671,8 @@ export const trans = {
         it: 'Segnala',
         pt: 'Reportar',
         sv: 'Anmäl',
-        ru: 'Пожаловаться'
+        ru: 'Пожаловаться',
+        fr: 'Signaler'
     },
     auto: {
         // automatic theme
@@ -7497,7 +7682,8 @@ export const trans = {
         it: 'Automatico',
         sv: 'Automatiskt',
         ru: 'Авто',
-        pt: 'Automático'
+        pt: 'Automático',
+        fr: 'Auto'
     },
     glass: {
         en: 'Glass',
@@ -7506,7 +7692,8 @@ export const trans = {
         it: 'Vetro',
         sv: 'Glas',
         ru: 'Стекло',
-        pt: 'Vidro'
+        pt: 'Vidro',
+        fr: 'Verre'
     },
     high_contrast: {
         en: 'Prefer high contrast',
@@ -7515,7 +7702,8 @@ export const trans = {
         it: 'Preferisci contrasto elevato',
         sv: 'Föredra högkontrast',
         ru: 'Предпочитать высокую контрастность',
-        pt: 'Preferir alto contraste'
+        pt: 'Preferir alto contraste',
+        fr: 'Préférer un contraste élevé'
     },
     external: {
         en: 'External',
@@ -7524,7 +7712,8 @@ export const trans = {
         it: 'Esterno',
         sv: 'Extern',
         ru: 'Внешний',
-        pt: 'Externo'
+        pt: 'Externo',
+        fr: 'Externe'
     },
     watch: {
         en: 'Watch',
@@ -7533,7 +7722,8 @@ export const trans = {
         it: 'Guarda',
         sv: 'Se',
         ru: 'Смотреть',
-        pt: 'Assistir'
+        pt: 'Assistir',
+        fr: 'Regarder'
     },
     watch_video: {
         en: 'Watch video',
@@ -7542,7 +7732,8 @@ export const trans = {
         it: 'Guarda video',
         sv: 'Se video',
         ru: 'Смотреть видео',
-        pt: 'Assistir vídeo'
+        pt: 'Assistir vídeo',
+        fr: 'Regarder la vidéo'
     },
     latest_album: {
         en: 'Latest album',
@@ -7551,7 +7742,8 @@ export const trans = {
         it: 'Ultimo ablum',
         sv: 'Senaste album',
         ru: 'Последний альбом',
-        pt: 'Último álbum'
+        pt: 'Último álbum',
+        fr: 'Dernier album'
     },
     popular_now: {
         en: 'Popular now',
@@ -7560,7 +7752,8 @@ export const trans = {
         it: 'Popolare ora',
         sv: 'Populär just nu',
         ru: 'Популярно сейчас',
-        pt: 'Popular agora'
+        pt: 'Popular agora',
+        fr: 'Populaire actuellement'
     },
     missing_album_info: {
         en: 'This album is missing key details, maybe you can help out?',
@@ -8082,7 +8275,8 @@ export const trans = {
         it: 'Manuale',
         sv: 'Manuellt',
         ru: 'Вручную',
-        pt: 'Manual'
+        pt: 'Manual',
+        fr: 'Manuel'
     },
     enter_a_manual_date: {
         en: 'Enter a date in the format YYYY-MM-DD',
@@ -8091,7 +8285,8 @@ export const trans = {
         it: 'Inserisci una data in formato YYYY-MM-DD',
         sv: 'Skriv in ett datum med formatet YYYY-MM-DD',
         ru: 'Введите дату в формате ГГГГ-ММ-ДД',
-        pt: 'Insira uma data no formato AAAA-MM-DD'
+        pt: 'Insira uma data no formato AAAA-MM-DD',
+        fr: 'Insérez une date dans le format AAAA-MM-JJ'
     },
     minimum_value: {
         en: 'Minimum: {v}',
@@ -8100,7 +8295,8 @@ export const trans = {
         it: 'Minimo: {v}',
         sv: 'Minst: {v}',
         ru: 'Минимум: {v}',
-        pt: 'Mínimo: {v}'
+        pt: 'Mínimo: {v}',
+        fr: 'Minimum: {v}'
     },
     maximum_value: {
         en: 'Maximum: {v}',
@@ -8109,7 +8305,8 @@ export const trans = {
         it: 'Massimo: {v}',
         sv: 'Max: {v}',
         ru: 'Максимум: {v}',
-        pt: 'Máximo: {v}'
+        pt: 'Máximo: {v}',
+        fr: 'Maximum: {v}'
     },
     manual_date: {
         en: 'Type a date manually',
@@ -8118,7 +8315,8 @@ export const trans = {
         it: 'Inserisci una data manualmente',
         sv: 'Skriv in ett datum manuellt',
         ru: 'Ввести дату вручную',
-        pt: 'Digite uma data manualmente'
+        pt: 'Digite uma data manualmente',
+        fr: 'Entrez une date manuellement'
     },
     red: {
         en: 'Red',
@@ -8127,7 +8325,8 @@ export const trans = {
         it: 'Rosso',
         pt: 'Vermelho',
         sv: 'Röd',
-        ru: 'Красный'
+        ru: 'Красный',
+        fr: 'Rouge'
     },
     orange: {
         en: 'Orange',
@@ -8135,7 +8334,8 @@ export const trans = {
         es: 'Naranja',
         it: 'Arancione',
         pt: 'Laranja',
-        ru: 'Оранжевый'
+        ru: 'Оранжевый',
+        fr: 'Orange'
     },
     yellow: {
         en: 'Yellow',
@@ -8144,7 +8344,8 @@ export const trans = {
         it: 'Giallo',
         pt: 'Amarelo',
         sv: 'Gul',
-        ru: 'Желтый'
+        ru: 'Желтый',
+        fr: 'Jaune'
     },
     lime: {
         en: 'Lime',
@@ -8152,7 +8353,8 @@ export const trans = {
         es: 'Lima',
         it: 'Lime',
         pt: 'Lima',
-        ru: 'Салатовый'
+        ru: 'Салатовый',
+        fr: 'Lime'
     },
     green: {
         en: 'Green',
@@ -8161,7 +8363,8 @@ export const trans = {
         it: 'Verde',
         pt: 'Verde',
         sv: 'Grön',
-        ru: 'Зеленый'
+        ru: 'Зеленый',
+        fr: 'Vert'
     },
     aqua: {
         en: 'Aqua',
@@ -8170,7 +8373,8 @@ export const trans = {
         it: 'Turchese',
         pt: 'Água',
         sv: 'Turkos',
-        ru: 'Бирюзовый'
+        ru: 'Бирюзовый',
+        fr: 'Turquoise'
     },
     blue: {
         en: 'Blue',
@@ -8179,7 +8383,8 @@ export const trans = {
         it: 'Blu',
         pt: 'Azul',
         sv: 'Blå',
-        ru: 'Синий'
+        ru: 'Синий',
+        fr: 'Bleu'
     },
     purple: {
         en: 'Purple',
@@ -8188,7 +8393,8 @@ export const trans = {
         it: 'Viola',
         pt: 'Roxo',
         sv: 'Lila',
-        ru: 'Фиолетовый'
+        ru: 'Фиолетовый',
+        fr: 'Violet'
     },
     pink: {
         en: 'Pink',
@@ -8197,7 +8403,8 @@ export const trans = {
         it: 'Rosa',
         pt: 'Rosa',
         sv: 'Rosa',
-        ru: 'Розовый'
+        ru: 'Розовый',
+        fr: 'Rose'
     },
     grey: {
         en: 'Grey',
@@ -8206,7 +8413,8 @@ export const trans = {
         it: 'Grigio',
         pt: 'Cinza',
         sv: 'Grå',
-        ru: 'Серый'
+        ru: 'Серый',
+        fr: 'Gris'
     },
     minis: {
         // 'Minis' is the word i eventually settled on for
@@ -8217,7 +8425,8 @@ export const trans = {
         it: 'Minis',
         sv: 'Mini',
         ru: 'Мини',
-        pt: 'Minis'
+        pt: 'Minis',
+        fr: 'Minis'
     },
     minis_description: {
         en: 'Play mini-games, puzzles, and interact with tools all powered by your listening history',
@@ -8235,7 +8444,8 @@ export const trans = {
         it: 'Nessun mini trovato per ‘{v}’',
         sv: 'Ingen mini hittad för ‘{v}’',
         ru: 'Мини-игра для «{v}» не найдена',
-        pt: 'Nenhum mini encontrado para ‘{v}’'
+        pt: 'Nenhum mini encontrado para ‘{v}’',
+        fr: 'Aucun mini trouvé pour ‘{v}’'
     },
     pixel: {
         name: {
@@ -8245,7 +8455,8 @@ export const trans = {
             sv: 'Pixel',
             ru: 'Пиксель',
             de: 'Pixel',
-            pt: 'Pixel'
+            pt: 'Pixel',
+            fr: 'Pixel'
         },
         body: {
             en: 'Guess the album from its pixelated artwork and clues',
@@ -8254,7 +8465,8 @@ export const trans = {
             it: 'Indovina l\'album dalla sua copertina pixellata e indizi',
             sv: 'Gissa albumet från sin pixellerad konst och ledtrådar',
             ru: 'Угадайте альбом по его пиксельному изображению и подсказкам',
-            pt: 'Adivinhe o álbum a partir de sua arte pixelada e pistas'
+            pt: 'Adivinhe o álbum a partir de sua arte pixelada e pistas',
+            fr: 'Trouvez l\'album pour cette pochette pixelisée et indices'
         }
     },
     rainbow: {
@@ -8265,7 +8477,8 @@ export const trans = {
             it: 'Arcobaleno',
             sv: 'Rainbow',
             ru: 'Радуга',
-            pt: 'Arco-íris'
+            pt: 'Arco-íris',
+            fr: 'Arc-en-ciel'
         },
         body: {
             en: 'Arrange your listening history into a swirl of colours',
@@ -8285,7 +8498,8 @@ export const trans = {
             it: 'Scontrino',
             sv: 'Kvitto',
             ru: 'Чек',
-            pt: 'Recibo'
+            pt: 'Recibo',
+            fr: 'Reçu'
         },
         body: {
             en: 'Print out your top tracks as a receipt',
@@ -8332,7 +8546,8 @@ export const trans = {
         it: 'Inserisci un profilo',
         sv: 'Skriv in ett användarnamn',
         ru: 'Введите профиль',
-        pt: 'Insira um perfil'
+        pt: 'Insira um perfil',
+        fr: 'Entrez un profil'
     },
     compare_with: {
         en: 'Compare with',
@@ -8341,7 +8556,8 @@ export const trans = {
         it: 'Confronta con',
         sv: 'Jämför',
         ru: 'Сравнить с',
-        pt: 'Comparar com'
+        pt: 'Comparar com',
+        fr: 'Comparez avec'
     },
     value_settings: {
         en: '{v} Settings',
@@ -8350,7 +8566,8 @@ export const trans = {
         it: 'Impostazioni {v}',
         sv: '{v} Inställningar',
         ru: 'Настройки {v}',
-        pt: 'Configurações de {v}'
+        pt: 'Configurações de {v}',
+        fr: '{v} Paramètres'
     },
     suggest_title: {
         name: {
@@ -8360,7 +8577,8 @@ export const trans = {
             it: 'Questa pagina non sembra ufficiale',
             sv: 'Denna sida ser inte ut att vara officiell',
             ru: 'Эта страница не кажется официальной',
-            pt: 'Esta página não parece oficial'
+            pt: 'Esta página não parece oficial',
+            fr: 'Cette page ne semble pas officielle'
         },
         body: {
             en: 'Navigate to {v} instead',
@@ -8380,6 +8598,7 @@ export const trans = {
         pt: 'Letra',
         sv: 'Lyrics',
         ru: 'Тексты песен',
+        fr: 'Paroles',
         name: {
             // the game
             en: 'Lyrics',
@@ -8387,7 +8606,8 @@ export const trans = {
             it: 'Testo',
             pt: 'Letra',
             sv: 'Lyrics',
-            ru: 'Тексты песен'
+            ru: 'Тексты песен',
+            fr: 'Paroles'
         },
         body: {
             en: 'Guess the song from a random lyric',
@@ -8396,7 +8616,8 @@ export const trans = {
             it: 'Indovina la canzone da una riga casuale del testo',
             pt: 'Adivinhe a música a partir de uma letra aleatória',
             sv: 'Gissa låten från en slumpad låttext',
-            ru: 'Угадайте песню по случайной строчке текста'
+            ru: 'Угадайте песню по случайной строчке текста',
+            fr: 'Trouvez la musique pour ces paroles aléatoires'
         }
     },
     jumbled_title: {
@@ -8424,7 +8645,8 @@ export const trans = {
         it: 'Inizia',
         pt: 'Começar',
         sv: 'Börja',
-        ru: 'Начать'
+        ru: 'Начать',
+        fr: 'Commencer'
     },
     jumbled_guess: {
         en: 'Guess the album name with the pixelated cover, jumbled title, and hints!',
@@ -8442,7 +8664,8 @@ export const trans = {
         it: 'Aggiungi indizio',
         pt: 'Adicionar dica',
         sv: 'Lägg till ledtråd',
-        ru: 'Добавить подсказку'
+        ru: 'Добавить подсказку',
+        fr: 'Ajouter un indice'
     },
     give_up: {
         en: 'Give up',
@@ -8451,7 +8674,8 @@ export const trans = {
         it: 'Arrenditi',
         pt: 'Desistir',
         sv: 'Ge upp',
-        ru: 'Сдаться'
+        ru: 'Сдаться',
+        fr: 'Abandonner'
     },
     you_guessed_correctly: {
         en: 'You guessed correctly!',
@@ -8460,7 +8684,8 @@ export const trans = {
         it: 'Hai indovinato!',
         pt: 'Você adivinhou corretamente!',
         sv: 'Du gissade rätt!',
-        ru: 'Вы угадали правильно!'
+        ru: 'Вы угадали правильно!',
+        fr: 'Vous avez trouvé !'
     },
     guess: {
         en: 'Guess',
@@ -8469,7 +8694,8 @@ export const trans = {
         it: 'Indovina',
         pt: 'Adivinhar',
         sv: 'Gissa',
-        ru: 'Угадать'
+        ru: 'Угадать',
+        fr: 'Deviner'
     },
     enter_a_guess: {
         en: 'Enter a guess',
@@ -8478,7 +8704,8 @@ export const trans = {
         it: 'Inserisci la tua risposta',
         pt: 'Digite um palpite',
         sv: 'Skriv in en gissning',
-        ru: 'Введите догадку'
+        ru: 'Введите догадку',
+        fr: 'Insérez une supposition'
     },
     hints: {
         en: 'Hints',
@@ -8488,6 +8715,7 @@ export const trans = {
         pt: 'Dicas',
         sv: 'Ledtrådar',
         ru: 'Подсказки',
+        fr: 'Indices',
         plays: {
             en: 'You have {v} plays on this album',
             de: 'Du hast {v} mal einen Song von diesem Album gehört',
@@ -8550,7 +8778,8 @@ export const trans = {
         it: 'Globali',
         pt: 'Global',
         sv: 'Globalt',
-        ru: 'Глобальный'
+        ru: 'Глобальный',
+        fr: 'Global'
     },
     mutuals: {
         en: 'Mutuals',
@@ -8559,7 +8788,8 @@ export const trans = {
         it: 'Reciproci',
         pt: 'Mutuais',
         sv: 'Ömsesidiga följare',
-        ru: 'Взаимные подписки'
+        ru: 'Взаимные подписки',
+        fr: 'Mutuels'
     },
     missing_component: {
         // cases when last.fm simply doesn't provide a tasteometer or other things
@@ -8568,7 +8798,8 @@ export const trans = {
         es: 'Last.fm falló al cargar este componente',
         pt: 'Last.fm falhou ao carregar este componente',
         sv: 'Last.fm kunde inte ladda denna komponent',
-        ru: 'Last.fm не смог загрузить этот компонент'
+        ru: 'Last.fm не смог загрузить этот компонент',
+        fr: 'Last.fm a échoué à charger ce composant'
     },
     last_scrobbled_replace: {
         // dont translate this, its replaced
@@ -8612,7 +8843,8 @@ export const trans = {
         it: '{u} ha commentato',
         pt: '{u} comentou',
         sv: '{u} kommenterade',
-        ru: '{u} прокомментировал(а)'
+        ru: '{u} прокомментировал(а)',
+        fr: '{u} a commenté'
     },
     users_commented: {
         en: '{u} and {c} others commented',
@@ -8621,7 +8853,8 @@ export const trans = {
         it: '{u} e altri {c} hanno commentato',
         pt: '{u} e {c} outros comentaram',
         sv: '{u} och {c} andra kommenterade',
-        ru: '{u} и еще {c} прокомментировали'
+        ru: '{u} и еще {c} прокомментировали',
+        fr: '{u} et {c} autres personnes ont commenté'
     },
     user_replied: {
         en: '{u} replied',
@@ -8630,7 +8863,8 @@ export const trans = {
         it: '{u} ha risposto',
         pt: '{u} respondeu',
         sv: '{u} svarade',
-        ru: '{u} ответил(а)'
+        ru: '{u} ответил(а)',
+        fr: '{u} a répondu'
     },
     users_replied: {
         en: '{u} and {c} others replied',
@@ -8639,7 +8873,8 @@ export const trans = {
         it: '{u} e altri {c} hanno risposto',
         pt: '{u} e {c} outros responderam',
         sv: '{u} och {c} andra svarade',
-        ru: '{u} и еще {c} ответили'
+        ru: '{u} и еще {c} ответили',
+        fr: '{u} et {c} autres personnes ont répondu'
     },
     obsession_expired: {
         en: 'Your obsession has expired',
@@ -8648,7 +8883,8 @@ export const trans = {
         it: 'La tua passione è scaduta',
         pt: 'Sua obsessão expirou',
         sv: 'Din besatthet har tagit slut',
-        ru: 'Ваша одержимость истекла'
+        ru: 'Ваша одержимость истекла',
+        fr: 'Votre obsession a expiré'
     },
     listening_report_available: {
         en: 'View your {m} listening report',
@@ -8657,7 +8893,8 @@ export const trans = {
         it: 'Visualizza il tuo rapporto di ascolto di {m}',
         pt: 'Ver seu relatório de reprodução de {m}',
         sv: 'Visa din lyssningsrapport för {m}',
-        ru: 'Посмотреть ваш отчет о прослушиваниях за {m}'
+        ru: 'Посмотреть ваш отчет о прослушиваниях за {m}',
+        fr: 'Voir votre rapport d\'écoute de {m}'
     },
     count_mutual_listeners: {
         en: 'You have {c} mutual listeners',
@@ -8666,7 +8903,8 @@ export const trans = {
         it: 'Hai {c} ascoltatori in comune',
         pt: 'Você tem {c} ouvintes mútuos',
         sv: 'Du har {c} ömsesidiga lyssnare',
-        ru: 'У вас {c} взаимных слушателей'
+        ru: 'У вас {c} взаимных слушателей',
+        fr: 'Vous avez {c} auditeurs en commun'
     },
     no_mutual_listeners: {
         en: 'You have no mutual listeners',
@@ -8675,7 +8913,8 @@ export const trans = {
         it: 'Non hai ascoltatori in comune',
         pt: 'Você não tem ouvintes mútuos',
         sv: 'Du har inga ömsesidiga lyssnare',
-        ru: 'У вас нет взаимных слушателей'
+        ru: 'У вас нет взаимных слушателей',
+        fr: 'Vous n\'avez pas d\'auditeurs en commun'
     },
     no_mutual_listeners_explain: {
         en: 'This can be due to either simply lacking mutuals who listen or the page being subject to a broken redirect.',
@@ -8694,7 +8933,8 @@ export const trans = {
             it: 'Accesso rapido',
             pt: 'Acesso rápido',
             sv: 'Snabbåtkomst',
-            ru: 'Быстрый доступ'
+            ru: 'Быстрый доступ',
+            fr: 'Accès rapide'
         },
         body: {
             en: 'Arrange your navigation menu to suit your usage best',
@@ -8703,7 +8943,8 @@ export const trans = {
             it: 'Riordina il tuo menu di navigazione per adattarlo meglio alle tue preferenze',
             pt: 'Organize seu menu de navegação para melhor se adequar ao seu uso',
             sv: 'Ordna din navigationsmeny för att bäst passa dig',
-            ru: 'Настройте ваше навигационное меню, чтобы оно наилучшим образом соответствовало вашему использованию'
+            ru: 'Настройте ваше навигационное меню, чтобы оно наилучшим образом соответствовало вашему использованию',
+            fr: 'Arrange votre menu de navigation selon vos préférences.'
         }
     },
     edit_quick_access: {
@@ -8713,7 +8954,8 @@ export const trans = {
         it: 'Modifica accesso rapido',
         pt: 'Editar acesso rápido',
         sv: 'Redigera snabbåtkomst',
-        ru: 'Редактировать быстрый доступ'
+        ru: 'Редактировать быстрый доступ',
+        fr: 'Modifier l\'accès rapide'
     },
     navigation_language: {
         en: 'Show option to change language',
@@ -8722,7 +8964,8 @@ export const trans = {
         it: 'Mostra opzione per cambiare lingua',
         pt: 'Mostrar opção para mudar idioma',
         sv: 'Visa alternativet att ändra språk',
-        ru: 'Показать опцию смены языка'
+        ru: 'Показать опцию смены языка',
+        fr: 'Afficher l\'option permettant de changer de langue'
     },
     branding: {
         en: 'Branding',
@@ -8731,7 +8974,8 @@ export const trans = {
         it: 'Branding',
         sv: 'Branding',
         ru: 'Брендинг',
-        pt: 'Branding'
+        pt: 'Branding',
+        fr: 'Logo'
     },
     branding_type: {
         name: {
@@ -8741,7 +8985,8 @@ export const trans = {
             it: 'Tipo di logo',
             pt: 'Tipo de branding',
             sv: 'Brandingalternativ',
-            ru: 'Тип брендинга'
+            ru: 'Тип брендинга',
+            fr: 'Type de logo'
         },
         body: {
             en: 'Decide which branding source to use for the header',
@@ -8750,7 +8995,8 @@ export const trans = {
             it: 'Decidi quale sorgente di branding utilizzare per l\'intestazione',
             pt: 'Escolha qual logo usar para o cabeçalho',
             sv: 'Välj vilken sorts branding för att använda på sidhuvudet',
-            ru: 'Выберите, какой источник брендинга использовать для заголовка'
+            ru: 'Выберите, какой источник брендинга использовать для заголовка',
+            fr: 'Décide quel source de logo est utilisé pour le l\'en-tête'
         }
     },
     rain: {
@@ -8782,7 +9028,8 @@ export const trans = {
         it: 'Immagini',
         pt: 'Imagens',
         sv: 'Bilder',
-        ru: 'Изображения'
+        ru: 'Изображения',
+        fr: 'Images'
     },
     static_gifs: {
         en: 'Control animation of GIFs',
@@ -8791,7 +9038,8 @@ export const trans = {
         it: 'Controlla l\'animazione di GIF',
         pt: 'Controlar animação de GIFs',
         sv: 'Kontrollera GIF-animation',
-        ru: 'Управление анимацией GIF'
+        ru: 'Управление анимацией GIF',
+        fr: 'Contrôle l\'animation des GIFs'
     },
     always_animate: {
         en: 'Always animate',
@@ -8800,7 +9048,8 @@ export const trans = {
         it: 'Anima sempre',
         pt: 'Sempre animar',
         sv: 'Animera alltid',
-        ru: 'Всегда анимировать'
+        ru: 'Всегда анимировать',
+        fr: 'Toujours animé'
     },
     only_on_hover: {
         en: 'Only on hover',
@@ -8809,7 +9058,8 @@ export const trans = {
         it: 'Solo al passaggio del mouse',
         pt: 'Apenas ao passar o mouse',
         sv: 'Endast under hovring',
-        ru: 'Только при наведении'
+        ru: 'Только при наведении',
+        fr: 'Uniquement au survol du curseur'
     },
     static_banners: {
         en: 'Prevent animations in profile banners',
@@ -8818,7 +9068,8 @@ export const trans = {
         it: 'Blocca animazioni nei banner del profilo',
         pt: 'Impedir animações em banners de perfil',
         sv: 'Stäng av animationer i profilbanners',
-        ru: 'Предотвратить анимацию в баннерах профиля'
+        ru: 'Предотвратить анимацию в баннерах профиля',
+        fr: 'Empêcher les animations dans les bannières de profil'
     },
     change_zoom: {
         en: 'Change zoom level',
@@ -8827,7 +9078,8 @@ export const trans = {
         it: 'Cambia livello di zoom',
         pt: 'Alterar nível de zoom',
         sv: 'Ändra zoomnivå',
-        ru: 'Изменить уровень масштабирования'
+        ru: 'Изменить уровень масштабирования',
+        fr: 'Change le niveau de zoom'
     },
     static_avatars: {
         en: 'User avatars',
@@ -8836,7 +9088,8 @@ export const trans = {
         it: 'Foto profilo degli utenti',
         pt: 'Avatares de usuário',
         sv: 'Användarprofilbilder',
-        ru: 'Аватары пользователей'
+        ru: 'Аватары пользователей',
+        fr: 'Avatar utilisateur'
     },
     static_music: {
         en: 'Artists and albums',
@@ -8845,7 +9098,8 @@ export const trans = {
         it: 'Artisti e album',
         pt: 'Artistas e álbuns',
         sv: 'Artister och album',
-        ru: 'Исполнители и альбомы'
+        ru: 'Исполнители и альбомы',
+        fr: 'Artistes et albums'
     },
     apply_to: {
         en: 'Apply to',
@@ -8854,7 +9108,8 @@ export const trans = {
         it: 'Applica a',
         pt: 'Aplicar a',
         sv: 'Tillämpa till',
-        ru: 'Применить к'
+        ru: 'Применить к',
+        fr: 'Appliquer à'
     },
     change_images_for: {
         en: 'Change images for',
@@ -8863,7 +9118,8 @@ export const trans = {
         it: 'Cambia immagini per',
         pt: 'Alterar imagens para',
         sv: 'Ändra bild för',
-        ru: 'Изменить изображения для'
+        ru: 'Изменить изображения для',
+        fr: 'Modifier les images pour'
     },
     leaving_site: {
         name: {
@@ -8873,7 +9129,8 @@ export const trans = {
             it: 'Non perderti',
             pt: 'Não se perca',
             sv: 'Gå inte vilse',
-            ru: 'Не потеряйтесь'
+            ru: 'Не потеряйтесь',
+            fr: 'Ne vous perdez pas'
         },
         body: {
             en: 'This link is taking you to the following location',
@@ -8882,7 +9139,8 @@ export const trans = {
             it: 'Questo link ti sta portando nella seguente posizione',
             pt: 'Este link está te levando para o seguinte local',
             sv: 'Länken tar dig till den här platsen',
-            ru: 'Эта ссылка ведет вас в следующее местоположение'
+            ru: 'Эта ссылка ведет вас в следующее местоположение',
+            fr: 'Ce lien vous emmène à la l\'emplacement suivant'
         }
     },
     leaving_site_dangerous: {
@@ -8893,7 +9151,8 @@ export const trans = {
             it: 'Fai attenzione',
             pt: 'Tenha cuidado',
             sv: 'Var försiktig',
-            ru: 'Будьте осторожны'
+            ru: 'Будьте осторожны',
+            fr: 'Soyez prudent'
         },
         body: {
             en: 'This link can open an application on your device',
@@ -8902,7 +9161,8 @@ export const trans = {
             it: 'Questo link può aprire un\'applicazione sul tuo dispositivo',
             pt: 'Este link pode abrir um aplicativo no seu dispositivo',
             sv: 'Länken kan öppna en applikation på din enhet',
-            ru: 'Эта ссылка может открыть приложение на вашем устройстве'
+            ru: 'Эта ссылка может открыть приложение на вашем устройстве',
+            fr: 'Ce lien peut ouvrir une application sur votre appareil'
         }
     },
     leaving_site_checkbox: {
@@ -8912,7 +9172,8 @@ export const trans = {
         it: 'Fidati dei link {v} in futuro',
         pt: 'Confiar em links de {v} no futuro',
         sv: 'Lita på länkar från {v} i framtiden',
-        ru: 'Доверять ссылкам {v} в будущем'
+        ru: 'Доверять ссылкам {v} в будущем',
+        fr: 'Faire confiance aux liens de {v} dans le futur'
     },
     visit: {
         // visit site
@@ -9343,30 +9604,35 @@ export const trans = {
             es: 'Reemplazar menús de clic derecho nativos del navegador',
             it: 'Sostituisci i menu contestuali nativi del browser',
             pt: 'Substituir menus de clique direito nativos do navegador',
+            fr: 'Remplace le menu clic droit natif du navigateur'
         },
         body: {
             en: 'Provide bleh context-specific actions when right-clicking',
             es: 'Proporciona acciones específicas de bleh al hacer clic derecho',
             it: 'Fornisci azioni specifiche a bleh nei menu contestuali',
-            pt: 'Fornecer ações específicas do bleh ao clicar com o botão direito'
+            pt: 'Fornecer ações específicas do bleh ao clicar com o botão direito',
+            fr: 'Permet d\'effectuer des actions bleh spécifique au contexte avec un clic-droit'
         }
     },
     you_have_new_badges: {
         en: 'You have new badges!',
         es: '¡Tienes nuevos emblemas!',
         it: 'Hai dei nuovi distintivi!',
-        pt: 'Você tem novas insígnias!'
+        pt: 'Você tem novas insígnias!',
+        fr: 'Vous avez de nouveau badges !'
     },
     translator: {
         name: {
             en: 'Show translator tools',
             es: 'Mostrar herramientas de traducción',
-            pt: 'Mostrar ferramentas de tradução'
+            pt: 'Mostrar ferramentas de tradução',
+            fr: 'Voir les outils de traductions'
         },
         body: {
             en: 'View expanded details on all languages for use when translating',
             es: 'Ve detalles ampliados de todos los idiomas para usar al traducir',
-            pt: 'Veja detalhes expandidos sobre todos os idiomas para uso ao traduzir'
+            pt: 'Veja detalhes expandidos sobre todos os idiomas para uso ao traduzir',
+            fr: 'Voir plus de détails pour toutes les langues à utiliser lors de la traduction'
         }
     },
     translate: {
